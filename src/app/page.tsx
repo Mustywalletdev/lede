@@ -92,7 +92,7 @@ function Table({ tokens }: { tokens: SiteToken[] }) {
             <th className="py-2 text-right font-normal">vs 7d avg</th>
             <th className="py-2 text-right font-normal">Price</th>
             <th className="py-2 text-right font-normal">24h</th>
-            <th className="py-2 text-right font-normal" title="Price move since today's label was written">Since label</th>
+            <th className="py-2 text-right font-normal" title="Price move since this morning's edition was written">Since label</th>
             <th className="py-2 text-right font-normal">Volume</th>
             <th className="py-2 text-right font-normal">Liquidity</th>
             <th className="py-2 pl-4 font-normal">14 days</th>
@@ -119,7 +119,7 @@ function Table({ tokens }: { tokens: SiteToken[] }) {
                 <LiveChange address={t.address} fallback={t.signal.market.change24} />
               </td>
               <td className="py-2 text-right">
-                <SinceLabel address={t.address} labelPrice={t.signal.market.price} />
+                <SinceLabel address={t.address} labelPrice={t.labelPrice ?? t.signal.market.price} />
               </td>
               <td className="num py-2 text-right text-ink-2">{times(t.signal.market.volRatio)}</td>
               <td className="num py-2 text-right text-ink-2">{usd(t.liquidityUsd)}</td>

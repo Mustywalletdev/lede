@@ -64,6 +64,9 @@ rows.sort((a, b) => b.asOf.localeCompare(a.asOf));
 await writeJson("history.json", rows);
 
 // ---- site.json: everything the home and token pages need ----
+// "Since label" counts from the morning edition's price, so a refresh during
+// the day re-labels the board without moving that starting point.
+const morning = new Map((await editionOf(date))?.signals.map((s) => [s.address, s.market.price]) ?? []);
 const days = 14;
 const dayStart = asOf - (asOf % DAY);
 const site = {
@@ -94,6 +97,7 @@ const site = {
       fdvUsd: market.fdvUsd,
       daily,
       mentionCount: mentions.length,
+      labelPrice: morning.get(t.address) ?? sig.market.price,
     };
   }),
 };

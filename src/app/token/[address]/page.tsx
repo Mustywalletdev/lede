@@ -56,7 +56,7 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
           ["Mentions 24h", String(s.chatter.m24)],
           ["7d daily avg", s.chatter.baseline.toFixed(1)],
           ["Price, live", <LivePrice key="p" address={t.address} fallback={s.market.price} />],
-          ["Since label", <SinceLabel key="s" address={t.address} labelPrice={s.market.price} />],
+          ["Since label", <SinceLabel key="s" address={t.address} labelPrice={t.labelPrice ?? s.market.price} />],
           ["Price 24h", <LiveChange key="c" address={t.address} fallback={s.market.change24} />],
           ["Volume vs 7d", times(s.market.volRatio)],
           ["Liquidity", usd(t.liquidityUsd)],

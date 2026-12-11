@@ -1,6 +1,9 @@
 // npm run collect: pick the tokens to watch, pull their market data from
 // CoinGecko, then search X and TikTok for them through Monid.
-// Usage: npm run collect [-- --market-only] [-- --budget=45]
+// Usage: npm run collect [-- --market-only] [-- --budget=45] [-- --refresh]
+// --refresh is the check during the day: same board as the morning, fresh
+// market data and a new X search per token (TikTok and discovery wait for
+// the next morning).
 // Monid allows 50 calls an hour, so the daily run goes in two passes an hour
 // apart. Both passes pick the same list (data/tracked.json) and the second one
 // reuses the first one's cached answers, then does the searches that are left.
@@ -15,6 +18,10 @@ import type { Mention, Source, Token } from "../src/lib/types";
 
 const args = process.argv.slice(2);
 const MARKET_ONLY = args.includes("--market-only");
+const REFRESH = args.includes("--refresh");
+// How long a Monid answer is reused. A refresh wants new posts, so only answers
+// from the last half hour count.
+const CACHE_MS = REFRESH ? 30 * 60e3 : 12 * 3600e3;
 const BUDGET = Number(args.find((a) => a.startsWith("--budget="))?.split("=")[1] ?? 45);
 const MAX_TOKENS = 30;
 const FRESH_DAYS = 3; // a new token keeps its place this long, talked about or not
@@ -69,7 +76,7 @@ async function pickTokens(): Promise<Token[]> {
   const known = new Map((await tokensFile()).map((t) => [t.address, { ...t, symbol: cleanSymbol(t.symbol) }]));
   // The second pass of the day reuses the first pass's list.
   const fixed = await readJson<{ date: string; addresses: string[] } | null>("tracked.json", null);
-  if (fixed?.date === today) {
+  if (fixed && (fixed.date === today || REFRESH)) {
     const list = fixed.addresses.map((a) => known.get(a)).filter((t): t is Token => Boolean(t));
     if (list.length) return list;
   }
@@ -157,7 +164,7 @@ async function cached<T>(endpoint: string, input: Record<string, unknown>): Prom
   const file = path.join(CACHE, `${key}.json`);
   try {
     const hit = JSON.parse(await readFile(file, "utf8")) as { at: number; out: T | null };
-    if (Date.now() - hit.at < 12 * 3600e3) return hit.out;
+    if (Date.now() - hit.at < CACHE_MS) return hit.out;
   } catch {
     // not cached
   }
@@ -232,7 +239,7 @@ async function searches(t: Token): Promise<[Source, string, Record<string, unkno
 
 async function collectSocial(tokens: Token[]) {
   const jobs: { t: Token; source: Source; endpoint: string; input: Record<string, unknown> }[] = [];
-  for (const t of tokens) for (const [source, endpoint, input] of await searches(t)) jobs.push({ t, source, endpoint, input });
+  for (const t of tokens) for (const [source, endpoint, input] of await searches(t)) if (!REFRESH || source === "x") jobs.push({ t, source, endpoint, input });
   const found = new Map<string, Mention[]>();
   const redditDated: [number, number][] = []; // [id as a number, posted ms]
   let i = 0;

@@ -12,7 +12,7 @@ export type Day = {
   close: number | null;
   volume: number;
 };
-export type SiteToken = Token & { signal: Signal; liquidityUsd: number | null; fdvUsd: number | null; daily: Day[]; mentionCount: number };
+export type SiteToken = Token & { signal: Signal; liquidityUsd: number | null; fdvUsd: number | null; daily: Day[]; mentionCount: number; labelPrice?: number | null };
 export type Site = { updatedAt: string; edition: string; tokens: SiteToken[] };
 
 export async function getSite(): Promise<Site> {

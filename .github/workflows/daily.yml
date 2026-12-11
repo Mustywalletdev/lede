@@ -2,12 +2,15 @@
 # 06:00 collects the first batch of searches and commits it. 07:10 finishes the
 # searches (the first pass's answers come back from the cache), labels the day,
 # anchors it on Solana and commits. Vercel redeploys from each commit.
+# Three refreshes during the day (13:00, 19:00, 01:00) search X again for every
+# token on the board and re-label it. They never touch the anchored edition.
 name: daily edition
 
 on:
   schedule:
     - cron: "0 6 * * *" # first pass
     - cron: "10 7 * * *" # second pass, then label and anchor
+    - cron: "0 13,19,1 * * *" # refresh: X and prices, re-label, no anchor
   workflow_dispatch:
 
 permissions:
@@ -16,6 +19,10 @@ permissions:
 concurrency:
   group: daily-edition
   cancel-in-progress: false
+
+env:
+  FIRST: ${{ github.event.schedule == '0 6 * * *' }}
+  REFRESH: ${{ github.event.schedule == '0 13,19,1 * * *' }}
 
 jobs:
   edition:
@@ -35,15 +42,15 @@ jobs:
           key: monid-${{ github.run_id }}
           restore-keys: monid-
       - name: collect
-        run: npm run collect -- --budget=45
+        run: npm run collect -- ${{ env.REFRESH == 'true' && '--refresh --budget=32' || '--budget=45' }}
         env:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
       - name: score
-        if: github.event.schedule != '0 6 * * *'
+        if: env.FIRST != 'true'
         run: npm run score
       - name: anchor
-        if: github.event.schedule != '0 6 * * *'
+        if: env.FIRST != 'true' && env.REFRESH != 'true'
         run: npm run anchor
         env:
           LEDE_SECRET_KEY: ${{ secrets.LEDE_SECRET_KEY }}
@@ -54,6 +61,6 @@ jobs:
           git config user.name "lede-bot"
           git config user.email "lede-bot@users.noreply.github.com"
           git add data public/editions
-          git diff --cached --quiet || git commit -m "${{ github.event.schedule == '0 6 * * *' && 'Collect' || 'Edition' }} $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "${{ env.FIRST == 'true' && 'Collect' || env.REFRESH == 'true' && 'Refresh' || 'Edition' }} $(date -u +%F)"
           git pull --rebase
           git push
