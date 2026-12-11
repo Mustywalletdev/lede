@@ -44,9 +44,9 @@ Up to 30 a day. New ones come from X posts sharing a contract address, CoinGecko
 
 | Time | What runs |
 |---|---|
-| 06:00 | Pick the board, CoinGecko data, first batch of X and TikTok searches |
-| 07:10 | Remaining searches, label, anchor the edition on Solana |
-| 13:00, 19:00, 01:00 | Refresh: search X again and re-label the board (the anchored edition is never changed) |
+| 06:23 | Pick the board, CoinGecko data, first batch of X and TikTok searches |
+| 07:37 | Remaining searches, label, anchor the edition on Solana |
+| 13:17, 19:17, 01:17 | Refresh: search X again and re-label the board (the anchored edition is never changed) |
 
 Each run commits the data and Vercel redeploys.
 

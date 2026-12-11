@@ -1,17 +1,22 @@
 # Writes the day's edition in two passes, because Monid allows 50 calls an hour.
-# 06:00 collects the first batch of searches and commits it. 07:10 finishes the
+# 06:23 collects the first batch of searches and commits it. 07:37 finishes the
 # searches (the first pass's answers come back from the cache), labels the day,
 # anchors it on Solana and commits. Vercel redeploys from each commit.
-# Three refreshes during the day (13:00, 19:00, 01:00) search X again for every
+# Three refreshes during the day (13:17, 19:17, 01:17) search X again for every
 # token on the board and re-label it. They never touch the anchored edition.
 name: daily edition
 
 on:
   schedule:
-    - cron: "0 6 * * *" # first pass
-    - cron: "10 7 * * *" # second pass, then label and anchor
-    - cron: "0 13,19,1 * * *" # refresh: X and prices, re-label, no anchor
+    # Off the hour: GitHub delays or drops on-the-hour schedules when busy.
+    - cron: "23 6 * * *" # first pass
+    - cron: "37 7 * * *" # second pass, then label and anchor
+    - cron: "17 13,19,1 * * *" # refresh: X and prices, re-label, no anchor
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "first, edition or refresh"
+        default: edition
 
 permissions:
   contents: write
@@ -21,8 +26,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  FIRST: ${{ github.event.schedule == '0 6 * * *' }}
-  REFRESH: ${{ github.event.schedule == '0 13,19,1 * * *' }}
+  FIRST: ${{ github.event.schedule == '23 6 * * *' || inputs.mode == 'first' }}
+  REFRESH: ${{ github.event.schedule == '17 13,19,1 * * *' || inputs.mode == 'refresh' }}
 
 jobs:
   edition:
