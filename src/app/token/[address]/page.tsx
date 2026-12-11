@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LiveChange, LivePrice, SinceLabel } from "@/components/live";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Avatar, Delta, LabelChip } from "@/components/bits";
@@ -41,7 +42,7 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
             <a className="link num" href={`https://www.coingecko.com/en/coins/solana/${t.address}`} target="_blank" rel="noreferrer">
               {shortAddr(t.address)}
             </a>{" "}
-            · {t.why === "watchlist" ? "on the watchlist" : t.why === "new" ? "found in new pools" : "found in CoinGecko trending pools"}
+            · {t.why === "watchlist" ? "on the watchlist" : t.why === "new" ? "found in new pools" : t.why === "chatter" ? "found in X posts sharing its contract address" : "found in CoinGecko trending pools"}
           </p>
         </div>
         <div className="text-right">
@@ -50,15 +51,16 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
         </div>
       </header>
 
-      <section className="grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-rule bg-rule sm:grid-cols-6">
+      <section className="grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-rule bg-rule sm:grid-cols-4 lg:grid-cols-7">
         {[
           ["Mentions 24h", String(s.chatter.m24)],
           ["7d daily avg", s.chatter.baseline.toFixed(1)],
-          ["Price", price(s.market.price)],
-          ["Price 24h", pct(s.market.change24)],
+          ["Price, live", <LivePrice key="p" address={t.address} fallback={s.market.price} />],
+          ["Since label", <SinceLabel key="s" address={t.address} labelPrice={s.market.price} />],
+          ["Price 24h", <LiveChange key="c" address={t.address} fallback={s.market.change24} />],
           ["Volume vs 7d", times(s.market.volRatio)],
           ["Liquidity", usd(t.liquidityUsd)],
-        ].map(([k, v]) => (
+        ].map(([k, v]) => [k as string, v as React.ReactNode] as const).map(([k, v]) => (
           <div key={k} className="bg-paper p-3">
             <p className="text-xs text-ink-3">{k}</p>
             <p className="num mt-1 text-xl">{v}</p>
@@ -119,7 +121,7 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
       <section>
         <h2 className="mb-3 border-b border-ink pb-1 font-serif text-xl font-semibold">What people are saying</h2>
         {mentions.length === 0 ? (
-          <p className="font-serif text-ink-2">No posts about {t.symbol} found on Reddit, YouTube or TikTok yet.</p>
+          <p className="font-serif text-ink-2">No posts about {t.symbol} found on X or TikTok yet.</p>
         ) : (
           <ul className="divide-y divide-rule">
             {mentions.slice(0, 30).map((m) => (
@@ -132,8 +134,8 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
   );
 }
 
-const SRC = { reddit: "Reddit", youtube: "YouTube", tiktok: "TikTok" } as const;
-const SRC_COLOR = { reddit: "#c2491d", youtube: "#9b1c1c", tiktok: "#1a1813" } as const;
+const SRC = { x: "X", tiktok: "TikTok", reddit: "Reddit", youtube: "YouTube" } as const;
+const SRC_COLOR = { x: "#1d4e89", tiktok: "#1a1813", reddit: "#c2491d", youtube: "#9b1c1c" } as const;
 
 function Post({ m, now }: { m: Mention; now: number }) {
   const eng = [m.views != null && `${compact(m.views)} views`, m.likes != null && `${compact(m.likes)} likes`, m.comments != null && `${compact(m.comments)} comments`].filter(Boolean);
@@ -170,15 +172,16 @@ function Chart({ days }: { days: Day[] }) {
   const bw = iw / days.length;
   const y = (c: number) => pad.t + (hi === lo ? ih / 2 : ih - ((c - lo) / (hi - lo)) * ih);
   const line = days.map((d, i) => (d.close == null ? null : `${pad.l + (i + 0.5) * bw},${y(d.close)}`)).filter(Boolean).join(" ");
-  const order = ["tiktok", "youtube", "reddit"] as const;
-  const fill = { reddit: "#e3a98f", youtube: "#d48c8c", tiktok: "#b9b2a3" };
+  const order = ["x", "tiktok", "youtube", "reddit"] as const;
+  const fill = { x: "#8fb0d6", tiktok: "#b9b2a3", reddit: "#e3a98f", youtube: "#d48c8c" };
+  const shown = order.filter((s) => days.some((d) => (d.bySource[s] ?? 0) > 0));
   return (
     <div>
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Mentions per day and closing price">
         {days.map((d, i) => {
           let acc = 0;
           return order.map((src) => {
-            const v = d.bySource[src];
+            const v = d.bySource[src] ?? 0;
             const h = (v / maxM) * ih;
             const yy = pad.t + ih - acc - h;
             acc += h;
@@ -210,7 +213,7 @@ function Chart({ days }: { days: Day[] }) {
         )}
       </svg>
       <div className="mt-1 flex gap-4 text-xs text-ink-2">
-        {(["reddit", "youtube", "tiktok"] as const).map((s) => (
+        {(shown.length ? shown : (["x", "tiktok"] as const)).map((s) => (
           <span key={s} className="flex items-center gap-1.5">
             <span className="inline-block size-2.5" style={{ background: fill[s] }} />
             {SRC[s]}

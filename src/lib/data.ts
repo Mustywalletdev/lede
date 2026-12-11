@@ -3,12 +3,12 @@
 import { cacheLife } from "next/cache";
 import { editionHash } from "./proof";
 import { anchorsFile, editionOf, historyFile, mentionsOf, readJson } from "./store";
-import type { Label, Signal, Token } from "./types";
+import type { Label, Signal, Source, Token } from "./types";
 
 export type Day = {
   day: string;
   mentions: number;
-  bySource: { reddit: number; youtube: number; tiktok: number };
+  bySource: Partial<Record<Source, number>>;
   close: number | null;
   volume: number;
 };

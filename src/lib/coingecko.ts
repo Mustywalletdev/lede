@@ -1,5 +1,6 @@
-// CoinGecko onchain API. Used only by the collector scripts (Node), never by
-// the site, so the key never reaches a browser or the deployed app.
+// CoinGecko onchain API. Used by the collector scripts and by the site's
+// /api/live route on the server. The key stays in server env vars and never
+// reaches a browser.
 import type { Candle } from "./types";
 
 const BASE = "https://pro-api.coingecko.com/api/v3";
@@ -49,6 +50,12 @@ export type Found = { address: string; symbol: string; name: string; imageUrl: s
 export const cleanSymbol = (s: string) => s.trim().replace(/^\$/, "");
 const img = (u: string | null) => (u && !u.includes("missing") ? u : null);
 
+// Wrapped coins, stablecoins and tokenized stocks: they trend on volume, but
+// nobody posts about them the way they post about a memecoin.
+const BORING_SYMBOL = /^(w?(eth|btc|sol)|cbbtc|\w*usd\w*|cash|eurc)$/i;
+const BORING_NAME = /wrapped|wormhole|bridged|stablecoin|securities|xstock|tokenized/i;
+export const isBoring = (symbol: string, name: string) => BORING_SYMBOL.test(cleanSymbol(symbol)) || BORING_NAME.test(name);
+
 // The interesting side of each pool: the token that isn't SOL or a stablecoin.
 function pick(list: PoolList): Found[] {
   const toks = new Map((list.included ?? []).filter((t) => t.type === "token").map((t) => [t.id, t.attributes]));
@@ -56,7 +63,7 @@ function pick(list: PoolList): Found[] {
   for (const p of list.data) {
     const sides = [p.relationships.base_token.data?.id, p.relationships.quote_token.data?.id]
       .map((id) => (id ? toks.get(id) : undefined))
-      .filter((t) => t && !SKIP.has(t.address));
+      .filter((t) => t && !SKIP.has(t.address) && !isBoring(t.symbol, t.name));
     const t = sides[0];
     if (!t) continue;
     out.push({
@@ -136,4 +143,26 @@ export async function hourlyCandles(pool: string, address: string): Promise<Cand
     include_empty_intervals: true,
   });
   return [...r.data.attributes.ohlcv_list].sort((a, b) => a[0] - b[0]);
+}
+
+export type Live = { price: number | null; change24: number | null; volume24: number | null; mcap: number | null };
+
+// Current price, 24h change and volume for up to 100 tokens in one call.
+export async function livePrices(addresses: string[]): Promise<Record<string, Live>> {
+  type R = { data: { attributes: Record<"token_prices" | "h24_price_change_percentage" | "h24_volume_usd" | "market_cap_usd", Record<string, string | null> | undefined> } };
+  const out: Record<string, Live> = {};
+  for (let i = 0; i < addresses.length; i += 100) {
+    const chunk = addresses.slice(i, i + 100);
+    const r = await cg<R>(`/onchain/simple/networks/${NET}/token_price/${chunk.join(",")}`, {
+      include_24hr_price_change: true,
+      include_24hr_vol: true,
+      include_market_cap: true,
+    });
+    const a = r.data.attributes;
+    for (const addr of chunk) {
+      const ch = num(a.h24_price_change_percentage?.[addr]);
+      out[addr] = { price: num(a.token_prices?.[addr]), change24: ch == null ? null : ch / 100, volume24: num(a.h24_volume_usd?.[addr]), mcap: num(a.market_cap_usd?.[addr]) };
+    }
+  }
+  return out;
 }

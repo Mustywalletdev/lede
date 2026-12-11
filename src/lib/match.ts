@@ -38,7 +38,7 @@ export function matchToken(text: string, t: Token): MatchResult {
 
 // Search terms per token. Search engines drop the $, so a ticker gets a crypto
 // word next to it instead. matchToken still decides what counts.
-export function queries(t: Token): { tiktok: string; youtube: string; reddit: string } {
+export function queries(t: Token): { x: string; tiktok: string } {
   const sym = t.symbol.trim();
-  return { tiktok: `${sym} crypto`, youtube: `${sym} solana`, reddit: sym };
+  return { x: `$${sym} solana`, tiktok: `${sym} crypto` };
 }

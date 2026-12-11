@@ -3,8 +3,8 @@ import { LABEL_ORDER, LABELS } from "@/lib/data";
 import { RULES } from "@/lib/score";
 
 const steps = [
-  ["Discover", "Pull trending and new Solana pools from the CoinGecko onchain API, alongside a small watchlist of well known tokens."],
-  ["Listen", "Search Reddit, YouTube and TikTok for each token through Monid's free social API."],
+  ["Discover", "Pull trending and new Solana pools from the CoinGecko onchain API, add tokens whose contract addresses people are sharing on X, and keep a small watchlist of well known tokens. Up to 30 a day: a new token keeps its place for 3 days, then stays only while people are still posting about it."],
+  ["Listen", "Search X and TikTok for each token's posts from the last two days through Monid's free social API."],
   ["Match", "Tie each post to the right contract. A bare ticker that a much bigger Solana token also uses only counts when the post gives the contract address."],
   ["Score", "Count mentions in the last 24 hours and compare them with the token's own 7 day daily average."],
   ["Compare", "Line that up with price change and volume from CoinGecko hourly candles."],
@@ -85,8 +85,8 @@ export default function How() {
       <section className="space-y-2 text-sm text-ink-2">
         <h2 className="mb-3 border-b border-ink pb-1 font-serif text-xl font-semibold text-ink">Limits</h2>
         <ul className="list-disc space-y-1 pl-5">
-          <li>Social data covers Reddit, YouTube and TikTok. X is not included.</li>
-          <li>Free tier quotas cap Lede at about 15 tokens a day, and each search returns a sample of recent posts rather than every post.</li>
+          <li>Social data covers X and TikTok. X search runs through Google and returns at most 10 posts, so a busy token reads as 10 or more.</li>
+          <li>Free tier quotas cap Lede at 30 tokens a day, and each search returns a sample of recent posts rather than every post. Older days also include Reddit and YouTube posts from before Lede switched to X.</li>
           <li>Matching can miss posts that don&apos;t name the token clearly.</li>
           <li>A label is a reason to look closer, not a prediction. Lede places no trades and nothing here is financial advice.</li>
         </ul>

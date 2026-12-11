@@ -1,7 +1,7 @@
 // npm run score: label every tracked token as of now, write today's edition,
 // replay past days for the track record, and build the file the site reads.
 import { outcomeAt, signalAt } from "../src/lib/score";
-import { anchorsFile, editionDates, editionOf, marketOf, mentionsOf, tokensFile, writeJson } from "../src/lib/store";
+import { anchorsFile, editionDates, editionOf, marketOf, mentionsOf, readJson, tokensFile, writeJson } from "../src/lib/store";
 import type { Edition, HistoryRow, Market, Mention, Signal, Token } from "../src/lib/types";
 
 const H = 3600;
@@ -12,7 +12,9 @@ const asOf = nowSec - (nowSec % H);
 const date = new Date(asOf * 1000).toISOString().slice(0, 10);
 
 const tokens = await tokensFile();
-const tracked = tokens.filter((t) => t.why === "watchlist" || Date.now() - Date.parse(t.addedAt) < 3 * 864e5);
+// The collector decides who is on the board (data/tracked.json).
+const list = await readJson<{ addresses: string[] } | null>("tracked.json", null);
+const tracked = list ? list.addresses.flatMap((a) => tokens.filter((t) => t.address === a)) : tokens.filter((t) => t.why === "watchlist");
 const data = new Map<string, { t: Token; mentions: Mention[]; market: Market }>();
 for (const t of tracked) {
   const market = await marketOf(t.address);
@@ -80,7 +82,7 @@ const site = {
       return {
         day: new Date(from * 1000).toISOString().slice(0, 10),
         mentions: inDay.length,
-        bySource: { reddit: inDay.filter((m) => m.source === "reddit").length, youtube: inDay.filter((m) => m.source === "youtube").length, tiktok: inDay.filter((m) => m.source === "tiktok").length },
+        bySource: Object.fromEntries((["x", "tiktok", "youtube", "reddit"] as const).map((s) => [s, inDay.filter((m) => m.source === s).length])),
         close: closes.at(-1)?.[4] ?? null,
         volume: closes.reduce((s, c) => s + c[5], 0),
       };

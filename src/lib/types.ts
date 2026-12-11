@@ -1,7 +1,7 @@
 // Shapes of the JSON files in data/. The collector scripts write them and the
 // site only reads them, so the deployed site never holds an API key.
 
-export type Source = "reddit" | "youtube" | "tiktok";
+export type Source = "x" | "tiktok" | "reddit" | "youtube";
 export type Label = "chatter" | "price" | "confirmed" | "quiet";
 
 export type Token = {
@@ -10,7 +10,7 @@ export type Token = {
   name: string;
   imageUrl: string | null;
   pool: string; // most liquid pool, used for candles
-  why: "watchlist" | "trending" | "new";
+  why: "watchlist" | "trending" | "new" | "chatter";
   addedAt: string; // ISO
 };
 

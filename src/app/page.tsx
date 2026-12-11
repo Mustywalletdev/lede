@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { Avatar, Delta, LabelChip, Spark } from "@/components/bits";
+import { Avatar, LabelChip, Spark } from "@/components/bits";
+import { LiveChange, LiveDot, LivePrice, SinceLabel } from "@/components/live";
 import { getAnchors, getSite, LABEL_ORDER, LABELS, type SiteToken } from "@/lib/data";
-import { longDate, pct, price, times, usd } from "@/lib/format";
+import { longDate, pct, times, usd } from "@/lib/format";
 import { explorerTx } from "@/lib/proof";
 
 export default async function Home() {
@@ -16,7 +17,7 @@ export default async function Home() {
       <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-rule pb-2 text-sm text-ink-2">
         <span className="font-serif italic">{longDate(site.edition)} edition</span>
         <span>
-          {site.tokens.length} Solana tokens ·{" "}
+          <LiveDot /> · {site.tokens.length} Solana tokens ·{" "}
           {anchor ? (
             <a className="link" href={explorerTx(anchor.sig, anchor.cluster)} target="_blank" rel="noreferrer">
               anchored on Solana
@@ -49,7 +50,7 @@ export default async function Home() {
         </section>
       ))}
       <p className="text-xs text-ink-3">
-        Bars: mentions a day on Reddit, YouTube and TikTok. Line: daily closing price. Last 14 days. Data by CoinGecko API.
+        Bars: mentions a day on X and TikTok. Line: daily closing price. Last 14 days. Data by CoinGecko API.
       </p>
     </div>
   );
@@ -83,7 +84,7 @@ function LeadStory({ t }: { t: SiteToken }) {
 function Table({ tokens }: { tokens: SiteToken[] }) {
   return (
     <div className="overflow-x-auto">
-      <table className="w-full min-w-[640px] text-sm">
+      <table className="w-full min-w-[720px] text-sm">
         <thead>
           <tr className="text-left text-xs text-ink-3">
             <th className="py-2 font-normal">Token</th>
@@ -91,6 +92,7 @@ function Table({ tokens }: { tokens: SiteToken[] }) {
             <th className="py-2 text-right font-normal">vs 7d avg</th>
             <th className="py-2 text-right font-normal">Price</th>
             <th className="py-2 text-right font-normal">24h</th>
+            <th className="py-2 text-right font-normal" title="Price move since today's label was written">Since label</th>
             <th className="py-2 text-right font-normal">Volume</th>
             <th className="py-2 text-right font-normal">Liquidity</th>
             <th className="py-2 pl-4 font-normal">14 days</th>
@@ -110,9 +112,14 @@ function Table({ tokens }: { tokens: SiteToken[] }) {
               </td>
               <td className="num py-2 text-right">{t.signal.chatter.m24}</td>
               <td className="num py-2 text-right text-ink-2">{times(t.signal.chatter.ratio)}</td>
-              <td className="num py-2 text-right">{price(t.signal.market.price)}</td>
               <td className="py-2 text-right">
-                <Delta v={t.signal.market.change24}>{pct(t.signal.market.change24)}</Delta>
+                <LivePrice address={t.address} fallback={t.signal.market.price} />
+              </td>
+              <td className="py-2 text-right">
+                <LiveChange address={t.address} fallback={t.signal.market.change24} />
+              </td>
+              <td className="py-2 text-right">
+                <SinceLabel address={t.address} labelPrice={t.signal.market.price} />
               </td>
               <td className="num py-2 text-right text-ink-2">{times(t.signal.market.volRatio)}</td>
               <td className="num py-2 text-right text-ink-2">{usd(t.liquidityUsd)}</td>

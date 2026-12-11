@@ -1,20 +1,27 @@
 // npm run collect: pick the tokens to watch, pull their market data from
-// CoinGecko, then search Reddit, YouTube and TikTok for them through Monid.
+// CoinGecko, then search X and TikTok for them through Monid.
 // Usage: npm run collect [-- --market-only] [-- --budget=45]
+// Monid allows 50 calls an hour, so the daily run goes in two passes an hour
+// apart. Both passes pick the same list (data/tracked.json) and the second one
+// reuses the first one's cached answers, then does the searches that are left.
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { cleanSymbol, hourlyCandles, newTokens, tokenInfo, tokensBySymbol, trendingTokens, type Found } from "../src/lib/coingecko";
+import { cleanSymbol, hourlyCandles, isBoring, newTokens, tokenInfo, tokensBySymbol, trendingTokens, type Found } from "../src/lib/coingecko";
 import { isSpam, matchToken, queries } from "../src/lib/match";
 import { hasMonid, run } from "../src/lib/monid";
-import { mentionsOf, tokensFile, writeJson } from "../src/lib/store";
+import { mentionsOf, readJson, tokensFile, writeJson } from "../src/lib/store";
 import type { Mention, Source, Token } from "../src/lib/types";
 
 const args = process.argv.slice(2);
 const MARKET_ONLY = args.includes("--market-only");
 const BUDGET = Number(args.find((a) => a.startsWith("--budget="))?.split("=")[1] ?? 45);
-const MAX_TOKENS = 15;
-const TRENDING_DAYS = 3; // a trending token stays tracked this long after it was added
+const MAX_TOKENS = 30;
+const FRESH_DAYS = 3; // a new token keeps its place this long, talked about or not
+const TALK_DAYS = 2; // after that it stays only while people are posting about it
+const DAY = 864e5;
+const today = new Date().toISOString().slice(0, 10);
+const since = (days: number) => new Date(Date.now() - days * DAY).toISOString().slice(0, 10);
 const now = new Date();
 const nowIso = now.toISOString();
 
@@ -30,31 +37,92 @@ const WATCHLIST = [
 
 const log = (...a: unknown[]) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
+// Solana addresses people paste into posts. Pump.fun ones end in "pump".
+const ADDRESS = /\b[1-9A-HJ-NP-Za-km-z]{32,44}\b/g;
+
+// Tokens people are posting contract addresses for on X right now, with how
+// many posts named each one. Two searches a day.
+async function discover(): Promise<Map<string, number>> {
+  const seen = new Map<string, number>();
+  if (MARKET_ONLY || !hasMonid()) return seen;
+  for (const q of [`solana memecoin CA after:${since(1)}`, `pump.fun CA after:${since(1)}`]) {
+    try {
+      const out = await cached<unknown>("/free/x/search", { query: q, limit: 10 });
+      for (const r of listOf(out, "posts", "results", "items")) {
+        if (isSpam(String(r.text ?? ""))) continue;
+        for (const a of new Set(String(r.text ?? "").match(ADDRESS) ?? [])) seen.set(a, (seen.get(a) ?? 0) + 1);
+      }
+    } catch (e) {
+      log(`discovery "${q}" failed: ${(e as Error).message}`);
+    }
+  }
+  return seen;
+}
+
+// Posts about a token in the last few days, from what is already stored.
+async function recentTalk(address: string, days: number) {
+  const cut = Date.now() - days * DAY;
+  return (await mentionsOf(address)).filter((m) => Date.parse(m.postedAt) >= cut).length;
+}
+
 async function pickTokens(): Promise<Token[]> {
   const known = new Map((await tokensFile()).map((t) => [t.address, { ...t, symbol: cleanSymbol(t.symbol) }]));
+  // The second pass of the day reuses the first pass's list.
+  const fixed = await readJson<{ date: string; addresses: string[] } | null>("tracked.json", null);
+  if (fixed?.date === today) {
+    const list = fixed.addresses.map((a) => known.get(a)).filter((t): t is Token => Boolean(t));
+    if (list.length) return list;
+  }
+
+  const make = (f: Found, why: Token["why"]): Token => ({ address: f.address, symbol: f.symbol, name: f.name, imageUrl: f.imageUrl, pool: f.pool, why, addedAt: nowIso });
   for (const addr of WATCHLIST) {
     if (known.has(addr)) continue;
     const i = await tokenInfo(addr);
-    if (!i.pool) continue;
-    known.set(addr, { address: addr, symbol: i.symbol, name: i.name, imageUrl: i.imageUrl, pool: i.pool, why: "watchlist", addedAt: nowIso });
+    if (i.pool) known.set(addr, { address: addr, symbol: i.symbol, name: i.name, imageUrl: i.imageUrl, pool: i.pool, why: "watchlist", addedAt: nowIso });
   }
-  const fresh = (t: Token) => t.why === "watchlist" || now.getTime() - Date.parse(t.addedAt) < TRENDING_DAYS * 864e5;
-  let tracked = [...known.values()].filter(fresh);
 
-  const add = (f: Found, why: Token["why"]) => {
-    if (tracked.length >= MAX_TOKENS || known.has(f.address) || f.reserve < 25_000) return;
-    const t: Token = { address: f.address, symbol: f.symbol, name: f.name, imageUrl: f.imageUrl, pool: f.pool, why, addedAt: nowIso };
-    known.set(f.address, t);
-    tracked.push(t);
-  };
-  const [trending, newest] = await Promise.all([trendingTokens(), newTokens()]);
+  // New candidates: what X is posting addresses for, then CoinGecko trending, then new pools.
+  const [talked, trending, newest] = await Promise.all([discover(), trendingTokens(), newTokens()]);
   log(`trending: ${trending.map((t) => t.symbol).join(", ")}`);
-  for (const f of trending) add(f, "trending");
-  // New pools are mostly noise. Only the ones already trading real volume.
-  for (const f of newest.filter((f) => f.volume24 > 250_000).slice(0, 2)) add(f, "new");
+  const fresh: Token[] = [];
+  const addNew = (t: Token) => {
+    if (known.has(t.address) && Date.now() - Date.parse(known.get(t.address)!.addedAt) < FRESH_DAYS * DAY) return;
+    if (fresh.some((x) => x.address === t.address)) return;
+    const prev = known.get(t.address);
+    const tok = prev ? { ...prev, why: t.why, addedAt: nowIso } : t;
+    known.set(tok.address, tok);
+    fresh.push(tok);
+  };
+  for (const [addr, posts] of [...talked].sort((a, b) => b[1] - a[1]).slice(0, 8)) {
+    if (WATCHLIST.includes(addr)) continue;
+    try {
+      const i = await tokenInfo(addr);
+      if (!i.pool || (i.liquidityUsd ?? 0) < 25_000 || isBoring(i.symbol, i.name)) continue;
+      log(`chatter: ${i.symbol} named in ${posts} X posts`);
+      addNew({ address: addr, symbol: cleanSymbol(i.symbol), name: i.name, imageUrl: i.imageUrl, pool: i.pool, why: "chatter", addedAt: nowIso });
+    } catch {
+      // not a token CoinGecko knows
+    }
+  }
+  for (const f of trending.filter((f) => f.reserve >= 25_000)) addNew(make(f, "trending"));
+  for (const f of newest.filter((f) => f.volume24 > 250_000).slice(0, 3)) addNew(make(f, "new"));
 
-  tracked = tracked.slice(0, MAX_TOKENS);
+  // Who keeps a place: the watchlist, anything added in the last few days, and
+  // older tokens only while people are still posting about them. When the board
+  // is full, the most talked about win and the quiet ones drop off.
+  const scored: { t: Token; talk: number; age: number }[] = [];
+  for (const t of known.values()) {
+    if ((t.why === "watchlist" && !WATCHLIST.includes(t.address)) || isBoring(t.symbol, t.name)) continue;
+    const age = (Date.now() - Date.parse(t.addedAt)) / DAY;
+    const talk = await recentTalk(t.address, TALK_DAYS);
+    if (t.why !== "watchlist" && age >= FRESH_DAYS && talk === 0) continue;
+    scored.push({ t, talk, age });
+  }
+  const rank = (x: { t: Token; talk: number; age: number }) => (x.t.why === "watchlist" ? 1e9 : 0) + x.talk * 1000 + (FRESH_DAYS - Math.min(x.age, FRESH_DAYS)) * 10;
+  const tracked = scored.sort((a, b) => rank(b) - rank(a)).slice(0, MAX_TOKENS).map((x) => x.t);
+
   await writeJson("tokens.json", [...known.values()]);
+  await writeJson("tracked.json", { date: today, addresses: tracked.map((t) => t.address) });
   return tracked;
 }
 
@@ -152,12 +220,13 @@ async function tickerTaken(t: Token): Promise<boolean> {
 
 async function searches(t: Token): Promise<[Source, string, Record<string, unknown>][]> {
   const q = queries(t);
+  // A ticker a bigger token also uses is searched by contract address on X.
+  const x = (await tickerTaken(t)) ? `"${t.address}"` : q.x;
   return [
+    // X search goes through Google, which takes a date: the last two days covers the 24 hour window.
+    ["x", "/free/x/search", { query: `${x} after:${since(2)}`, limit: 10 }],
     // Newest first: the 24 hour window needs recent posts more than popular old ones.
-    ["tiktok", "/free/tiktok/search", { query: q.tiktok, limit: 20, postedWithin: "this-month", sortBy: "date-posted" }],
-    ["youtube", "/free/youtube/search", { query: q.youtube, limit: 10 }],
-    // Reddit needs every word of the query in the post, so the bare ticker is widest.
-    ["reddit", "/free/reddit/search", { query: q.reddit, limit: 10, postedWithin: "this-month" }],
+    ["tiktok", "/free/tiktok/search", { query: q.tiktok, limit: 20, postedWithin: "this-week", sortBy: "date-posted" }],
   ];
 }
 
@@ -196,7 +265,7 @@ async function collectSocial(tokens: Token[]) {
       }
     }
   };
-  await Promise.all([worker(), worker(), worker(), worker()]);
+  await Promise.all([worker(), worker(), worker(), worker(), worker()]);
   estimateRedditDates(found, redditDated);
 
   for (const t of tokens) {
