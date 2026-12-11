@@ -106,5 +106,23 @@ console.log(`history: ${rows.length} rows (${rows.filter((r) => r.replayed).leng
 
 // Editions are also served as static files, so anyone can download the exact
 // data behind each hash at /editions/<date>.json.
-const { cp } = await import("node:fs/promises");
+const { cp, mkdir, writeFile } = await import("node:fs/promises");
 await cp("data/editions", "public/editions", { recursive: true });
+
+// Every post counted for each token on the board, served at
+// /mentions/<address>.json so anyone can check the chatter numbers.
+for (const { t, mentions } of data.values()) {
+  await mkdir("public/mentions", { recursive: true });
+  await writeFile(
+    `public/mentions/${t.address}.json`,
+    JSON.stringify(
+      {
+        token: { address: t.address, symbol: t.symbol, name: t.name },
+        note: "Posts Lede matched to this token, newest first. Spam templates are already filtered out.",
+        posts: mentions.map((m) => ({ source: m.source, url: m.url, author: m.author, postedAt: m.postedAt, dateEstimated: m.dateEstimated ?? false, matchedBy: m.matchedBy, title: m.title, text: m.text, likes: m.likes, comments: m.comments, views: m.views })),
+      },
+      null,
+      1,
+    ),
+  );
+}

@@ -130,11 +130,92 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
           </ul>
         )}
       </section>
+
+      <Sources t={t} posts={mentions.length} />
     </div>
   );
 }
 
-const SRC = { x: "X", tiktok: "TikTok", reddit: "Reddit", youtube: "YouTube" } as const;
+// Where every number on this page comes from, with links to check it.
+function Sources({ t, posts }: { t: { address: string; symbol: string; pool: string }; posts: number }) {
+  const ext = { target: "_blank", rel: "noreferrer", className: "link" } as const;
+  const rows: [string, React.ReactNode, string][] = [
+    [
+      "Live price, 24h change",
+      <>
+        CoinGecko onchain API, token price for <span className="num">{shortAddr(t.address)}</span>, refreshed every 30 seconds
+      </>,
+      "/onchain/simple/networks/solana/token_price",
+    ],
+    [
+      "Price history, volume, Since label",
+      <>
+        Hourly candles of {t.symbol}&apos;s main pool,{" "}
+        <a href={`https://www.geckoterminal.com/solana/pools/${t.pool}`} {...ext}>
+          {shortAddr(t.pool)} on GeckoTerminal
+        </a>
+      </>,
+      "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+    ],
+    [
+      "Liquidity, name, logo",
+      <>
+        Token data, also on{" "}
+        <a href={`https://www.coingecko.com/en/coins/solana/${t.address}`} {...ext}>
+          CoinGecko
+        </a>
+      </>,
+      "/onchain/networks/solana/tokens/{address}",
+    ],
+    ["Which token owns the ticker", <>Pool search, ranked by 24h trading volume so copycat tokens don&apos;t win</>, "/onchain/search/pools"],
+    [
+      "Mentions",
+      <>
+        X posts from the last two days and TikTok videos from the last week, searched through{" "}
+        <a href="https://monid.ai" {...ext}>
+          Monid
+        </a>
+        . Every post counted ({posts}) is listed above and{" "}
+        <a href={`/mentions/${t.address}.json`} {...ext}>
+          downloadable here
+        </a>
+        .
+      </>,
+      "Monid /free/x/search, /free/tiktok/search",
+    ],
+    [
+      "Labels",
+      <>
+        Each morning&apos;s edition is downloadable and its hash is on Solana: see{" "}
+        <Link href="/proof" className="link">
+          Proof
+        </Link>
+      </>,
+      "Solana Memo program",
+    ],
+  ];
+  return (
+    <section>
+      <h2 className="mb-3 border-b border-ink pb-1 font-serif text-xl font-semibold">Sources</h2>
+      <table className="w-full text-sm">
+        <tbody>
+          {rows.map(([what, from, api]) => (
+            <tr key={what} className="border-t border-rule align-top first:border-t-0">
+              <td className="w-44 py-2 pr-4 text-ink-3">{what}</td>
+              <td className="py-2">
+                {from}
+                <span className="num mt-0.5 block text-xs text-ink-3">{api}</span>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="mt-2 text-xs text-ink-3">Data by CoinGecko API.</p>
+    </section>
+  );
+}
+
+const SRC ={ x: "X", tiktok: "TikTok", reddit: "Reddit", youtube: "YouTube" } as const;
 const SRC_COLOR = { x: "var(--price)", tiktok: "var(--ink)", reddit: "var(--chatter)", youtube: "var(--chatter)" } as const;
 
 function Post({ m, now }: { m: Mention; now: number }) {
