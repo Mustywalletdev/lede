@@ -65,7 +65,7 @@ jobs:
         run: |
           git config user.name "lede-bot"
           git config user.email "lede-bot@users.noreply.github.com"
-          git add data public/editions
+          git add data public
           git diff --cached --quiet || git commit -m "${{ env.FIRST == 'true' && 'Collect' || env.REFRESH == 'true' && 'Refresh' || 'Edition' }} $(date -u +%F)"
-          git pull --rebase
+          git pull --rebase --autostash
           git push
