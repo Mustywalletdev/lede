@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T16:58:49.770Z",
+ "updatedAt": "2026-12-11T17:08:27.244Z",
  "edition": "2026-12-11",
  "tokens": [
   {
@@ -21,9 +21,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.11485252411862495,
-     "change24": -0.0303,
-     "volRatio": 0.44,
+     "price": 0.11406186827717779,
+     "change24": -0.0365,
+     "volRatio": 0.45,
      "moving": false
     }
    },
@@ -221,9 +221,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.0000018527233751519726,
-     "change24": -0.0114,
-     "volRatio": 0.59,
+     "price": 0.0000018520656160814204,
+     "change24": -0.0158,
+     "volRatio": 0.61,
      "moving": false
     }
    },
@@ -421,9 +421,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.02455006671157575,
-     "change24": 0.0203,
-     "volRatio": 0.53,
+     "price": 0.02424145267682495,
+     "change24": -0.0018,
+     "volRatio": 0.52,
      "moving": false
     }
    },
@@ -621,9 +621,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.055611814618123895,
-     "change24": -0.0354,
-     "volRatio": 0.25,
+     "price": 0.05518357481805076,
+     "change24": -0.0465,
+     "volRatio": 0.24,
      "moving": false
     }
    },
@@ -821,9 +821,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.003226483310880329,
-     "change24": -0.0353,
-     "volRatio": 0.23,
+     "price": 0.0032302151463726786,
+     "change24": -0.0223,
+     "volRatio": 0.25,
      "moving": false
     }
    },
@@ -1021,9 +1021,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.018681343583940024,
-     "change24": -0.0371,
-     "volRatio": 0.79,
+     "price": 0.018524571330210498,
+     "change24": -0.0215,
+     "volRatio": 0.74,
      "moving": false
     }
    },
@@ -1221,9 +1221,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.015025486597318415,
-     "change24": 0.1067,
-     "volRatio": 0.85,
+     "price": 0.015942684593551297,
+     "change24": 0.0959,
+     "volRatio": 0.86,
      "moving": false
     }
    },
@@ -1421,7 +1421,7 @@
      "rising": true
     },
     "market": {
-     "price": 0.00034308306475098647,
+     "price": 0.0003132382969955353,
      "change24": null,
      "volRatio": null,
      "moving": false
@@ -1600,7 +1600,7 @@
     }
    ],
    "mentionCount": 12,
-   "labelPrice": 0.00034308306475098647
+   "labelPrice": 0.0003132382969955353
   },
   {
    "address": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
@@ -1615,15 +1615,15 @@
     "symbol": "FLOAT",
     "label": "quiet",
     "chatter": {
-     "m24": 1,
-     "baseline": 0,
-     "ratio": 2,
+     "m24": 0,
+     "baseline": 0.14,
+     "ratio": 0.88,
      "rising": false
     },
     "market": {
-     "price": 0.0009980586097706962,
-     "change24": -0.0421,
-     "volRatio": 0.69,
+     "price": 0.0009640504164376306,
+     "change24": -0.1102,
+     "volRatio": 0.66,
      "moving": false
     }
    },
@@ -1800,7 +1800,7 @@
     }
    ],
    "mentionCount": 1,
-   "labelPrice": 0.0009980586097706962
+   "labelPrice": 0.0009640504164376306
   },
   {
    "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
@@ -1815,14 +1815,14 @@
     "symbol": "QEPE",
     "label": "price",
     "chatter": {
-     "m24": 1,
-     "baseline": 1.14,
-     "ratio": 0.93,
+     "m24": 0,
+     "baseline": 1.29,
+     "ratio": 0.44,
      "rising": false
     },
     "market": {
-     "price": 0.00022954640927580114,
-     "change24": -0.4329,
+     "price": 0.0002794237599583532,
+     "change24": -0.1636,
      "volRatio": null,
      "moving": true
     }
@@ -2000,7 +2000,7 @@
     }
    ],
    "mentionCount": 9,
-   "labelPrice": 0.00022954640927580114
+   "labelPrice": 0.0002794237599583532
   },
   {
    "address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
@@ -2021,7 +2021,7 @@
      "rising": false
     },
     "market": {
-     "price": 0.0012759266566859326,
+     "price": 0.0005955349144883352,
      "change24": null,
      "volRatio": null,
      "moving": false
@@ -2200,7 +2200,7 @@
     }
    ],
    "mentionCount": 1,
-   "labelPrice": 0.0012759266566859326
+   "labelPrice": 0.0005955349144883352
   },
   {
    "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
@@ -2221,9 +2221,9 @@
      "rising": true
     },
     "market": {
-     "price": 0.0003084844558740685,
-     "change24": 1.5475,
-     "volRatio": 1.01,
+     "price": 0.00032939792407668544,
+     "change24": 1.8179,
+     "volRatio": 1.04,
      "moving": true
     }
    },
@@ -2400,7 +2400,7 @@
     }
    ],
    "mentionCount": 10,
-   "labelPrice": 0.0003084844558740685
+   "labelPrice": 0.00032939792407668544
   },
   {
    "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
@@ -2421,9 +2421,9 @@
      "rising": true
     },
     "market": {
-     "price": 0.004725858058360018,
-     "change24": -0.0711,
-     "volRatio": 4.39,
+     "price": 0.0052497539276764905,
+     "change24": -0.0926,
+     "volRatio": 3.68,
      "moving": true
     }
    },
@@ -2600,7 +2600,7 @@
     }
    ],
    "mentionCount": 8,
-   "labelPrice": 0.004725858058360018
+   "labelPrice": 0.0052497539276764905
   },
   {
    "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
@@ -2613,7 +2613,7 @@
    "signal": {
     "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
     "symbol": "LDR",
-    "label": "price",
+    "label": "quiet",
     "chatter": {
      "m24": 1,
      "baseline": 1,
@@ -2621,10 +2621,10 @@
      "rising": false
     },
     "market": {
-     "price": 0.00014183496679386791,
-     "change24": 0.2152,
-     "volRatio": 0.26,
-     "moving": true
+     "price": 0.00015077649945358405,
+     "change24": 0.0179,
+     "volRatio": 0.23,
+     "moving": false
     }
    },
    "liquidityUsd": 13771.602331989785,
@@ -2800,7 +2800,7 @@
     }
    ],
    "mentionCount": 8,
-   "labelPrice": 0.00014183496679386791
+   "labelPrice": 0.00015077649945358405
   },
   {
    "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
@@ -2821,9 +2821,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.0011689906622939488,
-     "change24": -0.2631,
-     "volRatio": 1.96,
+     "price": 0.0013079052160770866,
+     "change24": -0.169,
+     "volRatio": 1.95,
      "moving": true
     }
    },
@@ -3000,7 +3000,7 @@
     }
    ],
    "mentionCount": 4,
-   "labelPrice": 0.0011689906622939488
+   "labelPrice": 0.0013079052160770866
   },
   {
    "address": "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW",
@@ -3021,9 +3021,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.003967264882957837,
-     "change24": -0.0304,
-     "volRatio": 0.79,
+     "price": 0.003987180275236124,
+     "change24": -0.0356,
+     "volRatio": 0.78,
      "moving": false
     }
    },
@@ -3200,7 +3200,7 @@
     }
    ],
    "mentionCount": 0,
-   "labelPrice": 0.003967264882957837
+   "labelPrice": 0.003987180275236124
   },
   {
    "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -3221,8 +3221,8 @@
      "rising": false
     },
     "market": {
-     "price": 0.0009206364400527484,
-     "change24": -0.5271,
+     "price": 0.0008710381389442576,
+     "change24": -0.4439,
      "volRatio": 0.42,
      "moving": true
     }
@@ -3413,7 +3413,7 @@
    "signal": {
     "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
     "symbol": "CLAUDIA",
-    "label": "confirmed",
+    "label": "chatter",
     "chatter": {
      "m24": 3,
      "baseline": 0.71,
@@ -3421,10 +3421,10 @@
      "rising": true
     },
     "market": {
-     "price": 0.010080324161965845,
-     "change24": -0.1832,
-     "volRatio": 0.63,
-     "moving": true
+     "price": 0.010773914839071815,
+     "change24": -0.1475,
+     "volRatio": 0.65,
+     "moving": false
     }
    },
    "liquidityUsd": 352282.931464119,
@@ -3621,8 +3621,8 @@
      "rising": true
     },
     "market": {
-     "price": 0.00012205485710012658,
-     "change24": 0.0385,
+     "price": 0.00012648594059873436,
+     "change24": 0.1368,
      "volRatio": 0.37,
      "moving": false
     }
@@ -3821,9 +3821,9 @@
      "rising": true
     },
     "market": {
-     "price": 0.0027481082029373765,
-     "change24": 0.0718,
-     "volRatio": 0.51,
+     "price": 0.0028030447208578684,
+     "change24": 0.0827,
+     "volRatio": 0.5,
      "moving": false
     }
    },
@@ -4013,7 +4013,7 @@
    "signal": {
     "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
     "symbol": "FUNNY",
-    "label": "confirmed",
+    "label": "chatter",
     "chatter": {
      "m24": 5,
      "baseline": 0.43,
@@ -4021,10 +4021,10 @@
      "rising": true
     },
     "market": {
-     "price": 0.00046858222869509855,
-     "change24": 0.1562,
-     "volRatio": 1.93,
-     "moving": true
+     "price": 0.0004590004644472362,
+     "change24": 0.1419,
+     "volRatio": 1.94,
+     "moving": false
     }
    },
    "liquidityUsd": 22064.65952954081,
@@ -4213,18 +4213,18 @@
    "signal": {
     "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
     "symbol": "STONK",
-    "label": "confirmed",
+    "label": "chatter",
     "chatter": {
-     "m24": 4,
-     "baseline": 0.43,
-     "ratio": 3.5,
+     "m24": 3,
+     "baseline": 0.57,
+     "ratio": 2.55,
      "rising": true
     },
     "market": {
-     "price": 0.050896161828615165,
-     "change24": -0.1638,
-     "volRatio": 0.94,
-     "moving": true
+     "price": 0.051025301416271006,
+     "change24": -0.1485,
+     "volRatio": 0.86,
+     "moving": false
     }
    },
    "liquidityUsd": 2456808.305040572,
@@ -4421,9 +4421,9 @@
      "rising": true
     },
     "market": {
-     "price": 0.003855432705601979,
-     "change24": 5.9215,
-     "volRatio": 126.9,
+     "price": 0.00377106765207392,
+     "change24": 5.7466,
+     "volRatio": 129.64,
      "moving": true
     }
    },
@@ -4621,9 +4621,9 @@
      "rising": false
     },
     "market": {
-     "price": 0.0744533997263044,
-     "change24": -0.0643,
-     "volRatio": 0.36,
+     "price": 0.072408337750406,
+     "change24": -0.0967,
+     "volRatio": 0.38,
      "moving": false
     }
    },

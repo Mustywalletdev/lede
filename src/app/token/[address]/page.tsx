@@ -24,9 +24,12 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
   const { address } = await params;
   const data = await getToken(address);
   if (!data) notFound();
-  const { token: t, mentions, history } = data;
+  const { token: t, history } = data;
   const s = t.signal;
   const now = Date.parse(t.daily.at(-1)?.day ?? "") + 86400e3;
+  // Only the 14 days the chart covers. Older posts never count toward a label.
+  const since = Date.parse(t.daily[0]?.day ?? "");
+  const mentions = data.mentions.filter((m) => Date.parse(m.postedAt) >= since);
 
   return (
     <div className="space-y-10">
@@ -120,8 +123,9 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
 
       <section>
         <h2 className="mb-3 border-b border-ink pb-1 font-serif text-xl font-semibold">What people are saying</h2>
+        <p className="-mt-1 mb-2 text-xs text-ink-3">Posts from the last 14 days, newest first. Labels count the last 24 hours against the 7 days before.</p>
         {mentions.length === 0 ? (
-          <p className="font-serif text-ink-2">No posts about {t.symbol} found on X or TikTok yet.</p>
+          <p className="font-serif text-ink-2">No posts about {t.symbol} found on X or TikTok in the last 14 days.</p>
         ) : (
           <ul className="divide-y divide-rule">
             {mentions.slice(0, 30).map((m) => (
@@ -175,7 +179,7 @@ function Sources({ t, posts }: { t: { address: string; symbol: string; pool: str
         <a href="https://monid.ai" {...ext}>
           Monid
         </a>
-        . Every post counted ({posts}) is listed above and{" "}
+        . The {posts} posts from the last 14 days are listed above and{" "}
         <a href={`/mentions/${t.address}.json`} {...ext}>
           downloadable here
         </a>

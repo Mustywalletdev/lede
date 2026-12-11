@@ -118,8 +118,8 @@ for (const { t, mentions } of data.values()) {
     JSON.stringify(
       {
         token: { address: t.address, symbol: t.symbol, name: t.name },
-        note: "Posts Lede matched to this token, newest first. Spam templates are already filtered out.",
-        posts: mentions.map((m) => ({ source: m.source, url: m.url, author: m.author, postedAt: m.postedAt, dateEstimated: m.dateEstimated ?? false, matchedBy: m.matchedBy, title: m.title, text: m.text, likes: m.likes, comments: m.comments, views: m.views })),
+        note: "Posts Lede matched to this token in the 14 days the site shows, newest first. Spam templates are already filtered out.",
+        posts: mentions.filter((m) => Date.parse(m.postedAt) >= (dayStart - 13 * DAY) * 1000).map((m) => ({ source: m.source, url: m.url, author: m.author, postedAt: m.postedAt, dateEstimated: m.dateEstimated ?? false, matchedBy: m.matchedBy, title: m.title, text: m.text, likes: m.likes, comments: m.comments, views: m.views })),
       },
       null,
       1,
