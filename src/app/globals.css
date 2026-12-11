@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f5f1e8;
+  --paper-2: #ece6d8;
+  --ink: #1a1813;
+  --ink-2: #57524a;
+  --ink-3: #8b8578;
+  --rule: #d6cfbf;
+  --chatter: #b3261e;
+  --price: #1f4f8a;
+  --confirmed: #2e6a3b;
+  --quiet: #8b8578;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
+  --color-chatter: var(--chatter);
+  --color-price: var(--price);
+  --color-confirmed: var(--confirmed);
+  --color-quiet: var(--quiet);
+  --font-serif: var(--font-newsreader);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.num {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.smallcaps {
+  font-variant: all-small-caps;
+  letter-spacing: 0.06em;
+}
+
+a.link {
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+a.link:hover {
+  text-decoration-color: var(--ink);
+}

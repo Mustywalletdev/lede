@@ -1,0 +1,36 @@
+{
+  "name": "lede",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "collect": "node --env-file-if-exists=.env.local --import tsx scripts/collect.mts",
+    "score": "node --env-file-if-exists=.env.local --import tsx scripts/score.mts",
+    "anchor": "node --env-file-if-exists=.env.local --import tsx scripts/anchor.mts",
+    "daily": "npm run collect && npm run score && npm run anchor",
+    "keygen": "node --env-file-if-exists=.env.local --import tsx scripts/keygen.mts"
+  },
+  "dependencies": {
+    "@solana-program/memo": "^0.16.0",
+    "@solana/kit": "^8.6.0",
+    "geist": "^1.9.2",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

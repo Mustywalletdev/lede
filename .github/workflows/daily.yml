@@ -1,0 +1,53 @@
+# Writes the day's edition: collect, label, anchor on Solana, then commit the
+# data. Vercel redeploys from the commit.
+name: daily edition
+
+on:
+  schedule:
+    - cron: "0 7 * * *" # 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Monid responses are cached for 12 hours, so a rerun on the same day spends no quota.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: monid-${{ github.run_id }}
+          restore-keys: monid-
+      - name: collect
+        run: npm run collect -- --budget=45
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
+      - name: score
+        run: npm run score
+      - name: anchor
+        run: npm run anchor
+        env:
+          LEDE_SECRET_KEY: ${{ secrets.LEDE_SECRET_KEY }}
+          SOLANA_CLUSTER: ${{ vars.SOLANA_CLUSTER || 'devnet' }}
+          SOLANA_RPC_URL: ${{ secrets.SOLANA_RPC_URL }}
+      - name: commit
+        run: |
+          git config user.name "lede-bot"
+          git config user.email "lede-bot@users.noreply.github.com"
+          git add data public/editions
+          git diff --cached --quiet || git commit -m "Edition $(date -u +%F)"
+          git push
