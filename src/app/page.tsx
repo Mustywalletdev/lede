@@ -81,49 +81,69 @@ function LeadStory({ t }: { t: SiteToken }) {
   );
 }
 
+// Every section's table uses the same fixed columns, so they line up down the page.
+const COLS: [string, string, string?][] = [
+  ["Token", "w-[23%]"],
+  ["Mentions 24h", "w-[9%]", "right"],
+  ["vs 7d avg", "w-[8%]", "right"],
+  ["Price", "w-[11%]", "right"],
+  ["24h", "w-[8%]", "right"],
+  ["Since label", "w-[9%]", "right"],
+  ["Volume", "w-[7%]", "right"],
+  ["Liquidity", "w-[9%]", "right"],
+  ["14 days", "w-[16%]"],
+];
+
 function Table({ tokens }: { tokens: SiteToken[] }) {
+  const cell = "py-2 align-middle";
+  const r = `${cell} num text-right`;
   return (
     <div className="overflow-x-auto">
-      <table className="w-full min-w-[720px] text-sm">
+      <table className="w-full min-w-[860px] table-fixed text-sm">
+        <colgroup>
+          {COLS.map(([k, w]) => (
+            <col key={k} className={w} />
+          ))}
+        </colgroup>
         <thead>
-          <tr className="text-left text-xs text-ink-3">
-            <th className="py-2 font-normal">Token</th>
-            <th className="py-2 text-right font-normal">Mentions 24h</th>
-            <th className="py-2 text-right font-normal">vs 7d avg</th>
-            <th className="py-2 text-right font-normal">Price</th>
-            <th className="py-2 text-right font-normal">24h</th>
-            <th className="py-2 text-right font-normal" title="Price move since this morning's edition was written">Since label</th>
-            <th className="py-2 text-right font-normal">Volume</th>
-            <th className="py-2 text-right font-normal">Liquidity</th>
-            <th className="py-2 pl-4 font-normal">14 days</th>
+          <tr className="text-xs text-ink-3">
+            {COLS.map(([k, , align]) => (
+              <th
+                key={k}
+                className={`whitespace-nowrap py-2 font-normal ${align === "right" ? "text-right" : "text-left"} ${k === "14 days" ? "pl-6" : ""}`}
+                title={k === "Since label" ? "Price move since this morning's edition was written" : undefined}
+              >
+                {k}
+              </th>
+            ))}
           </tr>
         </thead>
         <tbody>
           {tokens.map((t) => (
             <tr key={t.address} className="border-t border-rule">
-              <td className="py-2">
-                <Link href={`/token/${t.address}`} className="flex items-center gap-2 hover:underline">
+              <td className={cell}>
+                <Link href={`/token/${t.address}`} className="flex min-w-0 items-center gap-2 hover:underline">
                   <Avatar src={t.imageUrl} symbol={t.symbol} />
-                  <span>
-                    <span className="font-medium">{t.symbol}</span>
-                    <span className="block max-w-36 truncate text-xs text-ink-3">{t.name}</span>
+                  <span className="min-w-0">
+                    <span className="block truncate font-medium">{t.symbol}</span>
+                    <span className="block truncate text-xs text-ink-3">{t.name}</span>
                   </span>
                 </Link>
               </td>
-              <td className="num py-2 text-right">{t.signal.chatter.m24}</td>
-              <td className="num py-2 text-right text-ink-2">{times(t.signal.chatter.ratio)}</td>
-              <td className="py-2 text-right">
+              <td className={r}>{t.signal.chatter.m24}</td>
+              <td className={`${r} text-ink-2`}>{times(t.signal.chatter.ratio)}</td>
+              <td className={r}>
                 <LivePrice address={t.address} fallback={t.signal.market.price} />
               </td>
-              <td className="py-2 text-right">
+              <td className={r}>
                 <LiveChange address={t.address} fallback={t.signal.market.change24} />
               </td>
-              <td className="py-2 text-right">
+              <td className={r}>
                 <SinceLabel address={t.address} labelPrice={t.labelPrice ?? t.signal.market.price} />
               </td>
-              <td className="num py-2 text-right text-ink-2">{times(t.signal.market.volRatio)}</td>
-              <td className="num py-2 text-right text-ink-2">{usd(t.liquidityUsd)}</td>
-              <td className="py-2 pl-4">
+              <td className={`${r} text-ink-2`}>{times(t.signal.market.volRatio)}</td>
+              <td className={`${r} text-ink-2`}>{usd(t.liquidityUsd)}</td>
+              <td className={`${cell} pl-6`}>
                 <Spark days={t.daily} label={t.signal.label} width={120} height={28} />
               </td>
             </tr>
