@@ -32,10 +32,10 @@ export function Avatar({ src, symbol, size = 28 }: { src: string | null; symbol:
   return <img src={src} alt="" width={size} height={size} className="shrink-0 rounded-full bg-paper-2 object-cover" style={{ width: size, height: size }} />;
 }
 
-// Mentions per day as bars, closing price as a line, on one small chart.
-export function Spark({ days, width = 150, height = 36, label }: { days: Day[]; width?: number; height?: number; label: Label }) {
-  const maxM = Math.max(1, ...days.map((d) => d.mentions));
+// Closing price as a line, green when it ended higher than it started and red when lower.
+export function Spark({ days, width = 150, height = 36 }: { days: Day[]; width?: number; height?: number; label?: Label }) {
   const closes = days.map((d) => d.close).filter((c): c is number => c != null);
+  if (closes.length < 2) return <svg width={width} height={height} aria-hidden />;
   const lo = Math.min(...closes);
   const hi = Math.max(...closes);
   const w = width / days.length;
@@ -43,13 +43,10 @@ export function Spark({ days, width = 150, height = 36, label }: { days: Day[]; 
     .map((d, i) => (d.close == null ? null : `${(i + 0.5) * w},${hi === lo ? height / 2 : height - 3 - ((d.close - lo) / (hi - lo)) * (height - 6)}`))
     .filter(Boolean)
     .join(" ");
+  const up = closes.at(-1)! >= closes[0];
   return (
     <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} aria-hidden className="overflow-visible">
-      {days.map((d, i) => {
-        const h = (d.mentions / maxM) * (height - 2);
-        return <rect key={d.day} x={i * w + 1} y={height - h} width={Math.max(1, w - 2)} height={h} fill={COLOR[label === "quiet" ? "chatter" : label]} opacity={0.28} />;
-      })}
-      <polyline points={pts} fill="none" stroke="var(--ink)" strokeWidth={1.25} strokeLinejoin="round" />
+      <polyline points={pts} fill="none" stroke={up ? "var(--confirmed)" : "var(--chatter)"} strokeWidth={1.5} strokeLinejoin="round" strokeLinecap="round" />
     </svg>
   );
 }

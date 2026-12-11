@@ -50,7 +50,7 @@ export default async function Home() {
         </section>
       ))}
       <p className="text-xs text-ink-3">
-        Bars: mentions a day on X and TikTok. Line: daily closing price. Last 14 days. Data by CoinGecko API.
+        Lines: daily closing price over the last 14 days, green if it ended higher and red if lower. Data by CoinGecko API.
       </p>
     </div>
   );

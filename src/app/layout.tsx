@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Newsreader } from "next/font/google";
 import Link from "next/link";
 import { LiveProvider, Ticker } from "@/components/live";
+import { ThemeSwitch, themeScript } from "@/components/theme";
 import { getSite } from "@/lib/data";
 import "./globals.css";
 
@@ -26,11 +27,17 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   const site = await getSite();
   const strip = site.tokens.map((t) => ({ address: t.address, symbol: t.symbol, price: t.signal.market.price, change24: t.signal.market.change24 }));
   return (
-    <html lang="en" className={`${sans.variable} ${mono.variable} ${serif.variable} antialiased`}>
+    <html lang="en" className={`${sans.variable} ${mono.variable} ${serif.variable} antialiased`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className="min-h-screen">
         <LiveProvider>
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
-          <header className="border-b-4 border-double border-ink pt-6 pb-3 text-center">
+          <header className="relative border-b-4 border-double border-ink pt-6 pb-3 text-center">
+            <div className="absolute top-3 right-0">
+              <ThemeSwitch />
+            </div>
             <Link href="/" className="font-serif text-6xl font-semibold tracking-tight sm:text-7xl">
               Lede
             </Link>

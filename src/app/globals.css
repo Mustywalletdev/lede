@@ -13,6 +13,25 @@
   --quiet: #8b8578;
 }
 
+/* Night: the same newspaper, printed on dark stock. */
+:root[data-theme="dark"] {
+  --paper: #15140f;
+  --paper-2: #211f19;
+  --ink: #ece6d8;
+  --ink-2: #b8b09f;
+  --ink-3: #878071;
+  --rule: #353128;
+  --chatter: #e5675f;
+  --price: #79a8e0;
+  --confirmed: #66b877;
+  --quiet: #878071;
+  color-scheme: dark;
+}
+
+body {
+  transition: background-color 0.25s, color 0.25s;
+}
+
 @theme inline {
   --color-paper: var(--paper);
   --color-paper-2: var(--paper-2);

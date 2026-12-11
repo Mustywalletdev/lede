@@ -71,7 +71,7 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
       <section>
         <h2 className="mb-3 border-b border-ink pb-1 font-serif text-xl font-semibold">Talk against price, last 14 days</h2>
         <Chart days={t.daily} />
-        <p className="mt-2 text-xs text-ink-3">Bars: mentions a day by source. Line: daily closing price, data by CoinGecko API.</p>
+        <p className="mt-2 text-xs text-ink-3">Solid line: daily closing price, data by CoinGecko API. Dashed line: mentions a day.</p>
       </section>
 
       <section>
@@ -135,7 +135,7 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
 }
 
 const SRC = { x: "X", tiktok: "TikTok", reddit: "Reddit", youtube: "YouTube" } as const;
-const SRC_COLOR = { x: "#1d4e89", tiktok: "#1a1813", reddit: "#c2491d", youtube: "#9b1c1c" } as const;
+const SRC_COLOR = { x: "var(--price)", tiktok: "var(--ink)", reddit: "var(--chatter)", youtube: "var(--chatter)" } as const;
 
 function Post({ m, now }: { m: Mention; now: number }) {
   const eng = [m.views != null && `${compact(m.views)} views`, m.likes != null && `${compact(m.likes)} likes`, m.comments != null && `${compact(m.comments)} comments`].filter(Boolean);
@@ -159,36 +159,43 @@ function compact(n: number) {
   return Intl.NumberFormat("en", { notation: "compact" }).format(n);
 }
 
+// Two lines on one chart: daily closing price (solid) and mentions a day
+// (dashed), each on its own scale.
 function Chart({ days }: { days: Day[] }) {
   const W = 900;
   const H = 240;
-  const pad = { l: 8, r: 64, t: 10, b: 24 };
+  const pad = { l: 40, r: 64, t: 12, b: 24 };
   const iw = W - pad.l - pad.r;
   const ih = H - pad.t - pad.b;
   const maxM = Math.max(1, ...days.map((d) => d.mentions));
   const closes = days.map((d) => d.close).filter((c): c is number => c != null);
   const lo = Math.min(...closes);
   const hi = Math.max(...closes);
-  const bw = iw / days.length;
+  const step = iw / Math.max(1, days.length - 1);
+  const x = (i: number) => pad.l + i * step;
   const y = (c: number) => pad.t + (hi === lo ? ih / 2 : ih - ((c - lo) / (hi - lo)) * ih);
-  const line = days.map((d, i) => (d.close == null ? null : `${pad.l + (i + 0.5) * bw},${y(d.close)}`)).filter(Boolean).join(" ");
-  const order = ["x", "tiktok", "youtube", "reddit"] as const;
-  const fill = { x: "#8fb0d6", tiktok: "#b9b2a3", reddit: "#e3a98f", youtube: "#d48c8c" };
-  const shown = order.filter((s) => days.some((d) => (d.bySource[s] ?? 0) > 0));
+  const ym = (m: number) => pad.t + ih - (m / maxM) * ih;
+  const line = days.map((d, i) => (d.close == null ? null : `${x(i)},${y(d.close)}`)).filter(Boolean).join(" ");
+  const talk = days.map((d, i) => `${x(i)},${ym(d.mentions)}`).join(" ");
+  const anyTalk = days.some((d) => d.mentions > 0);
   return (
     <div>
-      <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Mentions per day and closing price">
-        {days.map((d, i) => {
-          let acc = 0;
-          return order.map((src) => {
-            const v = d.bySource[src] ?? 0;
-            const h = (v / maxM) * ih;
-            const yy = pad.t + ih - acc - h;
-            acc += h;
-            return v ? <rect key={d.day + src} x={pad.l + i * bw + 3} y={yy} width={bw - 6} height={h} fill={fill[src]} /> : null;
-          });
-        })}
-        <polyline points={line} fill="none" stroke="var(--ink)" strokeWidth={2} strokeLinejoin="round" />
+      <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Closing price and mentions per day">
+        {[0, 0.5, 1].map((f) => (
+          <line key={f} x1={pad.l} x2={W - pad.r} y1={pad.t + f * ih} y2={pad.t + f * ih} stroke="var(--rule)" strokeWidth={1} />
+        ))}
+        {anyTalk && (
+          <>
+            <polyline points={talk} fill="none" stroke="var(--chatter)" strokeWidth={2} strokeDasharray="5 4" strokeLinejoin="round" />
+            <text x={pad.l - 6} y={pad.t + 4} textAnchor="end" className="num" fontSize={11} fill="var(--chatter)">
+              {maxM}
+            </text>
+            <text x={pad.l - 6} y={pad.t + ih + 4} textAnchor="end" className="num" fontSize={11} fill="var(--chatter)">
+              0
+            </text>
+          </>
+        )}
+        <polyline points={line} fill="none" stroke="var(--ink)" strokeWidth={2.25} strokeLinejoin="round" strokeLinecap="round" />
         {closes.length > 0 && (
           <>
             <text x={W - pad.r + 6} y={y(hi) + 4} className="num" fontSize={11} fill="var(--ink-2)">
@@ -201,27 +208,20 @@ function Chart({ days }: { days: Day[] }) {
         )}
         {days.map((d, i) =>
           i % 2 === 0 ? (
-            <text key={d.day} x={pad.l + (i + 0.5) * bw} y={H - 6} textAnchor="middle" fontSize={11} fill="var(--ink-3)">
+            <text key={d.day} x={x(i)} y={H - 6} textAnchor="middle" fontSize={11} fill="var(--ink-3)">
               {shortDate(d.day)}
             </text>
           ) : null,
         )}
-        {days.some((d) => d.mentions > 0) && (
-          <text x={pad.l + 2} y={pad.t + 10} fontSize={11} fill="var(--ink-3)">
-            {maxM} mentions
-          </text>
-        )}
       </svg>
       <div className="mt-1 flex gap-4 text-xs text-ink-2">
-        {(shown.length ? shown : (["x", "tiktok"] as const)).map((s) => (
-          <span key={s} className="flex items-center gap-1.5">
-            <span className="inline-block size-2.5" style={{ background: fill[s] }} />
-            {SRC[s]}
-          </span>
-        ))}
         <span className="flex items-center gap-1.5">
           <span className="inline-block h-0.5 w-4 bg-ink" />
           Price
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="inline-block w-4 border-t-2 border-dashed border-chatter" />
+          Mentions a day (X and TikTok)
         </span>
       </div>
     </div>
