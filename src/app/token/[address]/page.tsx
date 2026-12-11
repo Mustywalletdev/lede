@@ -54,7 +54,7 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
         </div>
       </header>
 
-      <section className="grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-rule bg-rule sm:grid-cols-4 lg:grid-cols-7">
+      <section className="grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-rule bg-rule sm:grid-cols-4">
         {[
           ["Mentions 24h", String(s.chatter.m24)],
           ["7d daily avg", s.chatter.baseline.toFixed(1)],
@@ -63,6 +63,7 @@ async function TokenBody({ params }: { params: Promise<{ address: string }> }) {
           ["Price 24h", <LiveChange key="c" address={t.address} fallback={s.market.change24} />],
           ["Volume vs 7d", times(s.market.volRatio)],
           ["Liquidity", usd(t.liquidityUsd)],
+          ["FDV", usd(t.fdvUsd)],
         ].map(([k, v]) => [k as string, v as React.ReactNode] as const).map(([k, v]) => (
           <div key={k} className="bg-paper p-3">
             <p className="text-xs text-ink-3">{k}</p>
