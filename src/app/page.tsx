@@ -8,7 +8,7 @@ import { explorerTx } from "@/lib/proof";
 export default async function Home() {
   const [site, anchors] = await Promise.all([getSite(), getAnchors()]);
   if (site.tokens.length === 0) return <p className="font-serif text-xl text-ink-2">The first edition hasn&apos;t been written yet.</p>;
-  const anchor = anchors.find((a) => a.date === site.edition);
+  const anchor = anchors.find((a) => a.date === site.edition && a.cluster === "mainnet-beta") ?? anchors.find((a) => a.date === site.edition);
   const by = (l: string) => site.tokens.filter((t) => t.signal.label === l);
   const lead = [...by("chatter"), ...by("confirmed"), ...by("price")][0];
 
