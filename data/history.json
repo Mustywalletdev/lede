@@ -10,6 +10,696 @@
    "rising": false
   },
   "market": {
+   "price": 0.0000019120178818168058,
+   "change24": -0.0002,
+   "volRatio": 0.26,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "symbol": "WIF",
+  "label": "quiet",
+  "chatter": {
+   "m24": 1,
+   "baseline": 0.86,
+   "ratio": 1.08,
+   "rising": false
+  },
+  "market": {
+   "price": 0.1139478487863398,
+   "change24": 0.0027,
+   "volRatio": 0.32,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "symbol": "PENGU",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.57,
+   "ratio": 0.64,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0032749042213225292,
+   "change24": 0.0167,
+   "volRatio": 0.47,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+  "symbol": "POPCAT",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.29,
+   "ratio": 0.78,
+   "rising": false
+  },
+  "market": {
+   "price": 0.02456127441033853,
+   "change24": 0.0036,
+   "volRatio": 0.41,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "symbol": "Fartcoin",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.57,
+   "ratio": 0.64,
+   "rising": false
+  },
+  "market": {
+   "price": 0.05844692913374588,
+   "change24": 0.0589,
+   "volRatio": 0.58,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+  "symbol": "MOONCAT",
+  "label": "confirmed",
+  "chatter": {
+   "m24": 10,
+   "baseline": 2.43,
+   "ratio": 3.21,
+   "rising": true
+  },
+  "market": {
+   "price": 0.00007518652079462786,
+   "change24": -0.5117,
+   "volRatio": 0.05,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "symbol": "Punch",
+  "label": "price",
+  "chatter": {
+   "m24": 2,
+   "baseline": 2.14,
+   "ratio": 0.95,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0019132209937411401,
+   "change24": -0.3342,
+   "volRatio": 0.66,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+  "symbol": "LIANG",
+  "label": "price",
+  "chatter": {
+   "m24": 3,
+   "baseline": 1.29,
+   "ratio": 1.75,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00006119455454132514,
+   "change24": -0.5739,
+   "volRatio": 0.25,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+  "symbol": "ETCHY",
+  "label": "quiet",
+  "chatter": {
+   "m24": 1,
+   "baseline": 2.29,
+   "ratio": 0.61,
+   "rising": false
+  },
+  "market": {
+   "price": 0.004700738856959286,
+   "change24": 0.078,
+   "volRatio": 0.9,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+  "symbol": "TWO",
+  "label": "price",
+  "chatter": {
+   "m24": 1,
+   "baseline": 2.57,
+   "ratio": 0.56,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0013892913658402172,
+   "change24": 0.2658,
+   "volRatio": 0.26,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+  "symbol": "Poppy",
+  "label": "price",
+  "chatter": {
+   "m24": 2,
+   "baseline": 1.71,
+   "ratio": 1.11,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00025387102718894513,
+   "change24": 0.3596,
+   "volRatio": 0.3,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "symbol": "CLAUDIA",
+  "label": "quiet",
+  "chatter": {
+   "m24": 2,
+   "baseline": 2,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.012022957409464475,
+   "change24": 0.0134,
+   "volRatio": 0.53,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+  "symbol": "CATE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 3,
+   "baseline": 3.43,
+   "ratio": 0.9,
+   "rising": false
+  },
+  "market": {
+   "price": 0.018623763747101823,
+   "change24": -0.0404,
+   "volRatio": 0.35,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+  "symbol": "FUNNY",
+  "label": "chatter",
+  "chatter": {
+   "m24": 4,
+   "baseline": 1.29,
+   "ratio": 2.19,
+   "rising": true
+  },
+  "market": {
+   "price": 0.0004505942281628798,
+   "change24": 0.0315,
+   "volRatio": 0.99,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+  "symbol": "mihao",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 1.86,
+   "ratio": 0.35,
+   "rising": false
+  },
+  "market": {
+   "price": 0.003456043908024737,
+   "change24": 0.1305,
+   "volRatio": 1.01,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "symbol": "USELESS",
+  "label": "chatter",
+  "chatter": {
+   "m24": 4,
+   "baseline": 1,
+   "ratio": 2.5,
+   "rising": true
+  },
+  "market": {
+   "price": 0.07821576967167378,
+   "change24": -0.0087,
+   "volRatio": 0.52,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+  "symbol": "QEPE",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 2.14,
+   "ratio": 0.32,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00018102188206988064,
+   "change24": -0.21,
+   "volRatio": 0.07,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+  "symbol": "BITPE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 1.14,
+   "ratio": 0.47,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0000013815388507494312,
+   "change24": -0.0338,
+   "volRatio": 0,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "symbol": "STONK",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 1.43,
+   "ratio": 0.41,
+   "rising": false
+  },
+  "market": {
+   "price": 0.061850960253012364,
+   "change24": 0.1399,
+   "volRatio": 1.01,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+  "symbol": "PINO",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.71,
+   "ratio": 0.58,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0014950770778363492,
+   "change24": 0.0537,
+   "volRatio": 0.35,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+  "symbol": "SI",
+  "label": "quiet",
+  "chatter": {
+   "m24": 2,
+   "baseline": 0.71,
+   "ratio": 1.75,
+   "rising": false
+  },
+  "market": {
+   "price": 0.01677570251372942,
+   "change24": 0.1047,
+   "volRatio": 1.03,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+  "symbol": "DCTY",
+  "label": "quiet",
+  "chatter": {
+   "m24": 2,
+   "baseline": 1.14,
+   "ratio": 1.4,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00042312980783694215,
+   "change24": -0.0382,
+   "volRatio": 0.86,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+  "symbol": "RAWR",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.14,
+   "ratio": 0.88,
+   "rising": false
+  },
+  "market": {
+   "price": 0.028537432444744396,
+   "change24": 0.0064,
+   "volRatio": 0.15,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+  "symbol": "BEAT",
+  "label": "confirmed",
+  "chatter": {
+   "m24": 14,
+   "baseline": 0.29,
+   "ratio": 11.67,
+   "rising": true
+  },
+  "market": {
+   "price": 0.0015176994585120404,
+   "change24": 1.6467,
+   "volRatio": null,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+  "symbol": "CALYPSO",
+  "label": "quiet",
+  "chatter": {
+   "m24": 2,
+   "baseline": 1.14,
+   "ratio": 1.4,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0010556799157957152,
+   "change24": -0.1096,
+   "volRatio": null,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+  "symbol": "PENGUIN",
+  "label": "price",
+  "chatter": {
+   "m24": 1,
+   "baseline": 0.57,
+   "ratio": 1.27,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0007840618661929894,
+   "change24": 0.4553,
+   "volRatio": 4.76,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
+  "symbol": "TA",
+  "label": "quiet",
+  "chatter": {
+   "m24": 1,
+   "baseline": 0.29,
+   "ratio": 1.56,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00028151823655175255,
+   "change24": 0.0574,
+   "volRatio": null,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+  "symbol": "hacked",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.86,
+   "ratio": 0.54,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00019455303479823477,
+   "change24": -0.0899,
+   "volRatio": 9.63,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+  "symbol": "PONKE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.43,
+   "ratio": 0.7,
+   "rising": false
+  },
+  "market": {
+   "price": 0.012847429677119,
+   "change24": -0.1449,
+   "volRatio": 1.93,
+   "moving": false
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+  "symbol": "LAURA",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.29,
+   "ratio": 0.78,
+   "rising": false
+  },
+  "market": {
+   "price": 0.000926242813861604,
+   "change24": 0.5224,
+   "volRatio": 0.86,
+   "moving": true
+  },
+  "asOf": "2026-12-13T08:00:00.000Z",
+  "replayed": false,
+  "outcome": {
+   "after24": null,
+   "after72": null
+  }
+ },
+ {
+  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "symbol": "Bonk",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.71,
+   "ratio": 0.58,
+   "rising": false
+  },
+  "market": {
    "price": 0.0000018894807222802222,
    "change24": 0.0045,
    "volRatio": 0.31,
@@ -695,43 +1385,43 @@
   "label": "confirmed",
   "chatter": {
    "m24": 8,
-   "baseline": 0.86,
-   "ratio": 4.85,
+   "baseline": 0.14,
+   "ratio": 7.88,
    "rising": true
   },
   "market": {
-   "price": 0.004204653584085536,
-   "change24": -0.1317,
-   "volRatio": 2.8,
+   "price": 0.006134026211920481,
+   "change24": 0.4679,
+   "volRatio": 4.27,
    "moving": true
   },
-  "asOf": "2026-12-11T23:00:00.000Z",
+  "asOf": "2026-12-11T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1771,
+   "after24": -0.2891,
    "after72": null
   }
  },
  {
   "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
   "symbol": "PINO",
-  "label": "quiet",
+  "label": "confirmed",
   "chatter": {
-   "m24": 1,
-   "baseline": 0.57,
-   "ratio": 1.27,
-   "rising": false
+   "m24": 2,
+   "baseline": 0.29,
+   "ratio": 2.33,
+   "rising": true
   },
   "market": {
-   "price": 0.0014375319776496111,
-   "change24": 0.0349,
-   "volRatio": 1.76,
-   "moving": false
+   "price": 0.0013789803083746888,
+   "change24": -0.1668,
+   "volRatio": 2.2,
+   "moving": true
   },
-  "asOf": "2026-12-11T23:00:00.000Z",
+  "asOf": "2026-12-11T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1857,
+   "after24": 0.029,
    "after72": null
   }
  },
@@ -741,20 +1431,20 @@
   "label": "chatter",
   "chatter": {
    "m24": 4,
-   "baseline": 0.43,
-   "ratio": 3.5,
+   "baseline": 0,
+   "ratio": 5,
    "rising": true
   },
   "market": {
-   "price": 0.0004654242654250043,
-   "change24": -0.0828,
-   "volRatio": 0.83,
+   "price": 0.000471392244350486,
+   "change24": -0.0276,
+   "volRatio": 0.49,
    "moving": false
   },
-  "asOf": "2026-12-11T23:00:00.000Z",
+  "asOf": "2026-12-11T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1427,
+   "after24": -0.0667,
    "after72": null
   }
  },
@@ -769,84 +1459,84 @@
    "rising": false
   },
   "market": {
-   "price": 0.027729253903787696,
-   "change24": -0.0569,
-   "volRatio": 0.57,
+   "price": 0.029542605325747397,
+   "change24": 0.0011,
+   "volRatio": 0.06,
    "moving": false
   },
-  "asOf": "2026-12-11T23:00:00.000Z",
+  "asOf": "2026-12-11T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0287,
+   "after24": -0.0402,
    "after72": null
   }
  },
  {
   "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
   "symbol": "PENGUIN",
-  "label": "confirmed",
+  "label": "quiet",
   "chatter": {
-   "m24": 2,
-   "baseline": 0.14,
-   "ratio": 2.63,
-   "rising": true
+   "m24": 1,
+   "baseline": 0,
+   "ratio": 2,
+   "rising": false
   },
   "market": {
-   "price": 0.0005581432011513262,
-   "change24": 1.0547,
-   "volRatio": 50.05,
-   "moving": true
+   "price": 0.0002531536393650097,
+   "change24": -0.0726,
+   "volRatio": 1.13,
+   "moving": false
   },
-  "asOf": "2026-12-11T23:00:00.000Z",
+  "asOf": "2026-12-11T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.5327,
+   "after24": 1.1282,
    "after72": null
   }
  },
  {
   "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
   "symbol": "hacked",
-  "label": "confirmed",
+  "label": "price",
   "chatter": {
-   "m24": 5,
+   "m24": 1,
    "baseline": 0,
-   "ratio": 6,
-   "rising": true
+   "ratio": 2,
+   "rising": false
   },
   "market": {
-   "price": 0.00008380863735202642,
-   "change24": 0.3862,
-   "volRatio": 0.98,
+   "price": 0.000059379168637470336,
+   "change24": -0.3158,
+   "volRatio": 1.36,
    "moving": true
   },
-  "asOf": "2026-12-11T23:00:00.000Z",
+  "asOf": "2026-12-11T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 3.6846,
+   "after24": 2.6002,
    "after72": null
   }
  },
  {
   "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
   "symbol": "PONKE",
-  "label": "confirmed",
+  "label": "quiet",
   "chatter": {
-   "m24": 2,
+   "m24": 0,
    "baseline": 0,
-   "ratio": 3,
-   "rising": true
+   "ratio": 1,
+   "rising": false
   },
   "market": {
-   "price": 0.017403208115348873,
-   "change24": 0.5781,
-   "volRatio": 28.26,
-   "moving": true
+   "price": 0.01093127257662562,
+   "change24": 0.0042,
+   "volRatio": 0.82,
+   "moving": false
   },
-  "asOf": "2026-12-11T23:00:00.000Z",
+  "asOf": "2026-12-11T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.2558,
+   "after24": 0.3745,
    "after72": null
   }
  },
@@ -1198,24 +1888,24 @@
  {
   "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
   "symbol": "ETCHY",
-  "label": "confirmed",
+  "label": "price",
   "chatter": {
-   "m24": 6,
+   "m24": 1,
    "baseline": 0,
-   "ratio": 7,
-   "rising": true
+   "ratio": 2,
+   "rising": false
   },
   "market": {
-   "price": 0.004842341210918903,
-   "change24": 0.5996,
-   "volRatio": 4.27,
+   "price": 0.004178682422765876,
+   "change24": 0.4823,
+   "volRatio": 2.74,
    "moving": true
   },
-  "asOf": "2026-12-10T23:00:00.000Z",
+  "asOf": "2026-12-10T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1317,
-   "after72": null
+   "after24": 0.4679,
+   "after72": 0.1249
   }
  },
  {
@@ -1223,45 +1913,45 @@
   "symbol": "PINO",
   "label": "confirmed",
   "chatter": {
-   "m24": 4,
+   "m24": 2,
    "baseline": 0,
-   "ratio": 5,
+   "ratio": 3,
    "rising": true
   },
   "market": {
-   "price": 0.0013890170831501387,
-   "change24": 0.1566,
-   "volRatio": 4.53,
+   "price": 0.001655119070599127,
+   "change24": 0.954,
+   "volRatio": 4.1,
    "moving": true
   },
-  "asOf": "2026-12-10T23:00:00.000Z",
+  "asOf": "2026-12-10T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0349,
-   "after72": null
+   "after24": -0.1668,
+   "after72": -0.0967
   }
  },
  {
   "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
   "symbol": "DCTY",
-  "label": "chatter",
+  "label": "quiet",
   "chatter": {
-   "m24": 3,
+   "m24": 0,
    "baseline": 0,
-   "ratio": 4,
-   "rising": true
+   "ratio": 1,
+   "rising": false
   },
   "market": {
-   "price": 0.0005074272112877973,
-   "change24": 0.0793,
-   "volRatio": 0.48,
+   "price": 0.00048479513188704094,
+   "change24": -0.1488,
+   "volRatio": 0.7,
    "moving": false
   },
-  "asOf": "2026-12-10T23:00:00.000Z",
+  "asOf": "2026-12-10T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0828,
-   "after72": null
+   "after24": -0.0276,
+   "after72": -0.1272
   }
  },
  {
@@ -1275,16 +1965,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.029401862469686197,
-   "change24": 0.0081,
-   "volRatio": 0.19,
+   "price": 0.029509076403179298,
+   "change24": 0.0481,
+   "volRatio": 0.28,
    "moving": false
   },
-  "asOf": "2026-12-10T23:00:00.000Z",
+  "asOf": "2026-12-10T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0569,
-   "after72": null
+   "after24": 0.0011,
+   "after72": -0.0329
   }
  },
  {
@@ -1292,22 +1982,22 @@
   "symbol": "PENGUIN",
   "label": "quiet",
   "chatter": {
-   "m24": 1,
+   "m24": 0,
    "baseline": 0,
-   "ratio": 2,
+   "ratio": 1,
    "rising": false
   },
   "market": {
-   "price": 0.0002716405867137686,
-   "change24": -0.0235,
-   "volRatio": 0.7,
+   "price": 0.0002729845912979071,
+   "change24": 0.0302,
+   "volRatio": 1.21,
    "moving": false
   },
-  "asOf": "2026-12-10T23:00:00.000Z",
+  "asOf": "2026-12-10T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 1.0547,
-   "after72": null
+   "after24": -0.0726,
+   "after72": 1.8722
   }
  },
  {
@@ -1321,16 +2011,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.000060460519238662145,
-   "change24": -0.4618,
-   "volRatio": 1.59,
+   "price": 0.00008678096389521338,
+   "change24": -0.0144,
+   "volRatio": 2.14,
    "moving": true
   },
-  "asOf": "2026-12-10T23:00:00.000Z",
+  "asOf": "2026-12-10T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.3862,
-   "after72": null
+   "after24": -0.3158,
+   "after72": 1.2419
   }
  },
  {
@@ -1344,16 +2034,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.011028292025868915,
-   "change24": -0.0221,
-   "volRatio": 0.78,
+   "price": 0.010885359341535833,
+   "change24": 0.0044,
+   "volRatio": 0.31,
    "moving": false
   },
-  "asOf": "2026-12-10T23:00:00.000Z",
+  "asOf": "2026-12-10T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.5781,
-   "after72": null
+   "after24": 0.0042,
+   "after72": 0.1802
   }
  },
  {
@@ -1376,7 +2066,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.0137,
-   "after72": null
+   "after72": -0.0096
   }
  },
  {
@@ -1399,7 +2089,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.013,
-   "after72": null
+   "after72": -0.0449
   }
  },
  {
@@ -1422,7 +2112,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.0427,
-   "after72": null
+   "after72": -0.0209
   }
  },
  {
@@ -1445,7 +2135,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.0437,
-   "after72": null
+   "after72": -0.0169
   }
  },
  {
@@ -1468,7 +2158,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.0291,
-   "after72": null
+   "after72": -0.0359
   }
  },
  {
@@ -1491,7 +2181,7 @@
   "replayed": false,
   "outcome": {
    "after24": 0.569,
-   "after72": null
+   "after72": 0.4088
   }
  },
  {
@@ -1514,7 +2204,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.1628,
-   "after72": null
+   "after72": -0.0886
   }
  },
  {
@@ -1537,7 +2227,7 @@
   "replayed": false,
   "outcome": {
    "after24": 0.3114,
-   "after72": null
+   "after72": -0.3733
   }
  },
  {
@@ -1560,7 +2250,7 @@
   "replayed": false,
   "outcome": {
    "after24": 0.059,
-   "after72": null
+   "after72": 0.4553
   }
  },
  {
@@ -1583,7 +2273,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.2136,
-   "after72": null
+   "after72": 0.0037
   }
  },
  {
@@ -1606,7 +2296,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.0658,
-   "after72": null
+   "after72": -0.0803
   }
  },
  {
@@ -1629,7 +2319,7 @@
   "replayed": false,
   "outcome": {
    "after24": 0.1894,
-   "after72": null
+   "after72": 0.1719
   }
  },
  {
@@ -1652,7 +2342,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.121,
-   "after72": null
+   "after72": -0.0475
   }
  },
  {
@@ -1675,7 +2365,7 @@
   "replayed": false,
   "outcome": {
    "after24": 0.3571,
-   "after72": null
+   "after72": 4.1815
   }
  },
  {
@@ -1698,7 +2388,7 @@
   "replayed": false,
   "outcome": {
    "after24": -0.0543,
-   "after72": null
+   "after72": -0.0518
   }
  },
  {
@@ -1712,16 +2402,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0000019036578918317081,
-   "change24": 0.0033,
-   "volRatio": 0.31,
+   "price": 0.0000018962545848130355,
+   "change24": -0.0246,
+   "volRatio": 0.35,
    "moving": false
   },
-  "asOf": "2026-12-09T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0233,
-   "after72": -0.0074
+   "after24": 0.008,
+   "after72": 0.0086
   }
  },
  {
@@ -1735,479 +2425,19 @@
    "rising": false
   },
   "market": {
-   "price": 0.11527183725549182,
-   "change24": -0.0453,
-   "volRatio": 0.62,
+   "price": 0.11712878287439485,
+   "change24": -0.0431,
+   "volRatio": 0.44,
    "moving": false
   },
-  "asOf": "2026-12-09T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0031,
-   "after72": -0.029
-  }
- },
- {
-  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
-  "symbol": "PENGU",
-  "label": "quiet",
-  "chatter": {
-   "m24": 1,
-   "baseline": 0.14,
-   "ratio": 1.75,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0033495607818998805,
-   "change24": -0.0101,
-   "volRatio": 0.37,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0285,
-   "after72": -0.0429
-  }
- },
- {
-  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-  "symbol": "POPCAT",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.025179570254906875,
-   "change24": -0.0289,
-   "volRatio": 0.46,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0557,
+   "after24": 0.0308,
    "after72": -0.0297
   }
  },
  {
-  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-  "symbol": "Fartcoin",
-  "label": "chatter",
-  "chatter": {
-   "m24": 2,
-   "baseline": 0,
-   "ratio": 3,
-   "rising": true
-  },
-  "market": {
-   "price": 0.05724943627591129,
-   "change24": -0.028,
-   "volRatio": 0.39,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.008,
-   "after72": 0.0045
-  }
- },
- {
-  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-  "symbol": "Punch",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0003175116738567853,
-   "change24": 0.655,
-   "volRatio": 53.9,
-   "moving": true
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.5317,
-   "after72": 6.6307
-  }
- },
- {
-  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-  "symbol": "ETCHY",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0030272779395461983,
-   "change24": -0.1923,
-   "volRatio": 3.66,
-   "moving": true
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.5996,
-   "after72": 0.6348
-  }
- },
- {
-  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-  "symbol": "CLAUDIA",
-  "label": "chatter",
-  "chatter": {
-   "m24": 4,
-   "baseline": 0,
-   "ratio": 5,
-   "rising": true
-  },
-  "market": {
-   "price": 0.013740116058934921,
-   "change24": -0.054,
-   "volRatio": 0.77,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0876,
-   "after72": -0.1133
-  }
- },
- {
-  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-  "symbol": "CATE",
-  "label": "chatter",
-  "chatter": {
-   "m24": 5,
-   "baseline": 1,
-   "ratio": 3,
-   "rising": true
-  },
-  "market": {
-   "price": 0.020439267611800916,
-   "change24": 0.0092,
-   "volRatio": 0.9,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0739,
-   "after72": -0.0613
-  }
- },
- {
-  "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-  "symbol": "FUNNY",
-  "label": "chatter",
-  "chatter": {
-   "m24": 2,
-   "baseline": 0.14,
-   "ratio": 2.63,
-   "rising": true
-  },
-  "market": {
-   "price": 0.0004280616927623281,
-   "change24": 0.1461,
-   "volRatio": 1.06,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.3689,
-   "after72": 0.0526
-  }
- },
- {
-  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-  "symbol": "mihao",
-  "label": "confirmed",
-  "chatter": {
-   "m24": 4,
-   "baseline": 0,
-   "ratio": 5,
-   "rising": true
-  },
-  "market": {
-   "price": 0.00274191147179218,
-   "change24": -0.1791,
-   "volRatio": 0.76,
-   "moving": true
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0982,
-   "after72": 0.3064
-  }
- },
- {
-  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-  "symbol": "USELESS",
-  "label": "chatter",
-  "chatter": {
-   "m24": 6,
-   "baseline": 0,
-   "ratio": 7,
-   "rising": true
-  },
-  "market": {
-   "price": 0.08157800887351693,
-   "change24": 0.0184,
-   "volRatio": 0.58,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0511,
-   "after72": -0.0418
-  }
- },
- {
-  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-  "symbol": "STONK",
-  "label": "confirmed",
-  "chatter": {
-   "m24": 4,
-   "baseline": 0,
-   "ratio": 5,
-   "rising": true
-  },
-  "market": {
-   "price": 0.0653688169828258,
-   "change24": 0.1634,
-   "volRatio": 0.72,
-   "moving": true
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1027,
-   "after72": -0.0512
-  }
- },
- {
-  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-  "symbol": "PINO",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0012009853828960466,
-   "change24": 0.4063,
-   "volRatio": 1.52,
-   "moving": true
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1566,
-   "after72": -0.0253
-  }
- },
- {
-  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-  "symbol": "SI",
-  "label": "chatter",
-  "chatter": {
-   "m24": 4,
-   "baseline": 0,
-   "ratio": 5,
-   "rising": true
-  },
-  "market": {
-   "price": 0.018006668119396923,
-   "change24": 0.1249,
-   "volRatio": 0.48,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1993,
-   "after72": -0.0616
-  }
- },
- {
-  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
-  "symbol": "DCTY",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0004701275336379343,
-   "change24": -0.2839,
-   "volRatio": 0.75,
-   "moving": true
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0793,
-   "after72": -0.1513
-  }
- },
- {
-  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
-  "symbol": "RAWR",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0291669887504412,
-   "change24": 0.0308,
-   "volRatio": 0.16,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0081,
-   "after72": -0.022
-  }
- },
- {
-  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
-  "symbol": "PENGUIN",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00027817618864720527,
-   "change24": 0.1331,
-   "volRatio": 1.25,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0235,
-   "after72": 2.0752
-  }
- },
- {
-  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-  "symbol": "hacked",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00011234102303093313,
-   "change24": 0.8075,
-   "volRatio": 2.38,
-   "moving": true
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.4618,
-   "after72": 2.4948
-  }
- },
- {
-  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
-  "symbol": "PONKE",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.011277658176126224,
-   "change24": 0.0411,
-   "volRatio": 0.17,
-   "moving": false
-  },
-  "asOf": "2026-12-09T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0221,
-   "after72": 0.1485
-  }
- },
- {
-  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-  "symbol": "Bonk",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0000018974213301378977,
-   "change24": -0.0196,
-   "volRatio": 0.34,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0033,
-   "after72": -0.0087
-  }
- },
- {
-  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-  "symbol": "WIF",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.12074156852892086,
-   "change24": -0.0266,
-   "volRatio": 0.48,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0453,
-   "after72": -0.0498
-  }
- },
- {
   "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
   "symbol": "PENGU",
   "label": "quiet",
@@ -2218,453 +2448,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0033835765097492173,
-   "change24": -0.0139,
-   "volRatio": 0.25,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0101,
-   "after72": -0.0441
-  }
- },
- {
-  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-  "symbol": "POPCAT",
-  "label": "quiet",
-  "chatter": {
-   "m24": 1,
-   "baseline": 0,
-   "ratio": 2,
-   "rising": false
-  },
-  "market": {
-   "price": 0.025928690638901523,
-   "change24": 0.0857,
-   "volRatio": 0.6,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0289,
-   "after72": -0.0206
-  }
- },
- {
-  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-  "symbol": "Fartcoin",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.058899436125396956,
-   "change24": -0.0324,
-   "volRatio": 0.6,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.028,
-   "after72": -0.0554
-  }
- },
- {
-  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-  "symbol": "Punch",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00019185384115512553,
-   "change24": 0.0694,
-   "volRatio": 0.82,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.655,
-   "after72": 14.6021
-  }
- },
- {
-  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-  "symbol": "ETCHY",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.003747834535895164,
-   "change24": 0.9793,
-   "volRatio": 13.53,
-   "moving": true
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1923,
-   "after72": 0.1219
-  }
- },
- {
-  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-  "symbol": "CLAUDIA",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.014524177962529325,
-   "change24": 0.1763,
-   "volRatio": 0.55,
-   "moving": true
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.054,
-   "after72": -0.2525
-  }
- },
- {
-  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-  "symbol": "CATE",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 1,
-   "ratio": 0.5,
-   "rising": false
-  },
-  "market": {
-   "price": 0.020253050832248518,
-   "change24": 0.1168,
-   "volRatio": 0.57,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0092,
-   "after72": -0.04
-  }
- },
- {
-  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-  "symbol": "mihao",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0033400367057418753,
-   "change24": 0.0162,
-   "volRatio": 0.49,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1791,
-   "after72": -0.0959
-  }
- },
- {
-  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-  "symbol": "USELESS",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.08010452280695476,
-   "change24": -0.0015,
-   "volRatio": 0.3,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0184,
-   "after72": -0.0347
-  }
- },
- {
-  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-  "symbol": "STONK",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.056189782632497756,
-   "change24": 0.1668,
-   "volRatio": 1.28,
-   "moving": true
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1634,
-   "after72": -0.0912
-  }
- },
- {
-  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-  "symbol": "PINO",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0008540297148368998,
-   "change24": 0.4233,
-   "volRatio": 3.76,
-   "moving": true
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.4063,
-   "after72": 0.6832
-  }
- },
- {
-  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-  "symbol": "SI",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.01600778304572157,
-   "change24": 0.1266,
+   "price": 0.0033427972008548707,
+   "change24": -0.0071,
    "volRatio": 0.22,
    "moving": false
   },
-  "asOf": "2026-12-08T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1249,
-   "after72": -0.0495
-  }
- },
- {
-  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
-  "symbol": "DCTY",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0006565239554850214,
-   "change24": 0.1174,
-   "volRatio": 0.47,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.2839,
-   "after72": -0.2911
-  }
- },
- {
-  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
-  "symbol": "RAWR",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0282952240798929,
-   "change24": -0.01,
-   "volRatio": 0.05,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0308,
-   "after72": -0.02
-  }
- },
- {
-  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
-  "symbol": "PENGUIN",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0002455023211177936,
-   "change24": 0.0472,
-   "volRatio": 0.41,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1331,
-   "after72": 1.2735
-  }
- },
- {
-  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-  "symbol": "hacked",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00006215381153245075,
-   "change24": 0.4215,
-   "volRatio": 1.59,
-   "moving": true
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.8075,
-   "after72": 0.3484
-  }
- },
- {
-  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
-  "symbol": "PONKE",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.010832945320402668,
-   "change24": 0.01,
-   "volRatio": 0.29,
-   "moving": false
-  },
-  "asOf": "2026-12-08T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0411,
-   "after72": 0.6065
-  }
- },
- {
-  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-  "symbol": "Bonk",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0000019352848264838347,
-   "change24": 0.0417,
-   "volRatio": 0.38,
-   "moving": false
-  },
-  "asOf": "2026-12-07T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0196,
-   "after72": -0.0392
-  }
- },
- {
-  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-  "symbol": "WIF",
-  "label": "quiet",
-  "chatter": {
-   "m24": 1,
-   "baseline": 0,
-   "ratio": 2,
-   "rising": false
-  },
-  "market": {
-   "price": 0.1240353824693653,
-   "change24": -0.0227,
-   "volRatio": 1.08,
-   "moving": false
-  },
-  "asOf": "2026-12-07T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0266,
-   "after72": -0.0677
-  }
- },
- {
-  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
-  "symbol": "PENGU",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0034312283715916617,
-   "change24": -0.0156,
-   "volRatio": 0.28,
-   "moving": false
-  },
-  "asOf": "2026-12-07T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0139,
-   "after72": -0.0516
+   "after24": 0.0321,
+   "after72": -0.0364
   }
  },
  {
@@ -2673,21 +2466,21 @@
   "label": "quiet",
   "chatter": {
    "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
+   "baseline": 0.14,
+   "ratio": 0.88,
    "rising": false
   },
   "market": {
-   "price": 0.023882561660083342,
-   "change24": 0.0042,
-   "volRatio": 0.42,
+   "price": 0.0250786379672806,
+   "change24": 0.0335,
+   "volRatio": 0.64,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0857,
-   "after72": -0.0045
+   "after24": -0.0042,
+   "after72": -0.0241
   }
  },
  {
@@ -2701,22 +2494,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.06087141429072892,
-   "change24": 0.0203,
-   "volRatio": 0.67,
+   "price": 0.05784565498571439,
+   "change24": -0.0316,
+   "volRatio": 0.58,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0324,
-   "after72": -0.0671
+   "after24": 0.0287,
+   "after72": -0.0458
   }
  },
  {
   "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
   "symbol": "Punch",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -2724,16 +2517,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.00017940722733284032,
-   "change24": -0.02,
-   "volRatio": 0.66,
-   "moving": false
+   "price": 0.00024768928679437784,
+   "change24": 0.3799,
+   "volRatio": 6.03,
+   "moving": true
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0694,
-   "after72": 1.7108
+   "after24": 0.7236,
+   "after72": 10.6014
   }
  },
  {
@@ -2747,16 +2540,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0018935152135501274,
-   "change24": 0.9868,
-   "volRatio": 3635.37,
+   "price": 0.002818961044352507,
+   "change24": 0.5405,
+   "volRatio": 13.88,
    "moving": true
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.9793,
-   "after72": 1.5573
+   "after24": 0.4823,
+   "after72": 0.5469
   }
  },
  {
@@ -2770,45 +2563,45 @@
    "rising": false
   },
   "market": {
-   "price": 0.012346853664686101,
-   "change24": 0.2341,
-   "volRatio": 0.46,
+   "price": 0.015403307438412048,
+   "change24": 0.1843,
+   "volRatio": 0.55,
    "moving": true
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1763,
-   "after72": 0.0154
+   "after24": -0.1675,
+   "after72": -0.2298
   }
  },
  {
   "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
   "symbol": "CATE",
-  "label": "chatter",
+  "label": "quiet",
   "chatter": {
-   "m24": 3,
-   "baseline": 0.57,
-   "ratio": 2.55,
-   "rising": true
+   "m24": 1,
+   "baseline": 1,
+   "ratio": 1,
+   "rising": false
   },
   "market": {
-   "price": 0.018134829847530815,
-   "change24": 0.0214,
-   "volRatio": 0.44,
+   "price": 0.02049801365821156,
+   "change24": 0.0972,
+   "volRatio": 0.67,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1168,
-   "after72": 0.0438
+   "after24": -0.0216,
+   "after72": -0.0532
   }
  },
  {
   "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
   "symbol": "mihao",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -2816,16 +2609,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.00328664490000475,
-   "change24": 0.1835,
-   "volRatio": 1.02,
-   "moving": true
+   "price": 0.002942601103717371,
+   "change24": -0.0986,
+   "volRatio": 0.49,
+   "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0162,
-   "after72": -0.2477
+   "after24": -0.088,
+   "after72": 0.0389
   }
  },
  {
@@ -2839,16 +2632,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0802216103597423,
-   "change24": 0.0029,
-   "volRatio": 0.53,
+   "price": 0.08914789068667037,
+   "change24": 0.0861,
+   "volRatio": 0.37,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0015,
-   "after72": -0.0351
+   "after24": -0.0607,
+   "after72": -0.1149
   }
  },
  {
@@ -2862,16 +2655,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.04815800466540992,
-   "change24": -0.0301,
-   "volRatio": 0.49,
+   "price": 0.058273038597371936,
+   "change24": 0.1056,
+   "volRatio": 0.6,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1668,
-   "after72": 0.218
+   "after24": 0.0803,
+   "after72": -0.0688
   }
  },
  {
@@ -2885,16 +2678,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.000600019444267058,
-   "change24": 0.6071,
-   "volRatio": 2.08,
+   "price": 0.0008470590153803403,
+   "change24": 0.3699,
+   "volRatio": 2.84,
    "moving": true
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.4233,
-   "after72": 1.315
+   "after24": 0.954,
+   "after72": 0.6751
   }
  },
  {
@@ -2908,22 +2701,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.014208835909364054,
-   "change24": -0.0847,
-   "volRatio": 0.25,
+   "price": 0.01525962392796107,
+   "change24": 0.0625,
+   "volRatio": 0.28,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1266,
-   "after72": 0.0147
+   "after24": 0.0549,
+   "after72": -0.0048
   }
  },
  {
   "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
   "symbol": "DCTY",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -2931,16 +2724,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0005875592322064001,
-   "change24": -0.1686,
-   "volRatio": 0.49,
-   "moving": true
+   "price": 0.00056956202323117,
+   "change24": -0.1157,
+   "volRatio": 0.56,
+   "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1174,
-   "after72": -0.1364
+   "after24": -0.1488,
+   "after72": -0.2276
   }
  },
  {
@@ -2954,16 +2747,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0285806849315281,
-   "change24": -0.004,
-   "volRatio": 0.01,
+   "price": 0.028154049899000097,
+   "change24": -0.0122,
+   "volRatio": 0.06,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.01,
-   "after72": 0.0287
+   "after24": 0.0481,
+   "after72": 0.0072
   }
  },
  {
@@ -2977,16 +2770,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0002344375463314215,
-   "change24": -0.0224,
-   "volRatio": 0.65,
+   "price": 0.0002649699381907704,
+   "change24": 0.1013,
+   "volRatio": 0.61,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0472,
-   "after72": 0.1587
+   "after24": 0.0302,
+   "after72": 1.0333
   }
  },
  {
@@ -3000,16 +2793,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.000043725214856290195,
-   "change24": 0.2675,
-   "volRatio": 0.55,
+   "price": 0.00008804848358707178,
+   "change24": 0.644,
+   "volRatio": 1.59,
    "moving": true
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.4215,
-   "after72": 0.3827
+   "after24": -0.0144,
+   "after72": 1.4279
   }
  },
  {
@@ -3023,16 +2816,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.010725199215327625,
-   "change24": -0.0113,
-   "volRatio": 0.34,
+   "price": 0.010837961132882218,
+   "change24": 0.0109,
+   "volRatio": 0.23,
    "moving": false
   },
-  "asOf": "2026-12-07T23:00:00.000Z",
+  "asOf": "2026-12-09T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.01,
-   "after72": 0.0283
+   "after24": 0.0044,
+   "after72": 0.3863
   }
  },
  {
@@ -3046,16 +2839,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0000018577772273862361,
-   "change24": 0.0733,
-   "volRatio": 0.33,
+   "price": 0.00000194411033224531,
+   "change24": -0.0097,
+   "volRatio": 0.3,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-08T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0417,
-   "after72": 0.0247
+   "after24": -0.0246,
+   "after72": -0.0515
   }
  },
  {
@@ -3064,21 +2857,21 @@
   "label": "quiet",
   "chatter": {
    "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
+   "baseline": 0.14,
+   "ratio": 0.88,
    "rising": false
   },
   "market": {
-   "price": 0.1269216916083367,
-   "change24": 0.0622,
-   "volRatio": 1.63,
+   "price": 0.12240017122754786,
+   "change24": -0.0276,
+   "volRatio": 0.54,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-08T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0227,
-   "after72": -0.0918
+   "after24": -0.0431,
+   "after72": -0.0712
   }
  },
  {
@@ -3092,16 +2885,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0034856412853958435,
-   "change24": 0.0259,
-   "volRatio": 0.52,
+   "price": 0.0033667152475113393,
+   "change24": -0.0541,
+   "volRatio": 0.27,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-08T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0156,
-   "after72": -0.039
+   "after24": -0.0071,
+   "after72": -0.0667
   }
  },
  {
@@ -3109,22 +2902,22 @@
   "symbol": "POPCAT",
   "label": "quiet",
   "chatter": {
-   "m24": 0,
+   "m24": 1,
    "baseline": 0,
-   "ratio": 1,
+   "ratio": 2,
    "rising": false
   },
   "market": {
-   "price": 0.02378164722650392,
-   "change24": 0.1204,
-   "volRatio": 1.11,
+   "price": 0.024266073927495423,
+   "change24": 0.0058,
+   "volRatio": 0.38,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-08T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0042,
-   "after72": 0.0588
+   "after24": 0.0335,
+   "after72": -0.014
   }
  },
  {
@@ -3138,16 +2931,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.05966257659101605,
-   "change24": 0.0902,
-   "volRatio": 1.08,
+   "price": 0.05973481667823893,
+   "change24": -0.0246,
+   "volRatio": 0.55,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-08T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0203,
-   "after72": -0.0404
+   "after24": -0.0316,
+   "after72": -0.081
   }
  },
  {
@@ -3161,16 +2954,890 @@
    "rising": false
   },
   "market": {
-   "price": 0.00018306909348319537,
-   "change24": 0.0311,
-   "volRatio": 1,
+   "price": 0.0001794990750507058,
+   "change24": -0.0234,
+   "volRatio": 0.86,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-08T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.02,
-   "after72": 0.7344
+   "after24": 0.3799,
+   "after72": 2.6213
+  }
+ },
+ {
+  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+  "symbol": "ETCHY",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.001829860183114004,
+   "change24": 0.352,
+   "volRatio": 8.83,
+   "moving": true
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.5405,
+   "after72": 2.3522
+  }
+ },
+ {
+  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "symbol": "CLAUDIA",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.013006462559408686,
+   "change24": 0.2279,
+   "volRatio": 0.52,
+   "moving": true
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.1843,
+   "after72": -0.1485
+  }
+ },
+ {
+  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+  "symbol": "CATE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 2,
+   "baseline": 0.71,
+   "ratio": 1.75,
+   "rising": false
+  },
+  "market": {
+   "price": 0.018681601798753337,
+   "change24": 0.026,
+   "volRatio": 0.48,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0972,
+   "after72": -0.0303
+  }
+ },
+ {
+  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+  "symbol": "mihao",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0032644747411650103,
+   "change24": 0.1261,
+   "volRatio": 1.07,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0986,
+   "after72": -0.1749
+  }
+ },
+ {
+  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "symbol": "USELESS",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0820808044745282,
+   "change24": -0.0072,
+   "volRatio": 0.33,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0861,
+   "after72": -0.0903
+  }
+ },
+ {
+  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "symbol": "STONK",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.052705089173603385,
+   "change24": 0.1208,
+   "volRatio": 1.19,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.1056,
+   "after72": -0.044
+  }
+ },
+ {
+  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+  "symbol": "PINO",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0006183359188936986,
+   "change24": 0.415,
+   "volRatio": 3.3,
+   "moving": true
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.3699,
+   "after72": 1.2301
+  }
+ },
+ {
+  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+  "symbol": "SI",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.014361835078233727,
+   "change24": -0.0667,
+   "volRatio": 0.21,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0625,
+   "after72": -0.113
+  }
+ },
+ {
+  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+  "symbol": "DCTY",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0006440886317243049,
+   "change24": 0.0375,
+   "volRatio": 0.46,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.1157,
+   "after72": -0.2681
+  }
+ },
+ {
+  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+  "symbol": "RAWR",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.028501728521983,
+   "change24": -0.0067,
+   "volRatio": 0.01,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0122,
+   "after72": 0.0365
+  }
+ },
+ {
+  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+  "symbol": "PENGUIN",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0002406019102691891,
+   "change24": -0.026,
+   "volRatio": 0.67,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.1013,
+   "after72": 0.0522
+  }
+ },
+ {
+  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+  "symbol": "hacked",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.000053558626560160584,
+   "change24": 0.5735,
+   "volRatio": 0.96,
+   "moving": true
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.644,
+   "after72": 0.1087
+  }
+ },
+ {
+  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+  "symbol": "PONKE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.010721544240104814,
+   "change24": -0.0406,
+   "volRatio": 0.28,
+   "moving": false
+  },
+  "asOf": "2026-12-08T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0109,
+   "after72": 0.0196
+  }
+ },
+ {
+  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "symbol": "Bonk",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.000001963140831131397,
+   "change24": 0.1095,
+   "volRatio": 0.33,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0097,
+   "after72": -0.0263
+  }
+ },
+ {
+  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "symbol": "WIF",
+  "label": "quiet",
+  "chatter": {
+   "m24": 1,
+   "baseline": 0,
+   "ratio": 2,
+   "rising": false
+  },
+  "market": {
+   "price": 0.12586924235107427,
+   "change24": 0.0418,
+   "volRatio": 1.53,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0276,
+   "after72": -0.0407
+  }
+ },
+ {
+  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "symbol": "PENGU",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.14,
+   "ratio": 0.88,
+   "rising": false
+  },
+  "market": {
+   "price": 0.003559356662879905,
+   "change24": 0.0536,
+   "volRatio": 0.34,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0541,
+   "after72": -0.0307
+  }
+ },
+ {
+  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+  "symbol": "POPCAT",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.024126401160325932,
+   "change24": 0.0403,
+   "volRatio": 0.89,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0058,
+   "after72": 0.0351
+  }
+ },
+ {
+  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "symbol": "Fartcoin",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.06124072086757986,
+   "change24": 0.0619,
+   "volRatio": 0.8,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0246,
+   "after72": -0.0283
+  }
+ },
+ {
+  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "symbol": "Punch",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0001838055986423031,
+   "change24": 0.0474,
+   "volRatio": 1.06,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0234,
+   "after72": 1.3227
+  }
+ },
+ {
+  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+  "symbol": "ETCHY",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0013534779394116915,
+   "change24": 0.4202,
+   "volRatio": 1996.92,
+   "moving": true
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.352,
+   "after72": 2.0874
+  }
+ },
+ {
+  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "symbol": "CLAUDIA",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.010592829950804957,
+   "change24": 0.0039,
+   "volRatio": 0.25,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.2279,
+   "after72": 0.2106
+  }
+ },
+ {
+  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+  "symbol": "CATE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 1,
+   "baseline": 0.57,
+   "ratio": 1.27,
+   "rising": false
+  },
+  "market": {
+   "price": 0.018208944630351387,
+   "change24": 0.0341,
+   "volRatio": 0.57,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.026,
+   "after72": 0.1013
+  }
+ },
+ {
+  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+  "symbol": "mihao",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0028988328685499607,
+   "change24": 0.037,
+   "volRatio": 0.77,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.1261,
+   "after72": -0.0742
+  }
+ },
+ {
+  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "symbol": "USELESS",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.08267425657339554,
+   "change24": 0.0862,
+   "volRatio": 0.62,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0072,
+   "after72": 0.0129
+  }
+ },
+ {
+  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "symbol": "STONK",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.04702344339450288,
+   "change24": -0.0417,
+   "volRatio": 0.6,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.1208,
+   "after72": 0.3387
+  }
+ },
+ {
+  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+  "symbol": "PINO",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0004369840656841541,
+   "change24": 0.3686,
+   "volRatio": 0.47,
+   "moving": true
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.415,
+   "after72": 2.7876
+  }
+ },
+ {
+  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+  "symbol": "SI",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.015388420934079303,
+   "change24": 0.0179,
+   "volRatio": 0.48,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0667,
+   "after72": 0.0461
+  }
+ },
+ {
+  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+  "symbol": "DCTY",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0006208240502803785,
+   "change24": -0.1375,
+   "volRatio": 0.69,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0375,
+   "after72": -0.2191
+  }
+ },
+ {
+  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+  "symbol": "RAWR",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.028694211467839497,
+   "change24": 0.0275,
+   "volRatio": 0.07,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0067,
+   "after72": 0.0284
+  }
+ },
+ {
+  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+  "symbol": "PENGUIN",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00024701314623809176,
+   "change24": 0.078,
+   "volRatio": 0.38,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.026,
+   "after72": 0.1051
+  }
+ },
+ {
+  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+  "symbol": "hacked",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0000340388009116417,
+   "change24": 0.0092,
+   "volRatio": 0.42,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.5735,
+   "after72": 1.5495
+  }
+ },
+ {
+  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+  "symbol": "PONKE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.011175075834385586,
+   "change24": 0.0656,
+   "volRatio": 0.48,
+   "moving": false
+  },
+  "asOf": "2026-12-07T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0406,
+   "after72": -0.0259
+  }
+ },
+ {
+  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "symbol": "Bonk",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0000017693704196960471,
+   "change24": 0.0061,
+   "volRatio": 0.22,
+   "moving": false
+  },
+  "asOf": "2026-12-06T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.1095,
+   "after72": 0.0717
+  }
+ },
+ {
+  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "symbol": "WIF",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.14,
+   "ratio": 0.88,
+   "rising": false
+  },
+  "market": {
+   "price": 0.12082162971155015,
+   "change24": 0.0314,
+   "volRatio": 1.63,
+   "moving": false
+  },
+  "asOf": "2026-12-06T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0418,
+   "after72": -0.0306
+  }
+ },
+ {
+  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "symbol": "PENGU",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.14,
+   "ratio": 0.88,
+   "rising": false
+  },
+  "market": {
+   "price": 0.003378302240502078,
+   "change24": -0.0069,
+   "volRatio": 1.08,
+   "moving": false
+  },
+  "asOf": "2026-12-06T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0536,
+   "after72": -0.0105
+  }
+ },
+ {
+  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+  "symbol": "POPCAT",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.023192088102084667,
+   "change24": 0.0238,
+   "volRatio": 1.22,
+   "moving": false
+  },
+  "asOf": "2026-12-06T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0403,
+   "after72": 0.0813
+  }
+ },
+ {
+  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "symbol": "Fartcoin",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.057672239593590496,
+   "change24": 0.067,
+   "volRatio": 1.97,
+   "moving": false
+  },
+  "asOf": "2026-12-06T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0619,
+   "after72": 0.003
+  }
+ },
+ {
+  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "symbol": "Punch",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00017548088880025217,
+   "change24": 0.0079,
+   "volRatio": 0.42,
+   "moving": false
+  },
+  "asOf": "2026-12-06T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0474,
+   "after72": 0.4115
   }
  },
  {
@@ -3189,17 +3856,17 @@
    "volRatio": 0,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.9868,
-   "after72": 2.1765
+   "after24": 0.4202,
+   "after72": 1.9579
   }
  },
  {
   "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
   "symbol": "CLAUDIA",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -3207,16 +3874,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.010004887540757734,
-   "change24": 0.0501,
-   "volRatio": 0.34,
-   "moving": false
+   "price": 0.010551858678438159,
+   "change24": 0.1787,
+   "volRatio": 0.41,
+   "moving": true
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.2341,
-   "after72": 0.3733
+   "after24": 0.0039,
+   "after72": 0.4598
   }
  },
  {
@@ -3224,22 +3891,22 @@
   "symbol": "CATE",
   "label": "chatter",
   "chatter": {
-   "m24": 2,
-   "baseline": 0.29,
-   "ratio": 2.33,
+   "m24": 3,
+   "baseline": 0.14,
+   "ratio": 3.5,
    "rising": true
   },
   "market": {
-   "price": 0.017755497448231374,
-   "change24": 0.0648,
-   "volRatio": 0.6,
+   "price": 0.017607713424079303,
+   "change24": 0.0016,
+   "volRatio": 0.54,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0214,
-   "after72": 0.1512
+   "after24": 0.0341,
+   "after72": 0.1641
   }
  },
  {
@@ -3253,16 +3920,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0027771633999264965,
-   "change24": 0.1274,
-   "volRatio": 0.74,
+   "price": 0.0027953637141049418,
+   "change24": 0.0934,
+   "volRatio": 0.41,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1835,
-   "after72": -0.0127
+   "after24": 0.037,
+   "after72": 0.0527
   }
  },
  {
@@ -3276,16 +3943,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.07998857485686381,
-   "change24": 0.0955,
-   "volRatio": 0.47,
+   "price": 0.0761138835736999,
+   "change24": 0.0632,
+   "volRatio": 0.58,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0029,
-   "after72": 0.0199
+   "after24": 0.0862,
+   "after72": 0.1712
   }
  },
  {
@@ -3299,16 +3966,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.04965211234444882,
-   "change24": 0.0797,
-   "volRatio": 0.73,
+   "price": 0.049069856980843304,
+   "change24": 0.0726,
+   "volRatio": 0.75,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0301,
-   "after72": 0.3165
+   "after24": -0.0417,
+   "after72": 0.1876
   }
  },
  {
@@ -3322,22 +3989,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.00037336105956406885,
-   "change24": 0.1383,
-   "volRatio": 0.35,
+   "price": 0.0003193025776087814,
+   "change24": 0.022,
+   "volRatio": 0.37,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.6071,
-   "after72": 2.2167
+   "after24": 0.3686,
+   "after72": 1.6528
   }
  },
  {
   "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
   "symbol": "SI",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -3345,16 +4012,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.015524213941298043,
-   "change24": 0.1285,
-   "volRatio": 0.49,
-   "moving": false
+   "price": 0.015117645482034755,
+   "change24": 0.1559,
+   "volRatio": 0.42,
+   "moving": true
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0847,
-   "after72": 0.1599
+   "after24": 0.0179,
+   "after72": 0.0094
   }
  },
  {
@@ -3368,16 +4035,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0007066772738034674,
-   "change24": -0.1027,
-   "volRatio": 0.57,
+   "price": 0.0007198157918343115,
+   "change24": 0.0767,
+   "volRatio": 0.37,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1686,
-   "after72": -0.3347
+   "after24": -0.1375,
+   "after72": -0.2087
   }
  },
  {
@@ -3391,22 +4058,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.028694211467839497,
-   "change24": 0.0189,
-   "volRatio": 0.07,
+   "price": 0.0279254222779376,
+   "change24": -0.0078,
+   "volRatio": 0.28,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.004,
-   "after72": 0.0165
+   "after24": 0.0275,
+   "after72": 0.0082
   }
  },
  {
   "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
   "symbol": "PENGUIN",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -3414,22 +4081,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.00023981828929906925,
-   "change24": 0.0671,
-   "volRatio": 0.67,
-   "moving": false
+   "price": 0.00022914044353238228,
+   "change24": -0.1063,
+   "volRatio": 2.33,
+   "moving": true
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0224,
-   "after72": 0.1599
+   "after24": 0.078,
+   "after72": 0.1564
   }
  },
  {
   "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
   "symbol": "hacked",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -3437,16 +4104,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.000034496559676216535,
-   "change24": -0.0435,
-   "volRatio": 0.44,
-   "moving": false
+   "price": 0.000033728092140267956,
+   "change24": -0.1987,
+   "volRatio": 0.59,
+   "moving": true
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.2675,
-   "after72": 2.2566
+   "after24": 0.0092,
+   "after72": 1.6105
   }
  },
  {
@@ -3460,16 +4127,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.010847411495808644,
-   "change24": 0.0691,
-   "volRatio": 0.43,
+   "price": 0.010487532259765548,
+   "change24": 0.0009,
+   "volRatio": 0.89,
    "moving": false
   },
-  "asOf": "2026-12-06T23:00:00.000Z",
+  "asOf": "2026-12-06T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0113,
-   "after72": 0.0397
+   "after24": 0.0656,
+   "after72": 0.0334
   }
  },
  {
@@ -3483,22 +4150,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.0000017308484164256566,
-   "change24": 0,
-   "volRatio": 0.19,
+   "price": 0.0000017587279589596413,
+   "change24": -0.1114,
+   "volRatio": 0.32,
    "moving": false
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0733,
-   "after72": 0.0962
+   "after24": 0.0061,
+   "after72": 0.1054
   }
  },
  {
   "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
   "symbol": "WIF",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0.14,
@@ -3506,16 +4173,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.1194917626667124,
-   "change24": 0.0098,
-   "volRatio": 1.84,
-   "moving": false
+   "price": 0.11714156829409511,
+   "change24": -0.1495,
+   "volRatio": 2.64,
+   "moving": true
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0622,
-   "after72": 0.0105
+   "after24": 0.0314,
+   "after72": 0.0449
   }
  },
  {
@@ -3529,16 +4196,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.003397615543626578,
-   "change24": -0.0367,
-   "volRatio": 2.79,
+   "price": 0.0034019248762051702,
+   "change24": -0.1199,
+   "volRatio": 8.12,
    "moving": true
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0259,
-   "after72": -0.0041
+   "after24": -0.0069,
+   "after72": -0.0103
   }
  },
  {
@@ -3552,16 +4219,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.02122557874179508,
-   "change24": -0.0478,
-   "volRatio": 3.72,
+   "price": 0.022652055917993543,
+   "change24": -0.1808,
+   "volRatio": 7.59,
    "moving": true
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.1204,
-   "after72": 0.2216
+   "after24": 0.0238,
+   "after72": 0.0713
   }
  },
  {
@@ -3570,21 +4237,21 @@
   "label": "price",
   "chatter": {
    "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
+   "baseline": 0.14,
+   "ratio": 0.88,
    "rising": false
   },
   "market": {
-   "price": 0.0547268766429242,
-   "change24": -0.1053,
-   "volRatio": 4.41,
+   "price": 0.054051018014573425,
+   "change24": -0.3067,
+   "volRatio": 5.75,
    "moving": true
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0902,
-   "after72": 0.0762
+   "after24": 0.067,
+   "after72": 0.1052
   }
  },
  {
@@ -3598,16 +4265,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.000177543420420215,
-   "change24": 0.0498,
-   "volRatio": 0.47,
+   "price": 0.00017410361314694578,
+   "change24": -0.1468,
+   "volRatio": 0.48,
    "moving": false
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0311,
-   "after72": 0.0806
+   "after24": 0.0079,
+   "after72": 0.031
   }
  },
  {
@@ -3626,17 +4293,17 @@
    "volRatio": null,
    "moving": true
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
    "after24": 0,
-   "after72": 2.9325
+   "after72": 0.92
   }
  },
  {
   "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
   "symbol": "CLAUDIA",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -3644,459 +4311,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.009527771268972515,
-   "change24": 0.1909,
-   "volRatio": 0.43,
-   "moving": true
+   "price": 0.008951987071544794,
+   "change24": -0.0343,
+   "volRatio": 0.54,
+   "moving": false
   },
-  "asOf": "2026-12-05T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0501,
-   "after72": 0.5244
+   "after24": 0.1787,
+   "after72": 0.4529
   }
  },
  {
   "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
   "symbol": "CATE",
   "label": "quiet",
-  "chatter": {
-   "m24": 1,
-   "baseline": 0.14,
-   "ratio": 1.75,
-   "rising": false
-  },
-  "market": {
-   "price": 0.01667543411326598,
-   "change24": 0.0045,
-   "volRatio": 0.92,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0648,
-   "after72": 0.2145
-  }
- },
- {
-  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-  "symbol": "mihao",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.002463389069484911,
-   "change24": -0.0652,
-   "volRatio": 0.56,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1274,
-   "after72": 0.3559
-  }
- },
- {
-  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-  "symbol": "USELESS",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0730133265470048,
-   "change24": 0.0532,
-   "volRatio": 0.97,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0955,
-   "after72": 0.0971
-  }
- },
- {
-  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-  "symbol": "STONK",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.04598522383799726,
-   "change24": 0.2415,
-   "volRatio": 1.15,
-   "moving": true
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0797,
-   "after72": 0.2219
-  }
- },
- {
-  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-  "symbol": "PINO",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00032799618449139904,
-   "change24": -0.1404,
-   "volRatio": 0.86,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1383,
-   "after72": 1.6038
-  }
- },
- {
-  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-  "symbol": "SI",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.013757110161286995,
-   "change24": 0.2081,
-   "volRatio": 0.74,
-   "moving": true
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1285,
-   "after72": 0.1636
-  }
- },
- {
-  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
-  "symbol": "DCTY",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.000787547509546554,
-   "change24": 0.1459,
-   "volRatio": 0.62,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1027,
-   "after72": -0.1664
-  }
- },
- {
-  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
-  "symbol": "RAWR",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.028160624353557095,
-   "change24": 0.0987,
-   "volRatio": 1.48,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0189,
-   "after72": 0.0048
-  }
- },
- {
-  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
-  "symbol": "PENGUIN",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00022473235267213187,
-   "change24": -0.0128,
-   "volRatio": 3.06,
-   "moving": true
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0671,
-   "after72": 0.0924
-  }
- },
- {
-  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-  "symbol": "hacked",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00003606362002581331,
-   "change24": 0.0241,
-   "volRatio": 0.6,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0435,
-   "after72": 0.7234
-  }
- },
- {
-  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
-  "symbol": "PONKE",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.010146376771777552,
-   "change24": -0.0291,
-   "volRatio": 1.43,
-   "moving": false
-  },
-  "asOf": "2026-12-05T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0691,
-   "after72": 0.0677
-  }
- },
- {
-  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-  "symbol": "Bonk",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.000001730890360187253,
-   "change24": -0.1701,
-   "volRatio": 0.4,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0,
-   "after72": 0.1181
-  }
- },
- {
-  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-  "symbol": "WIF",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.11833097298119666,
-   "change24": -0.1389,
-   "volRatio": 1.97,
-   "moving": false
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0098,
-   "after72": 0.0482
-  }
- },
- {
-  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
-  "symbol": "PENGU",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0035271070845836975,
-   "change24": -0.1511,
-   "volRatio": 5.59,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0367,
-   "after72": -0.0272
-  }
- },
- {
-  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-  "symbol": "POPCAT",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.022291827329451525,
-   "change24": -0.2149,
-   "volRatio": 4.24,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0478,
-   "after72": 0.0714
-  }
- },
- {
-  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-  "symbol": "Fartcoin",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.06116592200597505,
-   "change24": -0.2545,
-   "volRatio": 2.82,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1053,
-   "after72": -0.0048
-  }
- },
- {
-  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-  "symbol": "Punch",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00016912682429985647,
-   "change24": -0.202,
-   "volRatio": 0.35,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0498,
-   "after72": 0.0608
-  }
- },
- {
-  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-  "symbol": "ETCHY",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0007216711679471311,
-   "change24": 0,
-   "volRatio": null,
-   "moving": false
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.3206,
-   "after72": 1.6238
-  }
- },
- {
-  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-  "symbol": "CLAUDIA",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.008000756847235266,
-   "change24": -0.2552,
-   "volRatio": 0.46,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1909,
-   "after72": 0.5432
-  }
- },
- {
-  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-  "symbol": "CATE",
-  "label": "price",
   "chatter": {
    "m24": 1,
    "baseline": 0,
@@ -4104,16 +4334,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.01660056612923489,
-   "change24": -0.1846,
-   "volRatio": 0.79,
-   "moving": true
+   "price": 0.017580376735358,
+   "change24": -0.0599,
+   "volRatio": 1.2,
+   "moving": false
   },
-  "asOf": "2026-12-04T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0045,
-   "after72": 0.0924
+   "after24": 0.0016,
+   "after72": 0.0626
   }
  },
  {
@@ -4127,22 +4357,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.002635326528534037,
-   "change24": -0.3585,
-   "volRatio": 0.78,
+   "price": 0.002556614734986531,
+   "change24": -0.2468,
+   "volRatio": 0.91,
    "moving": true
   },
-  "asOf": "2026-12-04T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0652,
-   "after72": 0.2471
+   "after24": 0.0934,
+   "after72": 0.2769
   }
  },
  {
   "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
   "symbol": "USELESS",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -4150,16 +4380,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.06932299932762513,
-   "change24": -0.2001,
-   "volRatio": 1.14,
-   "moving": true
+   "price": 0.0715861779384142,
+   "change24": -0.0991,
+   "volRatio": 1.45,
+   "moving": false
   },
-  "asOf": "2026-12-04T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0532,
-   "after72": 0.1572
+   "after24": 0.0632,
+   "after72": 0.1466
   }
  },
  {
@@ -4173,16 +4403,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.03704080744510458,
-   "change24": -0.3883,
-   "volRatio": 2.1,
+   "price": 0.045748425063186965,
+   "change24": -0.1243,
+   "volRatio": 2.28,
    "moving": true
   },
-  "asOf": "2026-12-04T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.2415,
-   "after72": 0.3001
+   "after24": 0.0726,
+   "after72": 0.1521
   }
  },
  {
@@ -4196,67 +4426,21 @@
    "rising": false
   },
   "market": {
-   "price": 0.00038155343358052155,
-   "change24": -0.1106,
-   "volRatio": 1.33,
+   "price": 0.0003124146722140783,
+   "change24": -0.132,
+   "volRatio": 1.44,
    "moving": false
   },
-  "asOf": "2026-12-04T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1404,
-   "after72": 0.5726
+   "after24": 0.022,
+   "after72": 0.9792
   }
  },
  {
   "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
   "symbol": "SI",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.011387684580725439,
-   "change24": -0.3584,
-   "volRatio": 1,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.2081,
-   "after72": 0.2477
-  }
- },
- {
-  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
-  "symbol": "DCTY",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0006872448967190439,
-   "change24": -0.3087,
-   "volRatio": 0.65,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.1459,
-   "after72": -0.1451
-  }
- },
- {
-  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
-  "symbol": "RAWR",
   "label": "quiet",
   "chatter": {
    "m24": 0,
@@ -4265,407 +4449,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.025631493922485198,
-   "change24": -0.121,
-   "volRatio": 1.26,
-   "moving": false
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0987,
-   "after72": 0.1151
-  }
- },
- {
-  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
-  "symbol": "PENGUIN",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00022764304916837302,
-   "change24": -0.2429,
-   "volRatio": 1.84,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0128,
-   "after72": 0.0298
-  }
- },
- {
-  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-  "symbol": "hacked",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00003521571899970029,
-   "change24": 0.0668,
-   "volRatio": 0.39,
-   "moving": false
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0.0241,
-   "after72": 0.2416
-  }
- },
- {
-  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
-  "symbol": "PONKE",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.010450124512625007,
-   "change24": -0.1875,
-   "volRatio": 3.07,
-   "moving": true
-  },
-  "asOf": "2026-12-04T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.0291,
-   "after72": 0.0263
-  }
- },
- {
-  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-  "symbol": "Bonk",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.000002085767202191119,
-   "change24": -0.0245,
-   "volRatio": 1.04,
-   "moving": false
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1701,
-   "after72": -0.1093
-  }
- },
- {
-  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-  "symbol": "WIF",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.29,
-   "ratio": 0.78,
-   "rising": false
-  },
-  "market": {
-   "price": 0.13742476093423642,
-   "change24": -0.0098,
-   "volRatio": 1.17,
-   "moving": false
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1389,
-   "after72": -0.0764
-  }
- },
- {
-  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
-  "symbol": "PENGU",
-  "label": "price",
-  "chatter": {
-   "m24": 1,
-   "baseline": 0,
-   "ratio": 2,
-   "rising": false
-  },
-  "market": {
-   "price": 0.004154938900677882,
-   "change24": -0.0707,
-   "volRatio": 4.78,
-   "moving": true
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1511,
-   "after72": -0.1611
-  }
- },
- {
-  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-  "symbol": "POPCAT",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.028392945747832053,
-   "change24": 0.0119,
-   "volRatio": 2.4,
-   "moving": true
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.2149,
-   "after72": -0.1624
-  }
- },
- {
-  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-  "symbol": "Fartcoin",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0.14,
-   "ratio": 0.88,
-   "rising": false
-  },
-  "market": {
-   "price": 0.08204546383476745,
-   "change24": -0.0245,
-   "volRatio": 1.39,
-   "moving": false
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.2545,
-   "after72": -0.2728
-  }
- },
- {
-  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-  "symbol": "Punch",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00021193294752930764,
-   "change24": -0.0414,
-   "volRatio": 0.72,
-   "moving": false
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.202,
-   "after72": -0.1362
-  }
- },
- {
-  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-  "symbol": "ETCHY",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.0007216711679471311,
-   "change24": 0,
-   "volRatio": null,
-   "moving": false
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": 0,
-   "after72": 0.3206
-  }
- },
- {
-  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-  "symbol": "CLAUDIA",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.010742272334994987,
-   "change24": -0.1553,
-   "volRatio": 1.12,
-   "moving": true
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.2552,
-   "after72": -0.0686
-  }
- },
- {
-  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-  "symbol": "CATE",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.020357685834816237,
-   "change24": -0.0549,
+   "price": 0.013078715689311468,
+   "change24": -0.1093,
    "volRatio": 1.27,
    "moving": false
   },
-  "asOf": "2026-12-03T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1846,
-   "after72": -0.1278
-  }
- },
- {
-  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-  "symbol": "mihao",
-  "label": "quiet",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.004108264381443538,
-   "change24": -0.0806,
-   "volRatio": 1,
-   "moving": false
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.3585,
-   "after72": -0.324
-  }
- },
- {
-  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-  "symbol": "USELESS",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.08666679351939728,
-   "change24": -0.13,
-   "volRatio": 2.73,
-   "moving": true
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.2001,
-   "after72": -0.0771
-  }
- },
- {
-  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-  "symbol": "STONK",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.06055146721033175,
-   "change24": -0.0234,
-   "volRatio": 8.29,
-   "moving": true
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.3883,
-   "after72": -0.18
-  }
- },
- {
-  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-  "symbol": "PINO",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.00042899481552222677,
-   "change24": -0.1829,
-   "volRatio": 1.63,
-   "moving": true
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.1106,
-   "after72": -0.1297
-  }
- },
- {
-  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-  "symbol": "SI",
-  "label": "price",
-  "chatter": {
-   "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
-   "rising": false
-  },
-  "market": {
-   "price": 0.017748115431547112,
-   "change24": -0.0713,
-   "volRatio": 2.04,
-   "moving": true
-  },
-  "asOf": "2026-12-03T23:00:00.000Z",
-  "replayed": true,
-  "outcome": {
-   "after24": -0.3584,
-   "after72": -0.1253
+   "after24": 0.1559,
+   "after72": 0.0981
   }
  },
  {
@@ -4679,22 +4472,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.0009941141093919405,
-   "change24": -0.1976,
-   "volRatio": 0.82,
+   "price": 0.0006685237759452618,
+   "change24": -0.2876,
+   "volRatio": 0.79,
    "moving": true
   },
-  "asOf": "2026-12-03T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.3087,
-   "after72": -0.2891
+   "after24": 0.0767,
+   "after72": -0.0366
   }
  },
  {
   "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
   "symbol": "RAWR",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -4702,22 +4495,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.029159746478554696,
-   "change24": 0.0537,
-   "volRatio": 1.64,
-   "moving": false
+   "price": 0.0281441102279709,
+   "change24": -0.0334,
+   "volRatio": 2.39,
+   "moving": true
   },
-  "asOf": "2026-12-03T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.121,
-   "after72": -0.016
+   "after24": -0.0078,
+   "after72": 0.0127
   }
  },
  {
   "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
   "symbol": "PENGUIN",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -4725,16 +4518,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.00030066001087578184,
-   "change24": -0.0108,
-   "volRatio": 0.97,
-   "moving": false
+   "price": 0.0002564006557067871,
+   "change24": -0.1105,
+   "volRatio": 3.22,
+   "moving": true
   },
-  "asOf": "2026-12-03T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.2429,
-   "after72": -0.2024
+   "after24": -0.1063,
+   "after72": -0.0616
   }
  },
  {
@@ -4748,22 +4541,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.000033009174518094795,
-   "change24": 0.5805,
-   "volRatio": 0.72,
+   "price": 0.00004209422863320821,
+   "change24": 0.3169,
+   "volRatio": 0.43,
    "moving": true
   },
-  "asOf": "2026-12-03T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0668,
-   "after72": 0.0451
+   "after24": -0.1987,
+   "after72": 0.2724
   }
  },
  {
   "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
   "symbol": "PONKE",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -4771,22 +4564,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.012862282271529909,
-   "change24": 0.0183,
-   "volRatio": 3.26,
-   "moving": true
+   "price": 0.010477779443900765,
+   "change24": -0.127,
+   "volRatio": 1.77,
+   "moving": false
   },
-  "asOf": "2026-12-03T23:00:00.000Z",
+  "asOf": "2026-12-05T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1875,
-   "after72": -0.1566
+   "after24": 0.0009,
+   "after72": 0.0233
   }
  },
  {
   "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
   "symbol": "Bonk",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0.14,
@@ -4794,16 +4587,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.000002138170991781593,
-   "change24": 0.0049,
-   "volRatio": 14.29,
-   "moving": true
+   "price": 0.0000019791966104521464,
+   "change24": -0.0308,
+   "volRatio": 0.78,
+   "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0245,
-   "after72": -0.1905
+   "after24": -0.1114,
+   "after72": -0.0081
   }
  },
  {
@@ -4817,45 +4610,45 @@
    "rising": false
   },
   "market": {
-   "price": 0.1387812371344104,
-   "change24": 0.0166,
-   "volRatio": 0.48,
+   "price": 0.1377364971708882,
+   "change24": 0.03,
+   "volRatio": 1.21,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0098,
-   "after72": -0.139
+   "after24": -0.1495,
+   "after72": -0.0862
   }
  },
  {
   "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
   "symbol": "PENGU",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
-   "baseline": 0,
-   "ratio": 1,
+   "baseline": 0.14,
+   "ratio": 0.88,
    "rising": false
   },
   "market": {
-   "price": 0.004471266982926861,
-   "change24": 0.0176,
-   "volRatio": 1.14,
-   "moving": false
+   "price": 0.003865576481798389,
+   "change24": -0.0777,
+   "volRatio": 4.66,
+   "moving": true
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0707,
-   "after72": -0.2401
+   "after24": -0.1199,
+   "after72": -0.0792
   }
  },
  {
   "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
   "symbol": "POPCAT",
-  "label": "quiet",
+  "label": "price",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -4863,16 +4656,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.02805951521831689,
-   "change24": 0.0038,
-   "volRatio": 0.49,
-   "moving": false
+   "price": 0.027651418121380295,
+   "change24": 0.0175,
+   "volRatio": 2.28,
+   "moving": true
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0119,
-   "after72": -0.2436
+   "after24": -0.1808,
+   "after72": -0.1275
   }
  },
  {
@@ -4881,21 +4674,21 @@
   "label": "quiet",
   "chatter": {
    "m24": 0,
-   "baseline": 0.29,
-   "ratio": 0.78,
+   "baseline": 0.14,
+   "ratio": 0.88,
    "rising": false
   },
   "market": {
-   "price": 0.08410619851933739,
-   "change24": 0.002,
-   "volRatio": 0.31,
+   "price": 0.07795890871231174,
+   "change24": -0.0379,
+   "volRatio": 1.45,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0245,
-   "after72": -0.3493
+   "after24": -0.3067,
+   "after72": -0.2144
   }
  },
  {
@@ -4909,16 +4702,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.000221087174237062,
-   "change24": -0.0138,
-   "volRatio": 0.85,
+   "price": 0.00020406481015268471,
+   "change24": 0.0521,
+   "volRatio": 0.6,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0414,
-   "after72": -0.197
+   "after24": -0.1468,
+   "after72": -0.0993
   }
  },
  {
@@ -4937,11 +4730,11 @@
    "volRatio": null,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0,
-   "after72": 0.3206
+   "after24": 0.3206,
+   "after72": 0.8755
   }
  },
  {
@@ -4955,16 +4748,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.012716715402390028,
-   "change24": -0.0276,
-   "volRatio": 1.67,
+   "price": 0.009270048348817665,
+   "change24": -0.0835,
+   "volRatio": 0.55,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1553,
-   "after72": -0.2508
+   "after24": -0.0343,
+   "after72": 0.1427
   }
  },
  {
@@ -4978,16 +4771,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.021539829256054,
-   "change24": -0.0333,
-   "volRatio": 1.58,
+   "price": 0.018701080275651958,
+   "change24": -0.0251,
+   "volRatio": 0.98,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0549,
-   "after72": -0.2258
+   "after24": -0.0599,
+   "after72": -0.0263
   }
  },
  {
@@ -5001,16 +4794,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.004468311776173595,
-   "change24": -0.1441,
-   "volRatio": 0.91,
+   "price": 0.003394347781700637,
+   "change24": -0.0241,
+   "volRatio": 0.78,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0806,
-   "after72": -0.4487
+   "after24": -0.2468,
+   "after72": -0.146
   }
  },
  {
@@ -5024,16 +4817,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0996171381677028,
-   "change24": 0.0743,
-   "volRatio": 2.89,
+   "price": 0.07946225655104001,
+   "change24": -0.1815,
+   "volRatio": 2.12,
    "moving": true
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.13,
-   "after72": -0.2671
+   "after24": -0.0991,
+   "after72": 0.0404
   }
  },
  {
@@ -5047,22 +4840,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.06200381947089766,
-   "change24": 0.6189,
-   "volRatio": 26.03,
+   "price": 0.05224053558160644,
+   "change24": -0.0437,
+   "volRatio": 3.97,
    "moving": true
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0234,
-   "after72": -0.2583
+   "after24": -0.1243,
+   "after72": -0.0999
   }
  },
  {
   "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
   "symbol": "PINO",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -5070,22 +4863,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.0005250237945226132,
-   "change24": -0.1899,
-   "volRatio": 1.67,
-   "moving": true
+   "price": 0.00035994405245420565,
+   "change24": -0.1233,
+   "volRatio": 1.48,
+   "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1829,
-   "after72": -0.3753
+   "after24": -0.132,
+   "after72": 0.214
   }
  },
  {
   "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
   "symbol": "SI",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -5093,22 +4886,22 @@
    "rising": false
   },
   "market": {
-   "price": 0.01911151961304328,
-   "change24": 0.4538,
-   "volRatio": 4.32,
-   "moving": true
+   "price": 0.014683470554041114,
+   "change24": -0.0946,
+   "volRatio": 1.66,
+   "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0713,
-   "after72": -0.2802
+   "after24": -0.1093,
+   "after72": 0.048
   }
  },
  {
   "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
   "symbol": "DCTY",
-  "label": "price",
+  "label": "quiet",
   "chatter": {
    "m24": 0,
    "baseline": 0,
@@ -5116,16 +4909,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.0012389248582004994,
-   "change24": 0.3096,
-   "volRatio": 1.52,
-   "moving": true
+   "price": 0.0009383690280477287,
+   "change24": -0.0656,
+   "volRatio": 0.6,
+   "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.1976,
-   "after72": -0.3643
+   "after24": -0.2876,
+   "after72": -0.3384
   }
  },
  {
@@ -5139,16 +4932,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.027674270955936796,
-   "change24": -0.0825,
-   "volRatio": 0.81,
+   "price": 0.0291156383426004,
+   "change24": 0.0428,
+   "volRatio": 1.17,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0537,
-   "after72": 0.0176
+   "after24": -0.0334,
+   "after72": -0.0145
   }
  },
  {
@@ -5162,16 +4955,453 @@
    "rising": false
   },
   "market": {
-   "price": 0.00030394617667462635,
-   "change24": -0.0253,
-   "volRatio": 0.42,
+   "price": 0.000288257968688917,
+   "change24": 0.027,
+   "volRatio": 0.97,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-04T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": -0.0108,
-   "after72": -0.2606
+   "after24": -0.1105,
+   "after72": -0.1431
+  }
+ },
+ {
+  "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+  "symbol": "hacked",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00003196537635771635,
+   "change24": 0.4044,
+   "volRatio": 0.73,
+   "moving": true
+  },
+  "asOf": "2026-12-04T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.3169,
+   "after72": 0.0649
+  }
+ },
+ {
+  "address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+  "symbol": "PONKE",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.012001792379838594,
+   "change24": -0.0067,
+   "volRatio": 5.06,
+   "moving": true
+  },
+  "asOf": "2026-12-04T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.127,
+   "after72": -0.0689
+  }
+ },
+ {
+  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "symbol": "Bonk",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.14,
+   "ratio": 0.88,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0000020421551143240944,
+   "change24": -0.0467,
+   "volRatio": 0.8,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0308,
+   "after72": -0.1336
+  }
+ },
+ {
+  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "symbol": "WIF",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.29,
+   "ratio": 0.78,
+   "rising": false
+  },
+  "market": {
+   "price": 0.13372042736912074,
+   "change24": -0.0266,
+   "volRatio": 0.6,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.03,
+   "after72": -0.0965
+  }
+ },
+ {
+  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "symbol": "PENGU",
+  "label": "quiet",
+  "chatter": {
+   "m24": 1,
+   "baseline": 0,
+   "ratio": 2,
+   "rising": false
+  },
+  "market": {
+   "price": 0.004191221412170061,
+   "change24": -0.0532,
+   "volRatio": 1.55,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0777,
+   "after72": -0.194
+  }
+ },
+ {
+  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+  "symbol": "POPCAT",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.027175312256772867,
+   "change24": -0.0375,
+   "volRatio": 0.78,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0175,
+   "after72": -0.1466
+  }
+ },
+ {
+  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "symbol": "Fartcoin",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0.14,
+   "ratio": 0.88,
+   "rising": false
+  },
+  "market": {
+   "price": 0.08102819931108964,
+   "change24": -0.0341,
+   "volRatio": 0.44,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0379,
+   "after72": -0.2882
+  }
+ },
+ {
+  "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "symbol": "Punch",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00019396512604281523,
+   "change24": -0.1302,
+   "volRatio": 0.94,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0521,
+   "after72": -0.0953
+  }
+ },
+ {
+  "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+  "symbol": "ETCHY",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0007216711679471311,
+   "change24": 0,
+   "volRatio": null,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0,
+   "after72": 0.3206
+  }
+ },
+ {
+  "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+  "symbol": "CLAUDIA",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.010114835492948301,
+   "change24": -0.3471,
+   "volRatio": 1.39,
+   "moving": true
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0835,
+   "after72": 0.0432
+  }
+ },
+ {
+  "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+  "symbol": "CATE",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.019182690018991134,
+   "change24": -0.1277,
+   "volRatio": 1.47,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0251,
+   "after72": -0.0821
+  }
+ },
+ {
+  "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+  "symbol": "mihao",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.003478148954737061,
+   "change24": -0.3066,
+   "volRatio": 0.98,
+   "moving": true
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0241,
+   "after72": -0.1963
+  }
+ },
+ {
+  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "symbol": "USELESS",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.09708401511757415,
+   "change24": 0.0471,
+   "volRatio": 3.15,
+   "moving": true
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.1815,
+   "after72": -0.216
+  }
+ },
+ {
+  "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "symbol": "STONK",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.05462785883474079,
+   "change24": 0.2031,
+   "volRatio": 22.29,
+   "moving": true
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0437,
+   "after72": -0.1017
+  }
+ },
+ {
+  "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+  "symbol": "PINO",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0004105452890003163,
+   "change24": -0.3627,
+   "volRatio": 1.67,
+   "moving": true
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.1233,
+   "after72": -0.2222
+  }
+ },
+ {
+  "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+  "symbol": "SI",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.016217979084937294,
+   "change24": -0.074,
+   "volRatio": 3.69,
+   "moving": true
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0946,
+   "after72": -0.0678
+  }
+ },
+ {
+  "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+  "symbol": "DCTY",
+  "label": "price",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.0010042236624381203,
+   "change24": -0.2055,
+   "volRatio": 1.48,
+   "moving": true
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": -0.0656,
+   "after72": -0.2832
+  }
+ },
+ {
+  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+  "symbol": "RAWR",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.027920424102411898,
+   "change24": -0.0639,
+   "volRatio": 1.16,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.0428,
+   "after72": 0.0002
+  }
+ },
+ {
+  "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+  "symbol": "PENGUIN",
+  "label": "quiet",
+  "chatter": {
+   "m24": 0,
+   "baseline": 0,
+   "ratio": 1,
+   "rising": false
+  },
+  "market": {
+   "price": 0.00028067953091599746,
+   "change24": -0.1029,
+   "volRatio": 0.48,
+   "moving": false
+  },
+  "asOf": "2026-12-03T08:00:00.000Z",
+  "replayed": true,
+  "outcome": {
+   "after24": 0.027,
+   "after72": -0.1836
   }
  },
  {
@@ -5185,16 +5415,16 @@
    "rising": false
   },
   "market": {
-   "price": 0.012631648987638617,
-   "change24": -0.0325,
-   "volRatio": 0.71,
+   "price": 0.012082699380028464,
+   "change24": -0.0706,
+   "volRatio": 1.01,
    "moving": false
   },
-  "asOf": "2026-12-02T23:00:00.000Z",
+  "asOf": "2026-12-03T08:00:00.000Z",
   "replayed": true,
   "outcome": {
-   "after24": 0.0183,
-   "after72": -0.1967
+   "after24": -0.0067,
+   "after72": -0.132
   }
  }
 ]
