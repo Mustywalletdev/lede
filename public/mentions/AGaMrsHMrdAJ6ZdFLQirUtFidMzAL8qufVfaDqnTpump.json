@@ -8,6 +8,19 @@
  "posts": [
   {
    "source": "x",
+   "url": "https://x.com/dippy_eth/status/2136078643642138763",
+   "author": "dippy_eth",
+   "postedAt": "2026-12-24T12:36:49.000Z",
+   "dateEstimated": false,
+   "matchedBy": "address",
+   "title": null,
+   "text": "rattlec makes a Solana AMM swap about 4 times cheaper than Anchor\n\ntheir published run, same program in both:\n- Rattle: 512 compute units, 7,480 bytes\n- Anchor: 2,100 compute units, 102,616 bytes\n\nit also beats Pinocchio, the framework people pick when they want Rust as lean as it gets. 743 compute units there\n\nsmaller programs cost less rent to deploy. cheaper swaps leave more room in the transaction\n\nthe first version of this swap burned over 7,000 units. they posted that number themselves, then fixed it\n\nticker is solana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+   "likes": 144,
+   "comments": 16,
+   "views": 3542
+  },
+  {
+   "source": "x",
    "url": "https://x.com/dippy_eth/status/2135701938377306168",
    "author": "dippy_eth",
    "postedAt": "2026-12-23T11:39:56.000Z",
@@ -15,9 +28,9 @@
    "matchedBy": "address",
    "title": null,
    "text": "We're way too early\n\nsolana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump has huge potential to become something really big if the team does everything right, and for now, they’re heading in the right direction\n\nGitHub is growing every day, and the stars on the repository are growing organically meaning PEOPLE ARE STARTING TO NOTICE IT \n\nsolana:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring \\ solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx started with much worse introductions \n\nThe possibilities here are endless",
-   "likes": 101,
-   "comments": 17,
-   "views": 4311
+   "likes": 106,
+   "comments": 18,
+   "views": 4657
   },
   {
    "source": "x",
@@ -28,9 +41,9 @@
    "matchedBy": "address",
    "title": null,
    "text": "literally we can had a HUGE play \n\nsolana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump world order is coming\n\nToly (founder of Solana) follows them and seems like they’re actually building\n\niirfan too\nmei too\n\nadding more here is no brain idea tbh https://t.co/0rK2tVFw30",
-   "likes": 88,
+   "likes": 89,
    "comments": 16,
-   "views": 3144
+   "views": 3201
   },
   {
    "source": "x",
@@ -43,7 +56,7 @@
    "text": "first $LEAN and now $RATTLE\n\ntoly seems to be paying a lot of attention to projects working on formal verification lately\n\nand it makes a lot of sense considering how much code is being written by AI\n\n$RATTLE is building a Solana validator client using Anthropic's new programming language\n\nthey're also building their own AMM where you can mathematically prove that a swap won't go through if you receive less than the minimum amount you set\n\nnow think about how many other DeFi protocols could benefit from this tek\n\nstarting to see a pattern here\n\nAGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
    "likes": 93,
    "comments": 18,
-   "views": 3303
+   "views": 3396
   },
   {
    "source": "x",
@@ -54,9 +67,9 @@
    "matchedBy": "address",
    "title": null,
    "text": "I HAVEN'T SEEN ANOTHER TEAM SHIP THIS\n\nsolana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump team flipped one bit inside a neural network and Boros found it\n\nthe model's answers didn't change at all. all 3,072 generated digits came out the same. Boros replayed the last training steps and pointed to the exact weight and the exact bit\n\nit's a machine learning framework written in Rattle with a verified CPU core. you train a model, send the checkpoint to another machine and it checks every byte\n\nit recognises 9,800 out of 10,000 handwritten digits on the standard test. on their MNIST run one epoch ",
-   "likes": 127,
-   "comments": 19,
-   "views": 6356
+   "likes": 129,
+   "comments": 20,
+   "views": 6436
   },
   {
    "source": "x",
