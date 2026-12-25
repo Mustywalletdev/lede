@@ -9,8 +9,8 @@
   "postedAt": "2026-12-24T09:03:52.000Z",
   "likes": 13,
   "comments": 3,
-  "views": 6615,
-  "fetchedAt": "2026-12-24T19:32:46.850Z",
+  "views": 6728,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
   "matchedBy": "address"
  },
  {
@@ -21,10 +21,10 @@
   "title": null,
   "text": "$Qavvi 540k dyor\n\nF1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump\n\nokx wallet:https://t.co/5pbEZye7jE\n\nA project building post-quantum infrastructure for Solana.\n\nIts main product is the Qavvi Capsules SDK, whose function is:\n\nBefore the user's wallet signs, perform encrypted review of the payment.\nThe application encrypts the payment details and sends them to a verified Intel TDX sealed hardware.\nThe hardware checks whether the recipient address and amount comply with the order rules, then signs the review result with ML-DSA-65.\nAfter passing the review, the wallet then uses the traditional Ed25",
   "postedAt": "2026-12-24T06:54:18.000Z",
-  "likes": 27,
+  "likes": 28,
   "comments": 1,
-  "views": 3546,
-  "fetchedAt": "2026-12-24T19:32:46.850Z",
+  "views": 3848,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
   "matchedBy": "address"
  },
  {
@@ -37,8 +37,8 @@
   "postedAt": "2026-12-24T03:17:25.000Z",
   "likes": 9,
   "comments": 8,
-  "views": 273,
-  "fetchedAt": "2026-12-24T19:32:46.850Z",
+  "views": 302,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
   "matchedBy": "address"
  },
  {
@@ -49,11 +49,25 @@
   "title": null,
   "text": "Quite a few people have been asking me about solana:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump after its recent run, so I spent some time diving deeper into the project\n\nPersonally, I find this narrative quite interesting, especially as post-quantum security is gaining more attention across the Solana ecosystem\n\nLet's break it down\n\n1. Narrative & Product\n\nQavvi is building post-quantum security infrastructure for Solana\n\nEssentially, the Ed25519 signature scheme currently used by Solana could theoretically be compromised if quantum computers become sufficiently powerful in the future\n\nTheir",
   "postedAt": "2026-12-23T17:50:24.000Z",
-  "likes": 96,
-  "comments": 25,
-  "views": 10630,
-  "fetchedAt": "2026-12-24T19:32:46.850Z",
+  "likes": 98,
+  "comments": 26,
+  "views": 11207,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
   "matchedBy": "address"
+ },
+ {
+  "id": "x:2135784628392788431",
+  "source": "x",
+  "url": "https://x.com/mistasmooves/status/2135784628392788431",
+  "author": "mistasmooves",
+  "title": null,
+  "text": "been looking into $QAVVI and i think people might be looking at this from completely the wrong angle.\n\neveryone’s talking about quantum computing, which is fair enough, but i think the actual opportunity here is considerably bigger.\n\nhear me out 🧵",
+  "postedAt": "2026-12-23T17:08:31.000Z",
+  "likes": 53,
+  "comments": 8,
+  "views": 4114,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
+  "matchedBy": "cashtag"
  },
  {
   "id": "x:2135771306142359975",
@@ -79,9 +93,23 @@
   "postedAt": "2026-12-23T15:24:02.000Z",
   "likes": 13,
   "comments": 3,
-  "views": 2285,
-  "fetchedAt": "2026-12-24T19:32:46.850Z",
+  "views": 2336,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
   "matchedBy": "cashtag"
+ },
+ {
+  "id": "x:2135724586805121276",
+  "source": "x",
+  "url": "https://x.com/narrativeflow_/status/2135724586805121276",
+  "author": "narrativeflow_",
+  "title": null,
+  "text": "Post-quantum cryptography is starting to become a serious conversation within the Solana ecosystem.\n\nQavvi (solana:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump) is approaching it from the application layer, building an SDK intended to bring post-quantum security into Solana applications.\n\nI'm particularly interested in how developers will handle signature verification, transaction overhead and compatibility with existing wallets.\n\nSTART: https://t.co/YjASQLQRrG\n\nEarly days, but definitely a corner of the ecosystem worth exploring.\n https://t.co/7VLWuMLtRa",
+  "postedAt": "2026-12-23T13:09:55.000Z",
+  "likes": 29,
+  "comments": 3,
+  "views": 1523,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
+  "matchedBy": "address"
  },
  {
   "id": "x:2135719009177809382",

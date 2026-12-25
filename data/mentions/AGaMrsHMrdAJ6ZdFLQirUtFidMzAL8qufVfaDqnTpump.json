@@ -7,10 +7,10 @@
   "title": null,
   "text": "rattlec makes a Solana AMM swap about 4 times cheaper than Anchor\n\ntheir published run, same program in both:\n- Rattle: 512 compute units, 7,480 bytes\n- Anchor: 2,100 compute units, 102,616 bytes\n\nit also beats Pinocchio, the framework people pick when they want Rust as lean as it gets. 743 compute units there\n\nsmaller programs cost less rent to deploy. cheaper swaps leave more room in the transaction\n\nthe first version of this swap burned over 7,000 units. they posted that number themselves, then fixed it\n\nticker is solana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
   "postedAt": "2026-12-24T12:36:49.000Z",
-  "likes": 144,
-  "comments": 16,
-  "views": 3542,
-  "fetchedAt": "2026-12-24T19:32:46.850Z",
+  "likes": 169,
+  "comments": 21,
+  "views": 4014,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
   "matchedBy": "address"
  },
  {
@@ -23,8 +23,8 @@
   "postedAt": "2026-12-23T11:39:56.000Z",
   "likes": 106,
   "comments": 18,
-  "views": 4657,
-  "fetchedAt": "2026-12-24T19:32:46.850Z",
+  "views": 4719,
+  "fetchedAt": "2026-12-25T07:41:51.243Z",
   "matchedBy": "address"
  },
  {
