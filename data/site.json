@@ -1,207 +1,7 @@
 {
- "updatedAt": "2026-12-26T07:19:53.730Z",
+ "updatedAt": "2026-12-26T14:26:53.753Z",
  "edition": "2026-12-26",
  "tokens": [
-  {
-   "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-   "symbol": "Bonk",
-   "name": "Bonk",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
-   "pool": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
-   "why": "watchlist",
-   "addedAt": "2026-12-09T23:34:25.794Z",
-   "signal": {
-    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-    "symbol": "Bonk",
-    "label": "quiet",
-    "chatter": {
-     "m24": 0,
-     "baseline": 4,
-     "ratio": 0.2,
-     "rising": false
-    },
-    "market": {
-     "price": 0.0000019653517926144054,
-     "change24": -0.0118,
-     "volRatio": 1.34,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 1310488.328872844,
-   "fdvUsd": 173478452.539734,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 1,
-     "bySource": {
-      "x": 0,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000018595482797941347,
-     "volume": 32326.465104940133
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000017947893871956603,
-     "volume": 74925.99955472689
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 4,
-     "bySource": {
-      "x": 2,
-      "tiktok": 2,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000017888072464411654,
-     "volume": 151259.12530998336
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 4,
-     "bySource": {
-      "x": 2,
-      "tiktok": 2,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000001808540924763129,
-     "volume": 161390.24717062345
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000019200993858188118,
-     "volume": 86532.45706376173
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 2,
-     "bySource": {
-      "x": 1,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000019584729706556344,
-     "volume": 93950.76274115806
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 7,
-     "bySource": {
-      "x": 7,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000002053917217716396,
-     "volume": 65147.511487081996
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000019892422277556854,
-     "volume": 106988.43026028591
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 8,
-     "bySource": {
-      "x": 7,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000019044329423025367,
-     "volume": 81872.9484874771
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 3,
-     "bySource": {
-      "x": 2,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000019769096620846713,
-     "volume": 104734.94498033478
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000001936323113536257,
-     "volume": 112757.31367755879
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000001971643090750829,
-     "volume": 181585.76345369226
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000020215535402702495,
-     "volume": 169565.31966280844
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000019653517926144054,
-     "volume": 28891.95446915639
-    }
-   ],
-   "mentionCount": 66,
-   "labelPrice": 0.0000019653517926144054
-  },
   {
    "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
    "symbol": "Fartcoin",
@@ -215,20 +15,20 @@
     "symbol": "Fartcoin",
     "label": "quiet",
     "chatter": {
-     "m24": 3,
-     "baseline": 2.43,
-     "ratio": 1.17,
+     "m24": 1,
+     "baseline": 2.57,
+     "ratio": 0.56,
      "rising": false
     },
     "market": {
-     "price": 0.06745981719507164,
-     "change24": -0.0007,
-     "volRatio": 0.61,
+     "price": 0.06652854580623112,
+     "change24": -0.0236,
+     "volRatio": 0.45,
      "moving": false
     }
    },
-   "liquidityUsd": 4518249.300526679,
-   "fdvUsd": 67063554.5524042,
+   "liquidityUsd": 4501535.56506738,
+   "fdvUsd": 66282796.121768,
    "daily": [
     {
      "day": "2026-12-13",
@@ -395,12 +195,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.06706937552378611,
-     "volume": 47339.527166678185
+     "close": 0.06628854934786038,
+     "volume": 76051.31710273252
     }
    ],
    "mentionCount": 46,
-   "labelPrice": 0.06745981719507164
+   "labelPrice": 0.06652854580623112
   },
   {
    "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
@@ -421,14 +221,14 @@
      "rising": false
     },
     "market": {
-     "price": 0.11382463376021619,
-     "change24": -0.02,
-     "volRatio": 0.72,
+     "price": 0.11278164120288388,
+     "change24": -0.0432,
+     "volRatio": 0.66,
      "moving": false
     }
    },
-   "liquidityUsd": 2337010.9410131997,
-   "fdvUsd": 113333068.399172,
+   "liquidityUsd": 2337696.6802899116,
+   "fdvUsd": 112573789.836643,
    "daily": [
     {
      "day": "2026-12-13",
@@ -595,12 +395,212 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.1134651306423325,
-     "volume": 31085.8385411144
+     "close": 0.1127049673259447,
+     "volume": 68207.13188466316
     }
    ],
    "mentionCount": 42,
-   "labelPrice": 0.11382463376021619
+   "labelPrice": 0.11278164120288388
+  },
+  {
+   "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "symbol": "Bonk",
+   "name": "Bonk",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+   "pool": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+   "why": "watchlist",
+   "addedAt": "2026-12-09T23:34:25.794Z",
+   "signal": {
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "symbol": "Bonk",
+    "label": "quiet",
+    "chatter": {
+     "m24": 0,
+     "baseline": 4,
+     "ratio": 0.2,
+     "rising": false
+    },
+    "market": {
+     "price": 0.0000019643509125061695,
+     "change24": -0.0202,
+     "volRatio": 1.13,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 1310400.0548977675,
+   "fdvUsd": 171982777.092232,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 1,
+     "bySource": {
+      "x": 0,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000018595482797941347,
+     "volume": 32326.465104940133
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000017947893871956603,
+     "volume": 74925.99955472689
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 4,
+     "bySource": {
+      "x": 2,
+      "tiktok": 2,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000017888072464411654,
+     "volume": 151259.12530998336
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 4,
+     "bySource": {
+      "x": 2,
+      "tiktok": 2,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000001808540924763129,
+     "volume": 161390.24717062345
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000019200993858188118,
+     "volume": 86532.45706376173
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 2,
+     "bySource": {
+      "x": 1,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000019584729706556344,
+     "volume": 93950.76274115806
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 7,
+     "bySource": {
+      "x": 7,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000002053917217716396,
+     "volume": 65147.511487081996
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000019892422277556854,
+     "volume": 106988.43026028591
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 8,
+     "bySource": {
+      "x": 7,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000019044329423025367,
+     "volume": 81872.9484874771
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 3,
+     "bySource": {
+      "x": 2,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000019769096620846713,
+     "volume": 104734.94498033478
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000001936323113536257,
+     "volume": 112757.31367755879
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000001971643090750829,
+     "volume": 181585.76345369226
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000020215535402702495,
+     "volume": 169565.31966280844
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000001946520497852643,
+     "volume": 43538.6258635782
+    }
+   ],
+   "mentionCount": 66,
+   "labelPrice": 0.0000019643509125061695
   },
   {
    "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
@@ -621,14 +621,14 @@
      "rising": false
     },
     "market": {
-     "price": 0.02320947886615851,
-     "change24": -0.0233,
-     "volRatio": 0.63,
+     "price": 0.023084844627178337,
+     "change24": -0.0279,
+     "volRatio": 0.56,
      "moving": false
     }
    },
-   "liquidityUsd": 4025954.3432565993,
-   "fdvUsd": 22735975.6219131,
+   "liquidityUsd": 4022330.2323507755,
+   "fdvUsd": 22549575.4089793,
    "daily": [
     {
      "day": "2026-12-13",
@@ -795,12 +795,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.023201638829033016,
-     "volume": 9872.99963269964
+     "close": 0.023011420890309758,
+     "volume": 21422.221978190126
     }
    ],
    "mentionCount": 25,
-   "labelPrice": 0.02320947886615851
+   "labelPrice": 0.023084844627178337
   },
   {
    "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
@@ -816,19 +816,19 @@
     "label": "quiet",
     "chatter": {
      "m24": 0,
-     "baseline": 1.86,
-     "ratio": 0.35,
+     "baseline": 1.71,
+     "ratio": 0.37,
      "rising": false
     },
     "market": {
-     "price": 0.0032859953585701006,
-     "change24": -0.0264,
-     "volRatio": 0.49,
+     "price": 0.00326961705225232,
+     "change24": -0.0272,
+     "volRatio": 0.42,
      "moving": false
     }
    },
-   "liquidityUsd": 2252159.6204309016,
-   "fdvUsd": 252110653.183718,
+   "liquidityUsd": 2241709.390051012,
+   "fdvUsd": 251087641.027996,
    "daily": [
     {
      "day": "2026-12-13",
@@ -995,12 +995,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0032859953585701006,
-     "volume": 12413.9384584029
+     "close": 0.003272661478576779,
+     "volume": 18605.588803050334
     }
    ],
    "mentionCount": 41,
-   "labelPrice": 0.0032859953585701006
+   "labelPrice": 0.00326961705225232
   },
   {
    "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -1015,20 +1015,20 @@
     "symbol": "ZEC",
     "label": "quiet",
     "chatter": {
-     "m24": 10,
-     "baseline": 5.43,
-     "ratio": 1.71,
+     "m24": 7,
+     "baseline": 6.14,
+     "ratio": 1.12,
      "rising": false
     },
     "market": {
-     "price": 796.0917337873201,
-     "change24": -0.0221,
-     "volRatio": 0.69,
+     "price": 812.2186173892738,
+     "change24": 0.0016,
+     "volRatio": 0.47,
      "moving": false
     }
    },
-   "liquidityUsd": 6532501.210098353,
-   "fdvUsd": 78092933.8668632,
+   "liquidityUsd": 6266756.134948296,
+   "fdvUsd": 79496948.9607511,
    "daily": [
     {
      "day": "2026-12-13",
@@ -1176,10 +1176,10 @@
     },
     {
      "day": "2026-12-25",
-     "mentions": 10,
+     "mentions": 12,
      "bySource": {
       "x": 10,
-      "tiktok": 0,
+      "tiktok": 2,
       "youtube": 0,
       "reddit": 0
      },
@@ -1195,12 +1195,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 795.6302718095989,
-     "volume": 1491421.0576502488
+     "close": 811.2244668925639,
+     "volume": 2398760.285415764
     }
    ],
-   "mentionCount": 48,
-   "labelPrice": 796.0917337873201
+   "mentionCount": 50,
+   "labelPrice": 812.2186173892738
   },
   {
    "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
@@ -1215,20 +1215,20 @@
     "symbol": "ETCHY",
     "label": "price",
     "chatter": {
-     "m24": 6,
-     "baseline": 4.86,
-     "ratio": 1.2,
+     "m24": 2,
+     "baseline": 5.14,
+     "ratio": 0.49,
      "rising": false
     },
     "market": {
-     "price": 0.007344274475708241,
-     "change24": -0.1756,
-     "volRatio": 0.32,
+     "price": 0.007581008002248052,
+     "change24": -0.1845,
+     "volRatio": 0.3,
      "moving": true
     }
    },
-   "liquidityUsd": 201510.70634037463,
-   "fdvUsd": 6265277.74081987,
+   "liquidityUsd": 201026.16808381697,
+   "fdvUsd": 6458462.70608821,
    "daily": [
     {
      "day": "2026-12-13",
@@ -1395,12 +1395,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.007481691328685463,
-     "volume": 5922.431941505403
+     "close": 0.007526247104795897,
+     "volume": 7641.909789316635
     }
    ],
    "mentionCount": 88,
-   "labelPrice": 0.007344274475708241
+   "labelPrice": 0.007581008002248052
   },
   {
    "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
@@ -1415,20 +1415,20 @@
     "symbol": "PUMP",
     "label": "quiet",
     "chatter": {
-     "m24": 5,
-     "baseline": 2.57,
-     "ratio": 1.68,
+     "m24": 2,
+     "baseline": 3,
+     "ratio": 0.75,
      "rising": false
     },
     "market": {
-     "price": 0.003132619495728909,
-     "change24": 0.0039,
-     "volRatio": 0.56,
+     "price": 0.003112427688406149,
+     "change24": 0.0104,
+     "volRatio": 0.46,
      "moving": false
     }
    },
-   "liquidityUsd": 16411733.187297713,
-   "fdvUsd": 2545577736.53748,
+   "liquidityUsd": 16432681.298076844,
+   "fdvUsd": 2525013811.04937,
    "daily": [
     {
      "day": "2026-12-13",
@@ -1595,1012 +1595,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.003122881459419189,
-     "volume": 338264.68333067244
+     "close": 0.003097750999037528,
+     "volume": 544520.0865991487
     }
    ],
    "mentionCount": 23,
-   "labelPrice": 0.003132619495728909
-  },
-  {
-   "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-   "symbol": "SKYNET",
-   "name": "Skynet",
-   "imageUrl": "https://assets.geckoterminal.com/c0b9v4orkkxk9qwoc628cgk4b8cj",
-   "pool": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
-   "why": "trending",
-   "addedAt": "2026-12-24T14:08:53.129Z",
-   "signal": {
-    "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-    "symbol": "SKYNET",
-    "label": "price",
-    "chatter": {
-     "m24": 2,
-     "baseline": 4.29,
-     "ratio": 0.57,
-     "rising": false
-    },
-    "market": {
-     "price": 0.003619039229885118,
-     "change24": -0.3122,
-     "volRatio": 0.69,
-     "moving": true
-    }
-   },
-   "liquidityUsd": 247574.5462822935,
-   "fdvUsd": 3821134.69318899,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00018855309086188328,
-     "volume": 14764.159983197407
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0015683758457781518,
-     "volume": 716307.6041719356
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 9,
-     "bySource": {
-      "x": 8,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0009337466085967604,
-     "volume": 434065.24951070396
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0016024154746246437,
-     "volume": 195124.29965526782
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.001962862753922003,
-     "volume": 173426.95921135077
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0019589958367288714,
-     "volume": 68268.52701526311
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.001770387481394592,
-     "volume": 36926.9757161558
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.002520548408250387,
-     "volume": 59872.35616620623
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.002341246187419597,
-     "volume": 70931.19819908972
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0030260542084698627,
-     "volume": 108918.33554803475
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.005292200442521871,
-     "volume": 244554.90819506437
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 7,
-     "bySource": {
-      "x": 7,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.006347287457922726,
-     "volume": 185496.9044203345
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.004532796907165343,
-     "volume": 76668.12971502493
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.003790755634052023,
-     "volume": 14693.680838000506
-    }
-   ],
-   "mentionCount": 54,
-   "labelPrice": 0.003619039229885118
-  },
-  {
-   "address": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
-   "symbol": "Qavvi",
-   "name": "Qavvi",
-   "imageUrl": "https://assets.geckoterminal.com/uctovjn2c82kusy1fpydp9aftdwf",
-   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-   "why": "trending",
-   "addedAt": "2026-12-23T14:06:20.970Z",
-   "signal": {
-    "address": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
-    "symbol": "Qavvi",
-    "label": "price",
-    "chatter": {
-     "m24": 0,
-     "baseline": 3.57,
-     "ratio": 0.22,
-     "rising": false
-    },
-    "market": {
-     "price": 0.000228273314155454,
-     "change24": -0.402,
-     "volRatio": 0.17,
-     "moving": true
-    }
-   },
-   "liquidityUsd": 29019.871632334278,
-   "fdvUsd": 221528.795732593,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 7,
-     "bySource": {
-      "x": 7,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000784454401740777,
-     "volume": 835236.3766785536
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 13,
-     "bySource": {
-      "x": 13,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0005323410198807689,
-     "volume": 1847295.5884724662
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0004572489826750769,
-     "volume": 466789.73324296763
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000282014777314911,
-     "volume": 218199.61268411877
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00022742157566912988,
-     "volume": 33296.84061276453
-    }
-   ],
-   "mentionCount": 25,
-   "labelPrice": 0.000228273314155454
-  },
-  {
-   "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-   "symbol": "STONK",
-   "name": "STONK",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
-   "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
-   "why": "trending",
-   "addedAt": "2026-12-09T23:34:25.794Z",
-   "signal": {
-    "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-    "symbol": "STONK",
-    "label": "quiet",
-    "chatter": {
-     "m24": 5,
-     "baseline": 4.71,
-     "ratio": 1.05,
-     "rising": false
-    },
-    "market": {
-     "price": 0.06253925286750975,
-     "change24": -0.055,
-     "volRatio": 0.55,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 2993472.743376057,
-   "fdvUsd": 46858391.6072048,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.05937375493127573,
-     "volume": 965027.4146221901
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.055092352205009534,
-     "volume": 551401.8817000998
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.05503038354006577,
-     "volume": 491614.59236498125
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.052030217556023016,
-     "volume": 762037.1318077235
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.05696332497981341,
-     "volume": 943489.3612564015
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.06578413198065086,
-     "volume": 766312.3331307789
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.06303797969976706,
-     "volume": 760361.2990501226
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 7,
-     "bySource": {
-      "x": 7,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.06075206362667187,
-     "volume": 488445.7204423719
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.056447011756076915,
-     "volume": 359750.1284855206
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.06294857759734833,
-     "volume": 945329.5098717068
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.059129908146441146,
-     "volume": 409550.36257422174
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.06628737720022444,
-     "volume": 659250.5963407881
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.06432323656074701,
-     "volume": 532478.2530966634
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0624824707762136,
-     "volume": 36052.845329947355
-    }
-   ],
-   "mentionCount": 68,
-   "labelPrice": 0.06253925286750975
-  },
-  {
-   "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-   "symbol": "TRUMP",
-   "name": "OFFICIAL TRUMP",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-   "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-   "why": "trending",
-   "addedAt": "2026-12-15T02:17:09.677Z",
-   "signal": {
-    "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-    "symbol": "TRUMP",
-    "label": "quiet",
-    "chatter": {
-     "m24": 3,
-     "baseline": 3,
-     "ratio": 1,
-     "rising": false
-    },
-    "market": {
-     "price": 0.7556414032461221,
-     "change24": -0.0377,
-     "volRatio": 1.05,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 4324670.225974938,
-   "fdvUsd": 755042761.087344,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7336518184065304,
-     "volume": 443119.7470036264
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7315639637379681,
-     "volume": 2775433.9636486066
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7611957351803391,
-     "volume": 1171077.0859321973
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7892974067655928,
-     "volume": 2612043.4550823243
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 7,
-     "bySource": {
-      "x": 7,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7612057031995048,
-     "volume": 1653329.2431026385
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.768117975241056,
-     "volume": 931491.6898176121
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7755310740481558,
-     "volume": 713958.5896027455
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7475259290105084,
-     "volume": 657438.5182549699
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.730475395915125,
-     "volume": 502928.1660206344
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 3,
-     "bySource": {
-      "x": 2,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7616968461354764,
-     "volume": 432000.5547054722
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.766487491621927,
-     "volume": 1147290.2867648047
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7693034678738018,
-     "volume": 732631.4464757113
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 2,
-     "bySource": {
-      "x": 1,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7729826384951588,
-     "volume": 771657.4876247488
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.7550437651000325,
-     "volume": 123444.65281694883
-    }
-   ],
-   "mentionCount": 38,
-   "labelPrice": 0.7556414032461221
-  },
-  {
-   "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
-   "symbol": "DCTY",
-   "name": "DacityCoin",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102180382/large/dacity.jpg?1795304644",
-   "pool": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf",
-   "why": "chatter",
-   "addedAt": "2026-12-24T14:08:53.129Z",
-   "signal": {
-    "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
-    "symbol": "DCTY",
-    "label": "chatter",
-    "chatter": {
-     "m24": 3,
-     "baseline": 0.86,
-     "ratio": 2.15,
-     "rising": true
-    },
-    "market": {
-     "price": 0.00026536418294115856,
-     "change24": -0.0307,
-     "volRatio": 0.26,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 60765.920227094655,
-   "fdvUsd": 250906.578034382,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0004127682378394661,
-     "volume": 69734.33314467937
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00031965733030917795,
-     "volume": 75093.73937192112
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003127446124821105,
-     "volume": 89189.78229543366
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00027060667133716566,
-     "volume": 96632.50785549705
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003269298933406612,
-     "volume": 57139.66452466002
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003575393641253832,
-     "volume": 110552.58338576906
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00034228758501605734,
-     "volume": 24510.194396628103
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003402424799926941,
-     "volume": 23473.05780923937
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00031257295135781577,
-     "volume": 26016.652687172555
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003445338405799613,
-     "volume": 16154.51510257067
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003002117327668911,
-     "volume": 22136.463474357468
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00029126379152378374,
-     "volume": 37101.5247233581
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00027195234735761213,
-     "volume": 13217.628619326115
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0002653497733143193,
-     "volume": 4089.905573257173
-    }
-   ],
-   "mentionCount": 25,
-   "labelPrice": 0.00026536418294115856
+   "labelPrice": 0.003112427688406149
   },
   {
    "address": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
@@ -2615,20 +1615,20 @@
     "symbol": "Pilly",
     "label": "price",
     "chatter": {
-     "m24": 3,
-     "baseline": 3.14,
-     "ratio": 0.97,
+     "m24": 0,
+     "baseline": 3.71,
+     "ratio": 0.21,
      "rising": false
     },
     "market": {
-     "price": 0.0006860999238158606,
-     "change24": -0.2364,
-     "volRatio": 0.32,
+     "price": 0.000675314215891425,
+     "change24": -0.2773,
+     "volRatio": 0.24,
      "moving": true
     }
    },
-   "liquidityUsd": 66524.0577957856,
-   "fdvUsd": 723376.552250327,
+   "liquidityUsd": 64839.55661954779,
+   "fdvUsd": 723791.886195499,
    "daily": [
     {
      "day": "2026-12-13",
@@ -2752,10 +1752,10 @@
     },
     {
      "day": "2026-12-23",
-     "mentions": 5,
+     "mentions": 6,
      "bySource": {
       "x": 5,
-      "tiktok": 0,
+      "tiktok": 1,
       "youtube": 0,
       "reddit": 0
      },
@@ -2795,412 +1795,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0007505152986933454,
-     "volume": 188981.3588657974
+     "close": 0.0007509464346643906,
+     "volume": 283560.4277222586
     }
    ],
-   "mentionCount": 25,
-   "labelPrice": 0.0006860999238158606
-  },
-  {
-   "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "symbol": "CLAUDIA",
-   "name": "Claudia",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "why": "trending",
-   "addedAt": "2026-12-25T14:06:29.356Z",
-   "signal": {
-    "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-    "symbol": "CLAUDIA",
-    "label": "quiet",
-    "chatter": {
-     "m24": 1,
-     "baseline": 3.29,
-     "ratio": 0.47,
-     "rising": false
-    },
-    "market": {
-     "price": 0.008104259092424784,
-     "change24": -0.0115,
-     "volRatio": 0.62,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 358026.0759876435,
-   "fdvUsd": 7775098.54277475,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.013119729761069062,
-     "volume": 546888.0599759094
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.011504923783455745,
-     "volume": 604319.7541078576
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.010218959893299318,
-     "volume": 641985.414011926
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.009728510867423506,
-     "volume": 668129.7443800351
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.013549530907655295,
-     "volume": 2258317.6084224093
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.011585359638724526,
-     "volume": 1034251.2668657884
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.012078028212126777,
-     "volume": 415244.9829164224
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.010357902206302434,
-     "volume": 405979.8554255215
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.010122263550982715,
-     "volume": 301109.70713608555
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 4,
-     "bySource": {
-      "x": 3,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.009478568267140523,
-     "volume": 438999.58960009145
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.008787422169595173,
-     "volume": 442546.9387927196
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.007941512155985837,
-     "volume": 521480.91154135147
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.008528322574170416,
-     "volume": 247419.7359943262
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.008225787739224333,
-     "volume": 100047.74075385054
-    }
-   ],
-   "mentionCount": 61,
-   "labelPrice": 0.008104259092424784
-  },
-  {
-   "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-   "symbol": "CATE",
-   "name": "Catecoin",
-   "imageUrl": "https://assets.geckoterminal.com/a0g5k3pvfiamtkx7olvnchrdsa4e",
-   "pool": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
-   "why": "trending",
-   "addedAt": "2026-12-19T12:35:22.073Z",
-   "signal": {
-    "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-    "symbol": "CATE",
-    "label": "quiet",
-    "chatter": {
-     "m24": 1,
-     "baseline": 2.57,
-     "ratio": 0.56,
-     "rising": false
-    },
-    "market": {
-     "price": 0.01799026496120274,
-     "change24": -0.0431,
-     "volRatio": 0.57,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 819117.4736168785,
-   "fdvUsd": 17341125.6296844,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 2,
-     "bySource": {
-      "x": 1,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.018373279814282287,
-     "volume": 191691.59343024163
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 1,
-     "bySource": {
-      "x": 0,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.01685988342282453,
-     "volume": 257889.75827809103
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 2,
-     "bySource": {
-      "x": 1,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.016244286792434656,
-     "volume": 312845.64845735446
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 8,
-     "bySource": {
-      "x": 5,
-      "tiktok": 3,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.01682159449731999,
-     "volume": 250336.5371032191
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 2,
-     "bySource": {
-      "x": 1,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.017000807589558426,
-     "volume": 279690.3686836389
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.01766703999709214,
-     "volume": 343729.3181085832
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 2,
-     "bySource": {
-      "x": 0,
-      "tiktok": 2,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.019104416052122736,
-     "volume": 475585.5907924789
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 5,
-     "bySource": {
-      "x": 4,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0184400808960625,
-     "volume": 185562.62914339005
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 2,
-     "bySource": {
-      "x": 1,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.017194253891984083,
-     "volume": 147156.6223452308
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 3,
-     "bySource": {
-      "x": 2,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.017507429775249134,
-     "volume": 195957.95396084746
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 3,
-     "bySource": {
-      "x": 1,
-      "tiktok": 2,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.01808559088351987,
-     "volume": 336224.5315674717
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.01841573047652858,
-     "volume": 274272.26500982454
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.018205298022849942,
-     "volume": 145134.96716335576
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.017986148898108286,
-     "volume": 61641.027081604465
-    }
-   ],
-   "mentionCount": 73,
-   "labelPrice": 0.01799026496120274
+   "mentionCount": 26,
+   "labelPrice": 0.000675314215891425
   },
   {
    "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
@@ -3209,26 +1809,26 @@
    "imageUrl": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
    "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
    "why": "trending",
-   "addedAt": "2026-12-21T15:51:36.596Z",
+   "addedAt": "2026-12-26T13:29:37.247Z",
    "signal": {
     "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
     "symbol": "USELESS",
     "label": "quiet",
     "chatter": {
-     "m24": 7,
-     "baseline": 4.86,
-     "ratio": 1.37,
+     "m24": 6,
+     "baseline": 4.71,
+     "ratio": 1.22,
      "rising": false
     },
     "market": {
-     "price": 0.1296779080456758,
-     "change24": 0.0921,
-     "volRatio": 0.95,
+     "price": 0.1259710380074826,
+     "change24": 0.0852,
+     "volRatio": 1,
      "moving": false
     }
    },
-   "liquidityUsd": 2475391.105480111,
-   "fdvUsd": 128805044.562874,
+   "liquidityUsd": 2517724.368018835,
+   "fdvUsd": 125257471.345527,
    "daily": [
     {
      "day": "2026-12-13",
@@ -3395,12 +1995,612 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.12892409343944738,
-     "volume": 234274.80819521044
+     "close": 0.1253732418771605,
+     "volume": 397185.1529914879
     }
    ],
    "mentionCount": 61,
-   "labelPrice": 0.1296779080456758
+   "labelPrice": 0.1259710380074826
+  },
+  {
+   "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "symbol": "STONK",
+   "name": "STONK",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+   "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+   "why": "trending",
+   "addedAt": "2026-12-09T23:34:25.794Z",
+   "signal": {
+    "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "symbol": "STONK",
+    "label": "quiet",
+    "chatter": {
+     "m24": 3,
+     "baseline": 4.57,
+     "ratio": 0.72,
+     "rising": false
+    },
+    "market": {
+     "price": 0.06158170451732455,
+     "change24": -0.0417,
+     "volRatio": 0.29,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 2989364.5482464745,
+   "fdvUsd": 47990408.8614028,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.05937375493127573,
+     "volume": 965027.4146221901
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.055092352205009534,
+     "volume": 551401.8817000998
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.05503038354006577,
+     "volume": 491614.59236498125
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.052030217556023016,
+     "volume": 762037.1318077235
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.05696332497981341,
+     "volume": 943489.3612564015
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.06578413198065086,
+     "volume": 766312.3331307789
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.06303797969976706,
+     "volume": 760361.2990501226
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 7,
+     "bySource": {
+      "x": 7,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.06075206362667187,
+     "volume": 488445.7204423719
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.056447011756076915,
+     "volume": 359750.1284855206
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.06294857759734833,
+     "volume": 945329.5098717068
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.059129908146441146,
+     "volume": 409550.36257422174
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.06628737720022444,
+     "volume": 659250.5963407881
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.06432323656074701,
+     "volume": 532478.2530966634
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.06396869488550225,
+     "volume": 96351.9063649372
+    }
+   ],
+   "mentionCount": 68,
+   "labelPrice": 0.06158170451732455
+  },
+  {
+   "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "symbol": "SKYNET",
+   "name": "Skynet",
+   "imageUrl": "https://assets.geckoterminal.com/c0b9v4orkkxk9qwoc628cgk4b8cj",
+   "pool": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
+   "why": "trending",
+   "addedAt": "2026-12-24T14:08:53.129Z",
+   "signal": {
+    "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+    "symbol": "SKYNET",
+    "label": "quiet",
+    "chatter": {
+     "m24": 1,
+     "baseline": 4.29,
+     "ratio": 0.38,
+     "rising": false
+    },
+    "market": {
+     "price": 0.004043746296058697,
+     "change24": -0.0752,
+     "volRatio": 0.5,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 249511.28389481115,
+   "fdvUsd": 4287744.16267414,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00018855309086188328,
+     "volume": 14764.159983197407
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0015683758457781518,
+     "volume": 716307.6041719356
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 9,
+     "bySource": {
+      "x": 8,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0009337466085967604,
+     "volume": 434065.24951070396
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0016024154746246437,
+     "volume": 195124.29965526782
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.001962862753922003,
+     "volume": 173426.95921135077
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0019589958367288714,
+     "volume": 68268.52701526311
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.001770387481394592,
+     "volume": 36926.9757161558
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.002520548408250387,
+     "volume": 59872.35616620623
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.002341246187419597,
+     "volume": 70931.19819908972
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0030260542084698627,
+     "volume": 108918.33554803475
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.005292200442521871,
+     "volume": 244554.90819506437
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 7,
+     "bySource": {
+      "x": 7,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.006347287457922726,
+     "volume": 185496.9044203345
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.004532796907165343,
+     "volume": 76668.12971502493
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.004326938098509062,
+     "volume": 24759.1632217457
+    }
+   ],
+   "mentionCount": 54,
+   "labelPrice": 0.004043746296058697
+  },
+  {
+   "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+   "symbol": "CATE",
+   "name": "Catecoin",
+   "imageUrl": "https://assets.geckoterminal.com/a0g5k3pvfiamtkx7olvnchrdsa4e",
+   "pool": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+   "why": "trending",
+   "addedAt": "2026-12-26T13:29:37.247Z",
+   "signal": {
+    "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+    "symbol": "CATE",
+    "label": "quiet",
+    "chatter": {
+     "m24": 0,
+     "baseline": 3.14,
+     "ratio": 0.24,
+     "rising": false
+    },
+    "market": {
+     "price": 0.017822168085641847,
+     "change24": -0.0232,
+     "volRatio": 0.57,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 808801.7822969307,
+   "fdvUsd": 17155166.3694361,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 2,
+     "bySource": {
+      "x": 1,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.018373279814282287,
+     "volume": 191691.59343024163
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 1,
+     "bySource": {
+      "x": 0,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.01685988342282453,
+     "volume": 257889.75827809103
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 2,
+     "bySource": {
+      "x": 1,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.016244286792434656,
+     "volume": 312845.64845735446
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 8,
+     "bySource": {
+      "x": 5,
+      "tiktok": 3,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.01682159449731999,
+     "volume": 250336.5371032191
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 2,
+     "bySource": {
+      "x": 1,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.017000807589558426,
+     "volume": 279690.3686836389
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.01766703999709214,
+     "volume": 343729.3181085832
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 2,
+     "bySource": {
+      "x": 0,
+      "tiktok": 2,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.019104416052122736,
+     "volume": 475585.5907924789
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 5,
+     "bySource": {
+      "x": 4,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0184400808960625,
+     "volume": 185562.62914339005
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 2,
+     "bySource": {
+      "x": 1,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.017194253891984083,
+     "volume": 147156.6223452308
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 3,
+     "bySource": {
+      "x": 2,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.017507429775249134,
+     "volume": 195957.95396084746
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 3,
+     "bySource": {
+      "x": 1,
+      "tiktok": 2,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.01808559088351987,
+     "volume": 336224.5315674717
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 3,
+     "bySource": {
+      "x": 2,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.01841573047652858,
+     "volume": 274272.26500982454
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 3,
+     "bySource": {
+      "x": 1,
+      "tiktok": 2,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.018205298022849942,
+     "volume": 145134.96716335576
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.017793272716229547,
+     "volume": 83253.74735086273
+    }
+   ],
+   "mentionCount": 76,
+   "labelPrice": 0.017822168085641847
   },
   {
    "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
@@ -3415,20 +2615,20 @@
     "symbol": "jellyjelly",
     "label": "quiet",
     "chatter": {
-     "m24": 1,
-     "baseline": 2,
-     "ratio": 0.67,
+     "m24": 0,
+     "baseline": 2.14,
+     "ratio": 0.32,
      "rising": false
     },
     "market": {
-     "price": 0.02353585694437824,
-     "change24": 0.0208,
-     "volRatio": 0.08,
+     "price": 0.022991059392444283,
+     "change24": -0.0208,
+     "volRatio": 0.04,
      "moving": false
     }
    },
-   "liquidityUsd": 1610075.905376912,
-   "fdvUsd": 23257987.9857347,
+   "liquidityUsd": 1604213.144176317,
+   "fdvUsd": 22974405.6417251,
    "daily": [
     {
      "day": "2026-12-13",
@@ -3595,40 +2795,40 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.023253247004060087,
-     "volume": 40054.17148384031
+     "close": 0.02297550263937313,
+     "volume": 59244.82790518221
     }
    ],
    "mentionCount": 22,
-   "labelPrice": 0.02353585694437824
+   "labelPrice": 0.022991059392444283
   },
   {
-   "address": "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W",
-   "symbol": "SAPLING",
-   "name": "Sapling",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102178997/large/coingecko-token-200.png?1790839796",
-   "pool": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G",
+   "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+   "symbol": "three",
+   "name": "three.ws",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102173088/large/Generated_Image_April_29__2026_-_11_39AM.jpg?1777732999",
+   "pool": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
    "why": "trending",
-   "addedAt": "2026-12-23T14:06:20.970Z",
+   "addedAt": "2026-12-25T14:06:29.356Z",
    "signal": {
-    "address": "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W",
-    "symbol": "SAPLING",
+    "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+    "symbol": "three",
     "label": "quiet",
     "chatter": {
-     "m24": 1,
-     "baseline": 0.71,
-     "ratio": 1.17,
+     "m24": 3,
+     "baseline": 1.29,
+     "ratio": 1.75,
      "rising": false
     },
     "market": {
-     "price": 0.0010018040078141868,
-     "change24": -0.1387,
-     "volRatio": 0.34,
+     "price": 0.0007097562337322913,
+     "change24": 0.0909,
+     "volRatio": 0.66,
      "moving": false
     }
    },
-   "liquidityUsd": 105799.56125742855,
-   "fdvUsd": 764966.925997052,
+   "liquidityUsd": 93005.82973232855,
+   "fdvUsd": 714656.864840514,
    "daily": [
     {
      "day": "2026-12-13",
@@ -3639,8 +2839,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0006952759778883162,
-     "volume": 11414.505416401047
+     "close": 0.00036152766044644503,
+     "volume": 22911.385332062535
     },
     {
      "day": "2026-12-14",
@@ -3651,8 +2851,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0005752464554716238,
-     "volume": 18527.452511479307
+     "close": 0.00029710298886423045,
+     "volume": 10671.086360467389
     },
     {
      "day": "2026-12-15",
@@ -3663,8 +2863,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0004972882035009812,
-     "volume": 46429.122294604516
+     "close": 0.0002838558921776051,
+     "volume": 12407.181011684183
     },
     {
      "day": "2026-12-16",
@@ -3675,8 +2875,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0004910584041092845,
-     "volume": 19139.669274437303
+     "close": 0.0003544741041002286,
+     "volume": 35792.696733096665
     },
     {
      "day": "2026-12-17",
@@ -3687,20 +2887,20 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0005544109233182199,
-     "volume": 9391.703543401229
+     "close": 0.0003327431686525279,
+     "volume": 15904.589778030933
     },
     {
      "day": "2026-12-18",
-     "mentions": 1,
+     "mentions": 0,
      "bySource": {
-      "x": 1,
+      "x": 0,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.000589904818151183,
-     "volume": 6031.633662569073
+     "close": 0.0003390888390587405,
+     "volume": 52044.71043867002
     },
     {
      "day": "2026-12-19",
@@ -3711,8 +2911,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0005188232355498699,
-     "volume": 22615.96919272052
+     "close": 0.0009597884116165594,
+     "volume": 1141349.567445511
     },
     {
      "day": "2026-12-20",
@@ -3723,8 +2923,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.000504041350268397,
-     "volume": 7189.628517348809
+     "close": 0.0006626362263915697,
+     "volume": 201995.28001487645
     },
     {
      "day": "2026-12-21",
@@ -3735,11 +2935,115 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00045588787437183344,
-     "volume": 13517.76633361406
+     "close": 0.0005495547995570842,
+     "volume": 90528.32459585364
     },
     {
      "day": "2026-12-22",
+     "mentions": 1,
+     "bySource": {
+      "x": 0,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0006454123028991585,
+     "volume": 83936.89517935374
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 3,
+     "bySource": {
+      "x": 1,
+      "tiktok": 2,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000566600495723873,
+     "volume": 66816.89633052057
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 4,
+     "bySource": {
+      "x": 1,
+      "tiktok": 3,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0007577038161413263,
+     "volume": 83029.11243174603
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 3,
+     "bySource": {
+      "x": 0,
+      "tiktok": 3,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0008554616232165145,
+     "volume": 174709.94900321396
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 1,
+     "bySource": {
+      "x": 0,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0007170903190598737,
+     "volume": 78736.10083557588
+    }
+   ],
+   "mentionCount": 12,
+   "labelPrice": 0.0007097562337322913
+  },
+  {
+   "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+   "symbol": "DCTY",
+   "name": "DacityCoin",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102180382/large/dacity.jpg?1795304644",
+   "pool": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf",
+   "why": "chatter",
+   "addedAt": "2026-12-24T14:08:53.129Z",
+   "signal": {
+    "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+    "symbol": "DCTY",
+    "label": "quiet",
+    "chatter": {
+     "m24": 0,
+     "baseline": 1.29,
+     "ratio": 0.44,
+     "rising": false
+    },
+    "market": {
+     "price": 0.000268950946407193,
+     "change24": -0.0016,
+     "volRatio": 0.27,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 61331.14643705837,
+   "fdvUsd": 259328.229404411,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0004127682378394661,
+     "volume": 69734.33314467937
+    },
+    {
+     "day": "2026-12-14",
      "mentions": 0,
      "bySource": {
       "x": 0,
@@ -3747,8 +3051,104 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0015820572801608249,
-     "volume": 589607.5906859081
+     "close": 0.00031965733030917795,
+     "volume": 75093.73937192112
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0003127446124821105,
+     "volume": 89189.78229543366
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00027060667133716566,
+     "volume": 96632.50785549705
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0003269298933406612,
+     "volume": 57139.66452466002
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0003575393641253832,
+     "volume": 110552.58338576906
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00034228758501605734,
+     "volume": 24510.194396628103
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0003402424799926941,
+     "volume": 23473.05780923937
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00031257295135781577,
+     "volume": 26016.652687172555
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0003445338405799613,
+     "volume": 16154.51510257067
     },
     {
      "day": "2026-12-23",
@@ -3759,32 +3159,32 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0008761015760704648,
-     "volume": 279579.52928889875
+     "close": 0.0003002117327668911,
+     "volume": 22136.463474357468
     },
     {
      "day": "2026-12-24",
-     "mentions": 1,
+     "mentions": 2,
      "bySource": {
-      "x": 1,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0008363193094406901,
-     "volume": 79799.00149939636
+     "close": 0.00029126379152378374,
+     "volume": 37101.5247233581
     },
     {
      "day": "2026-12-25",
-     "mentions": 1,
+     "mentions": 3,
      "bySource": {
-      "x": 1,
+      "x": 3,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0010872504793445837,
-     "volume": 104175.88403908153
+     "close": 0.00027195234735761213,
+     "volume": 13217.628619326115
     },
     {
      "day": "2026-12-26",
@@ -3795,91 +3195,43 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0010026587976152612,
-     "volume": 4202.095573764391
+     "close": 0.00027425624479405564,
+     "volume": 6697.919381224854
     }
    ],
-   "mentionCount": 6,
-   "labelPrice": 0.0010018040078141868
+   "mentionCount": 25,
+   "labelPrice": 0.000268950946407193
   },
   {
-   "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "symbol": "mihao",
-   "name": "ni hao cat",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102180225/large/g1i6vgqt2s0oe4tclnb3j8zbg8jz.?1794394690",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "symbol": "TRUMP",
+   "name": "OFFICIAL TRUMP",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+   "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
    "why": "trending",
-   "addedAt": "2026-12-22T14:25:02.982Z",
+   "addedAt": "2026-12-15T02:17:09.677Z",
    "signal": {
-    "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-    "symbol": "mihao",
+    "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "symbol": "TRUMP",
     "label": "quiet",
     "chatter": {
      "m24": 2,
-     "baseline": 2.43,
-     "ratio": 0.88,
+     "baseline": 2.57,
+     "ratio": 0.84,
      "rising": false
     },
     "market": {
-     "price": 0.003473693996842823,
-     "change24": -0.0542,
-     "volRatio": 0.41,
+     "price": 0.7543423127477065,
+     "change24": -0.0271,
+     "volRatio": 0.83,
      "moving": false
     }
    },
-   "liquidityUsd": 238126.98779712632,
-   "fdvUsd": 3271473.84903914,
+   "liquidityUsd": 4353759.80488658,
+   "fdvUsd": 754256121.741209,
    "daily": [
     {
      "day": "2026-12-13",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0029637048423406293,
-     "volume": 223091.88100389106
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0037138054654637627,
-     "volume": 216779.16177101113
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0034083534770105654,
-     "volume": 290533.17302863445
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.003072663181349121,
-     "volume": 145747.8480904353
-    },
-    {
-     "day": "2026-12-17",
      "mentions": 1,
      "bySource": {
       "x": 1,
@@ -3887,211 +3239,47 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.003346619334819659,
-     "volume": 150887.77790022592
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0034715156320751115,
-     "volume": 215075.9985742749
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.004839384387775223,
-     "volume": 341396.5182873636
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.004106734179755242,
-     "volume": 253533.84668436454
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0035923922763196267,
-     "volume": 182276.87819614873
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 3,
-     "bySource": {
-      "x": 3,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.004580763160286849,
-     "volume": 333411.550225013
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0034431455880179424,
-     "volume": 275899.33351876313
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.003736557324151329,
-     "volume": 195992.21947646022
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0035960642478121106,
-     "volume": 130081.78122901847
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0034773856926175826,
-     "volume": 19419.64413710114
-    }
-   ],
-   "mentionCount": 49,
-   "labelPrice": 0.003473693996842823
-  },
-  {
-   "address": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-   "symbol": "LAURA",
-   "name": "Laura Sats",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102180589/large/vgzo4jj1003zrnljxak69h49ihm1.?1796780658",
-   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-   "why": "trending",
-   "addedAt": "2026-12-22T14:25:02.982Z",
-   "signal": {
-    "address": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-    "symbol": "LAURA",
-    "label": "price",
-    "chatter": {
-     "m24": 0,
-     "baseline": 1.71,
-     "ratio": 0.37,
-     "rising": false
-    },
-    "market": {
-     "price": 0.0007085431020134006,
-     "change24": -0.2192,
-     "volRatio": 0.48,
-     "moving": true
-    }
-   },
-   "liquidityUsd": 53047.280676210765,
-   "fdvUsd": 658140.242893744,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0007285648387045419,
-     "volume": 275174.05607793125
+     "close": 0.7336518184065304,
+     "volume": 443119.7470036264
     },
     {
      "day": "2026-12-14",
-     "mentions": 0,
+     "mentions": 2,
      "bySource": {
-      "x": 0,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0005701896028668729,
-     "volume": 304496.4354179588
+     "close": 0.7315639637379681,
+     "volume": 2775433.9636486066
     },
     {
      "day": "2026-12-15",
-     "mentions": 0,
+     "mentions": 3,
      "bySource": {
-      "x": 0,
+      "x": 3,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00046468640363351183,
-     "volume": 164038.05025894762
+     "close": 0.7611957351803391,
+     "volume": 1171077.0859321973
     },
     {
      "day": "2026-12-16",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0006124559859885674,
-     "volume": 690009.3748797448
+     "close": 0.7892974067655928,
+     "volume": 2612043.4550823243
     },
     {
      "day": "2026-12-17",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.001120180815540809,
-     "volume": 609840.6107129925
-    },
-    {
-     "day": "2026-12-18",
      "mentions": 7,
      "bySource": {
       "x": 7,
@@ -4099,11 +3287,35 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0013678764305623413,
-     "volume": 956879.7218458574
+     "close": 0.7612057031995048,
+     "volume": 1653329.2431026385
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.768117975241056,
+     "volume": 931491.6898176121
     },
     {
      "day": "2026-12-19",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.7755310740481558,
+     "volume": 713958.5896027455
+    },
+    {
+     "day": "2026-12-20",
      "mentions": 4,
      "bySource": {
       "x": 4,
@@ -4111,11 +3323,59 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.001344784090425871,
-     "volume": 227549.91907848627
+     "close": 0.7475259290105084,
+     "volume": 657438.5182549699
     },
     {
-     "day": "2026-12-20",
+     "day": "2026-12-21",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.730475395915125,
+     "volume": 502928.1660206344
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 3,
+     "bySource": {
+      "x": 2,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.7616968461354764,
+     "volume": 432000.5547054722
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.766487491621927,
+     "volume": 1147290.2867648047
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.7693034678738018,
+     "volume": 732631.4464757113
+    },
+    {
+     "day": "2026-12-25",
      "mentions": 2,
      "bySource": {
       "x": 1,
@@ -4123,44 +3383,184 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.001384983347477829,
-     "volume": 296454.0289527198
+     "close": 0.7729826384951588,
+     "volume": 771657.4876247488
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.7542571247085713,
+     "volume": 295114.21221577085
+    }
+   ],
+   "mentionCount": 38,
+   "labelPrice": 0.7543423127477065
+  },
+  {
+   "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "symbol": "CLAUDIA",
+   "name": "Claudia",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "why": "trending",
+   "addedAt": "2026-12-25T14:06:29.356Z",
+   "signal": {
+    "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+    "symbol": "CLAUDIA",
+    "label": "quiet",
+    "chatter": {
+     "m24": 0,
+     "baseline": 2.71,
+     "ratio": 0.27,
+     "rising": false
+    },
+    "market": {
+     "price": 0.007928161776873305,
+     "change24": -0.0108,
+     "volRatio": 0.63,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 368469.00988642755,
+   "fdvUsd": 7462604.79463515,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.013119729761069062,
+     "volume": 546888.0599759094
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.011504923783455745,
+     "volume": 604319.7541078576
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.010218959893299318,
+     "volume": 641985.414011926
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009728510867423506,
+     "volume": 668129.7443800351
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.013549530907655295,
+     "volume": 2258317.6084224093
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.011585359638724526,
+     "volume": 1034251.2668657884
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.012078028212126777,
+     "volume": 415244.9829164224
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.010357902206302434,
+     "volume": 405979.8554255215
     },
     {
      "day": "2026-12-21",
-     "mentions": 0,
+     "mentions": 4,
      "bySource": {
-      "x": 0,
+      "x": 4,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.000813561348927227,
-     "volume": 260522.78367541748
+     "close": 0.010122263550982715,
+     "volume": 301109.70713608555
     },
     {
      "day": "2026-12-22",
-     "mentions": 2,
+     "mentions": 4,
      "bySource": {
-      "x": 0,
-      "tiktok": 2,
+      "x": 3,
+      "tiktok": 1,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0008489603267078371,
-     "volume": 178517.18439399853
+     "close": 0.009478568267140523,
+     "volume": 438999.58960009145
     },
     {
      "day": "2026-12-23",
-     "mentions": 0,
+     "mentions": 4,
      "bySource": {
-      "x": 0,
+      "x": 4,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0009544214394245195,
-     "volume": 199630.64576692006
+     "close": 0.008787422169595173,
+     "volume": 442546.9387927196
     },
     {
      "day": "2026-12-24",
@@ -4171,20 +3571,20 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0008948398181301141,
-     "volume": 135196.06867603352
+     "close": 0.007941512155985837,
+     "volume": 521480.91154135147
     },
     {
      "day": "2026-12-25",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0007464231516617738,
-     "volume": 96685.39757197555
+     "close": 0.008528322574170416,
+     "volume": 247419.7359943262
     },
     {
      "day": "2026-12-26",
@@ -4195,12 +3595,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0007157124011370081,
-     "volume": 32180.027527921324
+     "close": 0.007895180066329966,
+     "volume": 163815.26673263716
     }
    ],
-   "mentionCount": 22,
-   "labelPrice": 0.0007085431020134006
+   "mentionCount": 61,
+   "labelPrice": 0.007928161776873305
   },
   {
    "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -4215,20 +3615,20 @@
     "symbol": "TWO",
     "label": "price",
     "chatter": {
-     "m24": 1,
-     "baseline": 1.57,
-     "ratio": 0.78,
+     "m24": 0,
+     "baseline": 1.71,
+     "ratio": 0.37,
      "rising": false
     },
     "market": {
-     "price": 0.0012884296274538573,
-     "change24": -0.2794,
-     "volRatio": 0.61,
+     "price": 0.0012972996200464985,
+     "change24": -0.1649,
+     "volRatio": 0.62,
      "moving": true
     }
    },
-   "liquidityUsd": 79460.57554371055,
-   "fdvUsd": 1237756.38054699,
+   "liquidityUsd": 79897.29397106322,
+   "fdvUsd": 1306750.89240035,
    "daily": [
     {
      "day": "2026-12-13",
@@ -4395,91 +3795,79 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.001290778417763247,
-     "volume": 30493.088084002102
+     "close": 0.0013627285361592417,
+     "volume": 75842.61432077308
     }
    ],
    "mentionCount": 67,
-   "labelPrice": 0.0012884296274538573
+   "labelPrice": 0.0012972996200464985
   },
   {
-   "address": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-   "symbol": "DMR",
-   "name": "DeadManRolln",
-   "imageUrl": "https://assets.geckoterminal.com/4ptwuunfy7ul6aabi9zs87xnwde9",
-   "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
-   "why": "chatter",
-   "addedAt": "2026-12-16T02:29:28.336Z",
+   "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "symbol": "mihao",
+   "name": "ni hao cat",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102180225/large/g1i6vgqt2s0oe4tclnb3j8zbg8jz.?1794394690",
+   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "why": "trending",
+   "addedAt": "2026-12-22T14:25:02.982Z",
    "signal": {
-    "address": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-    "symbol": "DMR",
+    "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+    "symbol": "mihao",
     "label": "quiet",
     "chatter": {
      "m24": 0,
-     "baseline": 2,
-     "ratio": 0.33,
+     "baseline": 2.43,
+     "ratio": 0.29,
      "rising": false
     },
     "market": {
-     "price": 0.00011961523407885943,
-     "change24": -0.1434,
-     "volRatio": 0.25,
+     "price": 0.003402224938330216,
+     "change24": -0.0473,
+     "volRatio": 0.36,
      "moving": false
     }
    },
-   "liquidityUsd": 17305.522643907618,
-   "fdvUsd": 116075.775897732,
+   "liquidityUsd": 231485.8559908506,
+   "fdvUsd": 3384136.14559237,
    "daily": [
     {
      "day": "2026-12-13",
-     "mentions": 0,
+     "mentions": 5,
      "bySource": {
-      "x": 0,
+      "x": 5,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": null,
-     "volume": 0
+     "close": 0.0029637048423406293,
+     "volume": 223091.88100389106
     },
     {
      "day": "2026-12-14",
-     "mentions": 0,
+     "mentions": 2,
      "bySource": {
-      "x": 0,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": null,
-     "volume": 0
+     "close": 0.0037138054654637627,
+     "volume": 216779.16177101113
     },
     {
      "day": "2026-12-15",
-     "mentions": 7,
+     "mentions": 2,
      "bySource": {
-      "x": 7,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.001112979979482201,
-     "volume": 4970932.596984203
+     "close": 0.0034083534770105654,
+     "volume": 290533.17302863445
     },
     {
      "day": "2026-12-16",
-     "mentions": 11,
-     "bySource": {
-      "x": 10,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003875490922554855,
-     "volume": 2514926.865514905
-    },
-    {
-     "day": "2026-12-17",
      "mentions": 3,
      "bySource": {
       "x": 3,
@@ -4487,59 +3875,11 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0002461052457333645,
-     "volume": 578279.204882787
+     "close": 0.003072663181349121,
+     "volume": 145747.8480904353
     },
     {
-     "day": "2026-12-18",
-     "mentions": 7,
-     "bySource": {
-      "x": 7,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00036156658754719765,
-     "volume": 402228.6415475853
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00029051697802901834,
-     "volume": 122495.70561336754
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0002191225818601938,
-     "volume": 250564.88704208305
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00021709755577260694,
-     "volume": 89710.35077520704
-    },
-    {
-     "day": "2026-12-22",
+     "day": "2026-12-17",
      "mentions": 1,
      "bySource": {
       "x": 1,
@@ -4547,175 +3887,11 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00012655159752448928,
-     "volume": 149446.42661917701
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 1,
-     "bySource": {
-      "x": 0,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00013844508895011627,
-     "volume": 91739.33550108984
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00016013445910152577,
-     "volume": 49026.87382929035
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0001096621888494349,
-     "volume": 43985.325620454736
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00011961523407885943,
-     "volume": 5262.348600705303
-    }
-   ],
-   "mentionCount": 36,
-   "labelPrice": 0.00011961523407885943
-  },
-  {
-   "address": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-   "symbol": "NOAH",
-   "name": "TryNoah.ai",
-   "imageUrl": "https://assets.geckoterminal.com/9bnbh2arbd4jhy1sdcayxh4lfhdg",
-   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-   "why": "trending",
-   "addedAt": "2026-12-17T13:32:01.500Z",
-   "signal": {
-    "address": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-    "symbol": "NOAH",
-    "label": "quiet",
-    "chatter": {
-     "m24": 0,
-     "baseline": 3,
-     "ratio": 0.25,
-     "rising": false
-    },
-    "market": {
-     "price": 0.0007349695160645593,
-     "change24": 0.0559,
-     "volRatio": 0.26,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 28437.40169107436,
-   "fdvUsd": 733032.501592558,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0014556867461672546,
-     "volume": 2100058.3829394807
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 11,
-     "bySource": {
-      "x": 11,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0021892182118162283,
-     "volume": 601832.951676698
+     "close": 0.003346619334819659,
+     "volume": 150887.77790022592
     },
     {
      "day": "2026-12-18",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0015841882589580658,
-     "volume": 234893.05978341177
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0010241711228955901,
-     "volume": 172025.48868619854
-    },
-    {
-     "day": "2026-12-20",
      "mentions": 2,
      "bySource": {
       "x": 2,
@@ -4723,8 +3899,32 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.001203866889805654,
-     "volume": 79395.73688088487
+     "close": 0.0034715156320751115,
+     "volume": 215075.9985742749
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.004839384387775223,
+     "volume": 341396.5182873636
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.004106734179755242,
+     "volume": 253533.84668436454
     },
     {
      "day": "2026-12-21",
@@ -4735,187 +3935,11 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0012811842275465884,
-     "volume": 100727.7552102566
+     "close": 0.0035923922763196267,
+     "volume": 182276.87819614873
     },
     {
      "day": "2026-12-22",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0010096348696201644,
-     "volume": 68043.0776680927
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 6,
-     "bySource": {
-      "x": 6,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0007764596867667376,
-     "volume": 63853.879560975205
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0007774214390428679,
-     "volume": 29248.250955892152
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0007614758226826365,
-     "volume": 23693.18479805467
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0007349695160645593,
-     "volume": 9438.334908740033
-    }
-   ],
-   "mentionCount": 36,
-   "labelPrice": 0.0007349695160645593
-  },
-  {
-   "address": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-   "symbol": "SAKURA",
-   "name": "Sakura",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102173625/large/fe3ly0hvmzdkqv9xjlv4yqp5lbet.?1780540108",
-   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
-   "why": "trending",
-   "addedAt": "2026-12-21T15:51:36.596Z",
-   "signal": {
-    "address": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-    "symbol": "SAKURA",
-    "label": "price",
-    "chatter": {
-     "m24": 0,
-     "baseline": 1.29,
-     "ratio": 0.44,
-     "rising": false
-    },
-    "market": {
-     "price": 0.00043201898563795894,
-     "change24": 0.2469,
-     "volRatio": 0.28,
-     "moving": true
-    }
-   },
-   "liquidityUsd": 44860.8141165459,
-   "fdvUsd": 416777.609518036,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00005537979367040027,
-     "volume": 131.3997555018408
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000043792052823412545,
-     "volume": 3580.243759071062
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000044210538573528635,
-     "volume": 1644.5189205822926
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0001491239190731875,
-     "volume": 146929.99537766588
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0004128022623500569,
-     "volume": 516511.90736979083
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0006356149095693422,
-     "volume": 2123216.583898009
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 2,
-     "bySource": {
-      "x": 2,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00048374325237282963,
-     "volume": 514906.76082221506
-    },
-    {
-     "day": "2026-12-20",
      "mentions": 3,
      "bySource": {
       "x": 3,
@@ -4923,59 +3947,23 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0006055409122850485,
-     "volume": 943048.8879322419
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00034993964031800154,
-     "volume": 205436.1553353052
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 2,
-     "bySource": {
-      "x": 1,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003791079708064985,
-     "volume": 150101.563012697
+     "close": 0.004580763160286849,
+     "volume": 333411.550225013
     },
     {
      "day": "2026-12-23",
-     "mentions": 1,
+     "mentions": 2,
      "bySource": {
-      "x": 1,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00036447777336363993,
-     "volume": 273034.10245480895
+     "close": 0.0034431455880179424,
+     "volume": 275899.33351876313
     },
     {
      "day": "2026-12-24",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00034343457345897187,
-     "volume": 106383.92288848161
-    },
-    {
-     "day": "2026-12-25",
      "mentions": 0,
      "bySource": {
       "x": 0,
@@ -4983,8 +3971,20 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0003847427846970338,
-     "volume": 117799.29631238156
+     "close": 0.003736557324151329,
+     "volume": 195992.21947646022
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0035960642478121106,
+     "volume": 130081.78122901847
     },
     {
      "day": "2026-12-26",
@@ -4995,12 +3995,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0004172841521696831,
-     "volume": 29669.625136812367
+     "close": 0.0035971391766329427,
+     "volume": 66772.43918642685
     }
    ],
-   "mentionCount": 9,
-   "labelPrice": 0.00043201898563795894
+   "mentionCount": 49,
+   "labelPrice": 0.003402224938330216
   },
   {
    "address": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
@@ -5013,22 +4013,22 @@
    "signal": {
     "address": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
     "symbol": "RATTLE",
-    "label": "price",
+    "label": "quiet",
     "chatter": {
-     "m24": 2,
-     "baseline": 2.14,
-     "ratio": 0.95,
+     "m24": 1,
+     "baseline": 2.29,
+     "ratio": 0.61,
      "rising": false
     },
     "market": {
-     "price": 0.00018637952396370998,
-     "change24": 0.2294,
-     "volRatio": 0.29,
-     "moving": true
+     "price": 0.00023749663335048064,
+     "change24": -0.0732,
+     "volRatio": 0.27,
+     "moving": false
     }
    },
-   "liquidityUsd": 18902.072161283148,
-   "fdvUsd": 180335.054131032,
+   "liquidityUsd": 19694.629663916487,
+   "fdvUsd": 222698.786629881,
    "daily": [
     {
      "day": "2026-12-13",
@@ -5195,412 +4195,12 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00018774018356546203,
-     "volume": 16786.26441723377
+     "close": 0.00023184350691685652,
+     "volume": 42935.39724395654
     }
    ],
    "mentionCount": 17,
-   "labelPrice": 0.00018637952396370998
-  },
-  {
-   "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-   "symbol": "FROGBOY",
-   "name": "Frogboy Memes",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102180745/large/c3b3o9ojnruhhq17uilorvx1wjx2.?1797861445",
-   "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
-   "why": "trending",
-   "addedAt": "2026-12-21T15:51:36.596Z",
-   "signal": {
-    "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-    "symbol": "FROGBOY",
-    "label": "price",
-    "chatter": {
-     "m24": 1,
-     "baseline": 2.14,
-     "ratio": 0.64,
-     "rising": false
-    },
-    "market": {
-     "price": 0.000024152931449083254,
-     "change24": -0.1941,
-     "volRatio": 0.03,
-     "moving": true
-    }
-   },
-   "liquidityUsd": 6497.937722409354,
-   "fdvUsd": 19698.1619962576,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 5,
-     "bySource": {
-      "x": 4,
-      "tiktok": 1,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00013871084572145037,
-     "volume": 2017098.3503633244
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000043314573609124235,
-     "volume": 719318.305066387
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 4,
-     "bySource": {
-      "x": 4,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00003440408745302913,
-     "volume": 133625.5664854527
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000021572831562219792,
-     "volume": 77978.38698112807
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000025975721702734796,
-     "volume": 31495.957113898192
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000254312145700973,
-     "volume": 22114.658576442424
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0000224515055594058,
-     "volume": 3246.031219385126
-    }
-   ],
-   "mentionCount": 16,
-   "labelPrice": 0.000024152931449083254
-  },
-  {
-   "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-   "symbol": "Cheese",
-   "name": "치즈호랑이",
-   "imageUrl": "https://assets.geckoterminal.com/dlsrg4z4ktrt0617fzbfmhvsmkk6",
-   "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
-   "why": "trending",
-   "addedAt": "2026-12-21T15:51:36.596Z",
-   "signal": {
-    "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-    "symbol": "Cheese",
-    "label": "quiet",
-    "chatter": {
-     "m24": 0,
-     "baseline": 2.57,
-     "ratio": 0.28,
-     "rising": false
-    },
-    "market": {
-     "price": 0.00030931628927826103,
-     "change24": -0.1393,
-     "volRatio": 0.21,
-     "moving": false
-    }
-   },
-   "liquidityUsd": 28540.50174264296,
-   "fdvUsd": 288703.242102099,
-   "daily": [
-    {
-     "day": "2026-12-13",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-14",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-15",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-16",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-17",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-18",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-19",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": null,
-     "volume": 0
-    },
-    {
-     "day": "2026-12-20",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.000043588400157450487,
-     "volume": 142018.32546730322
-    },
-    {
-     "day": "2026-12-21",
-     "mentions": 12,
-     "bySource": {
-      "x": 12,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0010707477341246798,
-     "volume": 3152912.87138239
-    },
-    {
-     "day": "2026-12-22",
-     "mentions": 5,
-     "bySource": {
-      "x": 5,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00040877385933749724,
-     "volume": 1209715.9275187827
-    },
-    {
-     "day": "2026-12-23",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.00044790545984131446,
-     "volume": 425577.9639862597
-    },
-    {
-     "day": "2026-12-24",
-     "mentions": 1,
-     "bySource": {
-      "x": 1,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003765901476396634,
-     "volume": 447787.6170768406
-    },
-    {
-     "day": "2026-12-25",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0002889898731640017,
-     "volume": 213249.23578466466
-    },
-    {
-     "day": "2026-12-26",
-     "mentions": 0,
-     "bySource": {
-      "x": 0,
-      "tiktok": 0,
-      "youtube": 0,
-      "reddit": 0
-     },
-     "close": 0.0003041276422937969,
-     "volume": 138005.25981907148
-    }
-   ],
-   "mentionCount": 18,
-   "labelPrice": 0.00030931628927826103
+   "labelPrice": 0.00023749663335048064
   },
   {
    "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -5621,14 +4221,14 @@
      "rising": false
     },
     "market": {
-     "price": 0.00036342915445491275,
-     "change24": -0.5358,
-     "volRatio": 1.09,
+     "price": 0.00028681365847418985,
+     "change24": -0.6092,
+     "volRatio": 1.04,
      "moving": true
     }
    },
-   "liquidityUsd": 50187.15442099926,
-   "fdvUsd": 358504.868212579,
+   "liquidityUsd": 42084.80888934414,
+   "fdvUsd": 211065.998729452,
    "daily": [
     {
      "day": "2026-12-13",
@@ -5795,40 +4395,40 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00036804340938239146,
-     "volume": 338739.68674983183
+     "close": 0.00021626776651450152,
+     "volume": 629177.6794677584
     }
    ],
    "mentionCount": 2,
-   "labelPrice": 0.00036342915445491275
+   "labelPrice": 0.00028681365847418985
   },
   {
-   "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-   "symbol": "three",
-   "name": "three.ws",
-   "imageUrl": "https://coin-images.coingecko.com/coins/images/102173088/large/Generated_Image_April_29__2026_-_11_39AM.jpg?1777732999",
-   "pool": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
+   "address": "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W",
+   "symbol": "SAPLING",
+   "name": "Sapling",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102178997/large/coingecko-token-200.png?1790839796",
+   "pool": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G",
    "why": "trending",
-   "addedAt": "2026-12-25T14:06:29.356Z",
+   "addedAt": "2026-12-23T14:06:20.970Z",
    "signal": {
-    "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-    "symbol": "three",
+    "address": "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W",
+    "symbol": "SAPLING",
     "label": "quiet",
     "chatter": {
-     "m24": 1,
-     "baseline": 1,
-     "ratio": 1,
+     "m24": 0,
+     "baseline": 0.86,
+     "ratio": 0.54,
      "rising": false
     },
     "market": {
-     "price": 0.0007131646559318869,
-     "change24": -0.1176,
-     "volRatio": 0.68,
+     "price": 0.0009587429933177448,
+     "change24": -0.0447,
+     "volRatio": 0.19,
      "moving": false
     }
    },
-   "liquidityUsd": 92408.28577619944,
-   "fdvUsd": 680713.877772703,
+   "liquidityUsd": 104374.0221021661,
+   "fdvUsd": 730586.925473452,
    "daily": [
     {
      "day": "2026-12-13",
@@ -5839,8 +4439,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00036152766044644503,
-     "volume": 22911.385332062535
+     "close": 0.0006952759778883162,
+     "volume": 11414.505416401047
     },
     {
      "day": "2026-12-14",
@@ -5851,8 +4451,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00029710298886423045,
-     "volume": 10671.086360467389
+     "close": 0.0005752464554716238,
+     "volume": 18527.452511479307
     },
     {
      "day": "2026-12-15",
@@ -5863,8 +4463,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0002838558921776051,
-     "volume": 12407.181011684183
+     "close": 0.0004972882035009812,
+     "volume": 46429.122294604516
     },
     {
      "day": "2026-12-16",
@@ -5875,8 +4475,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0003544741041002286,
-     "volume": 35792.696733096665
+     "close": 0.0004910584041092845,
+     "volume": 19139.669274437303
     },
     {
      "day": "2026-12-17",
@@ -5887,20 +4487,20 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0003327431686525279,
-     "volume": 15904.589778030933
+     "close": 0.0005544109233182199,
+     "volume": 9391.703543401229
     },
     {
      "day": "2026-12-18",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0003390888390587405,
-     "volume": 52044.71043867002
+     "close": 0.000589904818151183,
+     "volume": 6031.633662569073
     },
     {
      "day": "2026-12-19",
@@ -5911,8 +4511,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0009597884116165594,
-     "volume": 1141349.567445511
+     "close": 0.0005188232355498699,
+     "volume": 22615.96919272052
     },
     {
      "day": "2026-12-20",
@@ -5923,8 +4523,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0006626362263915697,
-     "volume": 201995.28001487645
+     "close": 0.000504041350268397,
+     "volume": 7189.628517348809
     },
     {
      "day": "2026-12-21",
@@ -5935,56 +4535,56 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0005495547995570842,
-     "volume": 90528.32459585364
+     "close": 0.00045588787437183344,
+     "volume": 13517.76633361406
     },
     {
      "day": "2026-12-22",
-     "mentions": 1,
+     "mentions": 0,
      "bySource": {
       "x": 0,
-      "tiktok": 1,
+      "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0006454123028991585,
-     "volume": 83936.89517935374
+     "close": 0.0015820572801608249,
+     "volume": 589607.5906859081
     },
     {
      "day": "2026-12-23",
      "mentions": 3,
      "bySource": {
-      "x": 1,
-      "tiktok": 2,
+      "x": 3,
+      "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.000566600495723873,
-     "volume": 66816.89633052057
+     "close": 0.0008761015760704648,
+     "volume": 279579.52928889875
     },
     {
      "day": "2026-12-24",
-     "mentions": 3,
+     "mentions": 1,
      "bySource": {
       "x": 1,
-      "tiktok": 2,
+      "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0007577038161413263,
-     "volume": 83029.11243174603
+     "close": 0.0008363193094406901,
+     "volume": 79799.00149939636
     },
     {
      "day": "2026-12-25",
      "mentions": 1,
      "bySource": {
-      "x": 0,
-      "tiktok": 1,
+      "x": 1,
+      "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0008554616232165145,
-     "volume": 174709.94900321396
+     "close": 0.0010872504793445837,
+     "volume": 104175.88403908153
     },
     {
      "day": "2026-12-26",
@@ -5995,12 +4595,1412 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0006830317537545651,
-     "volume": 48693.25912750011
+     "close": 0.0009576153646632814,
+     "volume": 6792.215438233362
     }
    ],
-   "mentionCount": 8,
-   "labelPrice": 0.0007131646559318869
+   "mentionCount": 6,
+   "labelPrice": 0.0009587429933177448
+  },
+  {
+   "address": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "symbol": "Qavvi",
+   "name": "Qavvi",
+   "imageUrl": "https://assets.geckoterminal.com/uctovjn2c82kusy1fpydp9aftdwf",
+   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+   "why": "trending",
+   "addedAt": "2026-12-23T14:06:20.970Z",
+   "signal": {
+    "address": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+    "symbol": "Qavvi",
+    "label": "price",
+    "chatter": {
+     "m24": 0,
+     "baseline": 3.57,
+     "ratio": 0.22,
+     "rising": false
+    },
+    "market": {
+     "price": 0.00023560610374629177,
+     "change24": -0.449,
+     "volRatio": 0.18,
+     "moving": true
+    }
+   },
+   "liquidityUsd": 25984.510180879333,
+   "fdvUsd": 224242.364345033,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 7,
+     "bySource": {
+      "x": 7,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000784454401740777,
+     "volume": 835236.3766785536
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 13,
+     "bySource": {
+      "x": 13,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0005323410198807689,
+     "volume": 1847295.5884724662
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0004572489826750769,
+     "volume": 466789.73324296763
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000282014777314911,
+     "volume": 218199.61268411877
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00023020732757479624,
+     "volume": 84746.07876944961
+    }
+   ],
+   "mentionCount": 25,
+   "labelPrice": 0.00023560610374629177
+  },
+  {
+   "address": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+   "symbol": "SAKURA",
+   "name": "Sakura",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102173625/large/fe3ly0hvmzdkqv9xjlv4yqp5lbet.?1780540108",
+   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+   "why": "trending",
+   "addedAt": "2026-12-21T15:51:36.596Z",
+   "signal": {
+    "address": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+    "symbol": "SAKURA",
+    "label": "price",
+    "chatter": {
+     "m24": 0,
+     "baseline": 1.29,
+     "ratio": 0.44,
+     "rising": false
+    },
+    "market": {
+     "price": 0.0004057228531489962,
+     "change24": 0.1805,
+     "volRatio": 0.37,
+     "moving": true
+    }
+   },
+   "liquidityUsd": 44780.65425126341,
+   "fdvUsd": 406807.078133439,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00005537979367040027,
+     "volume": 131.3997555018408
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000043792052823412545,
+     "volume": 3580.243759071062
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000044210538573528635,
+     "volume": 1644.5189205822926
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0001491239190731875,
+     "volume": 146929.99537766588
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0004128022623500569,
+     "volume": 516511.90736979083
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0006356149095693422,
+     "volume": 2123216.583898009
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00048374325237282963,
+     "volume": 514906.76082221506
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0006055409122850485,
+     "volume": 943048.8879322419
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00034993964031800154,
+     "volume": 205436.1553353052
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 2,
+     "bySource": {
+      "x": 1,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0003791079708064985,
+     "volume": 150101.563012697
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00036447777336363993,
+     "volume": 273034.10245480895
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00034343457345897187,
+     "volume": 106383.92288848161
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0003847427846970338,
+     "volume": 117799.29631238156
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00040730150283324785,
+     "volume": 53660.614375908575
+    }
+   ],
+   "mentionCount": 9,
+   "labelPrice": 0.0004057228531489962
+  },
+  {
+   "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+   "symbol": "FROGBOY",
+   "name": "Frogboy Memes",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102180745/large/c3b3o9ojnruhhq17uilorvx1wjx2.?1797861445",
+   "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
+   "why": "trending",
+   "addedAt": "2026-12-21T15:51:36.596Z",
+   "signal": {
+    "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+    "symbol": "FROGBOY",
+    "label": "price",
+    "chatter": {
+     "m24": 1,
+     "baseline": 2.14,
+     "ratio": 0.64,
+     "rising": false
+    },
+    "market": {
+     "price": 0.000022487883762246862,
+     "change24": -0.3014,
+     "volRatio": 0.03,
+     "moving": true
+    }
+   },
+   "liquidityUsd": 6439.98019597861,
+   "fdvUsd": 19804.8869952102,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 5,
+     "bySource": {
+      "x": 4,
+      "tiktok": 1,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00013871084572145037,
+     "volume": 2017098.3503633244
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000043314573609124235,
+     "volume": 719318.305066387
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00003440408745302913,
+     "volume": 133625.5664854527
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000021572831562219792,
+     "volume": 77978.38698112807
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000025975721702734796,
+     "volume": 31495.957113898192
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0000254312145700973,
+     "volume": 22114.658576442424
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.000022573267814681997,
+     "volume": 5291.541505783856
+    }
+   ],
+   "mentionCount": 16,
+   "labelPrice": 0.000022487883762246862
+  },
+  {
+   "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "symbol": "AgenC",
+   "name": "AgenC",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/102172181/large/k7l6bhoes1whvey0xxraa9hyyxg3.?1772069604",
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "why": "trending",
+   "addedAt": "2026-12-26T13:29:37.247Z",
+   "signal": {
+    "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+    "symbol": "AgenC",
+    "label": "quiet",
+    "chatter": {
+     "m24": 0,
+     "baseline": 1.57,
+     "ratio": 0.39,
+     "rising": false
+    },
+    "market": {
+     "price": 0.002001497525572186,
+     "change24": -0.1398,
+     "volRatio": 0.38,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 193666.6745373366,
+   "fdvUsd": 2026311.14904881,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0018872623270442198,
+     "volume": 913797.5455252187
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0021425816355387056,
+     "volume": 598615.3018649843
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.002488081212662031,
+     "volume": 819659.8445578793
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 9,
+     "bySource": {
+      "x": 9,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0035249320728663754,
+     "volume": 11454966.09824055
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.002859952989260014,
+     "volume": 2190897.1504833824
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0029533553021165904,
+     "volume": 969771.5119952346
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 5,
+     "bySource": {
+      "x": 5,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.003306363601772172,
+     "volume": 937484.4571446546
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.003124903917709412,
+     "volume": 848398.9466462974
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 4,
+     "bySource": {
+      "x": 4,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0024531276265741123,
+     "volume": 665408.1780825468
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0024164190139529477,
+     "volume": 497663.9797276477
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0025466107822569826,
+     "volume": 235280.31519017904
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0021907303642105217,
+     "volume": 403100.57648132916
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 1,
+     "bySource": {
+      "x": 1,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.002257287636146474,
+     "volume": 280043.8185815154
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.002028203149027789,
+     "volume": 127385.80213648877
+    }
+   ],
+   "mentionCount": 30,
+   "labelPrice": 0.002001497525572186
+  },
+  {
+   "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+   "symbol": "TAPP",
+   "name": "tapp",
+   "imageUrl": "https://assets.geckoterminal.com/4v6yr45xqovo7goqvptue02m3itq",
+   "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+   "why": "chatter",
+   "addedAt": "2026-12-26T13:29:37.247Z",
+   "signal": {
+    "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+    "symbol": "TAPP",
+    "label": "chatter",
+    "chatter": {
+     "m24": 9,
+     "baseline": 0,
+     "ratio": 10,
+     "rising": true
+    },
+    "market": {
+     "price": 0.0008842847207419588,
+     "change24": null,
+     "volRatio": null,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 54423.14828919509,
+   "fdvUsd": 772629.867200054,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 6,
+     "bySource": {
+      "x": 6,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0010961444388198514,
+     "volume": 4238807.303098599
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 3,
+     "bySource": {
+      "x": 3,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0008010601628729436,
+     "volume": 1243333.8056483953
+    }
+   ],
+   "mentionCount": 9,
+   "labelPrice": 0.0008842847207419588
+  },
+  {
+   "address": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+   "symbol": "pippin",
+   "name": "Pippin",
+   "imageUrl": "https://coin-images.coingecko.com/coins/images/51589/large/pippin_logo.png?1731570163",
+   "pool": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
+   "why": "chatter",
+   "addedAt": "2026-12-26T13:29:37.247Z",
+   "signal": {
+    "address": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+    "symbol": "pippin",
+    "label": "quiet",
+    "chatter": {
+     "m24": 0,
+     "baseline": 0.29,
+     "ratio": 0.78,
+     "rising": false
+    },
+    "market": {
+     "price": 0.009694262292992962,
+     "change24": -0.0335,
+     "volRatio": 0.58,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 1249359.067375274,
+   "fdvUsd": 9678013.80584751,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009614284310108096,
+     "volume": 195957.8399980979
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00909710124765436,
+     "volume": 234998.11574297678
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.008958889165740782,
+     "volume": 207173.9469076501
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009197998035931054,
+     "volume": 227678.85882355066
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009606491618145628,
+     "volume": 288159.90610992967
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009570658999500352,
+     "volume": 169216.30271465628
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009579780701421183,
+     "volume": 152921.48554460745
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00940560469915785,
+     "volume": 149191.52499178034
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009173238051114968,
+     "volume": 125133.88558439112
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009723951010538634,
+     "volume": 216226.36599639987
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.00978173143427975,
+     "volume": 191638.48928567197
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009836985211344797,
+     "volume": 162770.57293588668
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009901918266459683,
+     "volume": 147656.98530604003
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.009678721947046151,
+     "volume": 50958.05390392079
+    }
+   ],
+   "mentionCount": 2,
+   "labelPrice": 0.009694262292992962
+  },
+  {
+   "address": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+   "symbol": "Freenet",
+   "name": "FreenetOrg",
+   "imageUrl": "https://assets.geckoterminal.com/8npzxsy1m1na84x55qh7loj3ljda",
+   "pool": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
+   "why": "trending",
+   "addedAt": "2026-12-26T13:29:37.247Z",
+   "signal": {
+    "address": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+    "symbol": "Freenet",
+    "label": "chatter",
+    "chatter": {
+     "m24": 2,
+     "baseline": 0,
+     "ratio": 3,
+     "rising": true
+    },
+    "market": {
+     "price": 0.0002381775391647793,
+     "change24": null,
+     "volRatio": null,
+     "moving": false
+    }
+   },
+   "liquidityUsd": 23597.80625281349,
+   "fdvUsd": 184220.384876733,
+   "daily": [
+    {
+     "day": "2026-12-13",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-14",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-15",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-16",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-17",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-18",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-19",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-20",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-21",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-22",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-23",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-24",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-25",
+     "mentions": 0,
+     "bySource": {
+      "x": 0,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": null,
+     "volume": 0
+    },
+    {
+     "day": "2026-12-26",
+     "mentions": 2,
+     "bySource": {
+      "x": 2,
+      "tiktok": 0,
+      "youtube": 0,
+      "reddit": 0
+     },
+     "close": 0.0001854438969171726,
+     "volume": 2497144.5680198935
+    }
+   ],
+   "mentionCount": 2,
+   "labelPrice": 0.0002381775391647793
   }
  ]
 }
