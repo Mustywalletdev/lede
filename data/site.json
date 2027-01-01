@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:02:15.184Z",
+ "updatedAt": "2027-01-01T20:54:27.049Z",
  "edition": "2027-01-01",
  "tokens": [
   {
@@ -16,19 +16,19 @@
     "label": "price",
     "chatter": {
      "m24": 3,
-     "baseline": 2.86,
-     "ratio": 1.04,
+     "baseline": 3,
+     "ratio": 1,
      "rising": false
     },
     "market": {
-     "price": 0.07061751551478271,
-     "change24": 0.2155,
-     "volRatio": 5.14,
+     "price": 0.07103108715896984,
+     "change24": 0.1928,
+     "volRatio": 4.46,
      "moving": true
     }
    },
-   "liquidityUsd": 4698060.84231399,
-   "fdvUsd": 70577504.7846603,
+   "liquidityUsd": 4741915.828354218,
+   "fdvUsd": 70936439.287498,
    "daily": [
     {
      "day": "2026-12-19",
@@ -176,9 +176,9 @@
     },
     {
      "day": "2026-12-31",
-     "mentions": 4,
+     "mentions": 5,
      "bySource": {
-      "x": 4,
+      "x": 5,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -188,18 +188,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 2,
      "bySource": {
-      "x": 0,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.07058363685565877,
-     "volume": 987881.0041507592
+     "close": 0.07094260352279931,
+     "volume": 1418879.3530279468
     }
    ],
-   "mentionCount": 62,
+   "mentionCount": 65,
    "labelPrice": 0.07061751551478271
   },
   {
@@ -216,19 +216,19 @@
     "label": "quiet",
     "chatter": {
      "m24": 0,
-     "baseline": 3,
-     "ratio": 0.25,
+     "baseline": 2.57,
+     "ratio": 0.28,
      "rising": false
     },
     "market": {
-     "price": 0.11957139624847785,
-     "change24": 0.0333,
-     "volRatio": 0.55,
+     "price": 0.1187068672839685,
+     "change24": 0.0332,
+     "volRatio": 0.53,
      "moving": false
     }
    },
-   "liquidityUsd": 2401378.5824166005,
-   "fdvUsd": 119405928.569541,
+   "liquidityUsd": 2385774.912760143,
+   "fdvUsd": 117540331.117482,
    "daily": [
     {
      "day": "2026-12-19",
@@ -395,8 +395,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.11954507329476972,
-     "volume": 82838.1917612282
+     "close": 0.11767730184778007,
+     "volume": 124065.92420554474
     }
    ],
    "mentionCount": 59,
@@ -415,20 +415,20 @@
     "symbol": "PENGU",
     "label": "quiet",
     "chatter": {
-     "m24": 2,
+     "m24": 1,
      "baseline": 2,
-     "ratio": 1,
+     "ratio": 0.67,
      "rising": false
     },
     "market": {
-     "price": 0.00371427688689907,
-     "change24": 0.043,
-     "volRatio": 1.65,
+     "price": 0.0036570539892607197,
+     "change24": 0.0399,
+     "volRatio": 1.7,
      "moving": false
     }
    },
-   "liquidityUsd": 2337321.1752261105,
-   "fdvUsd": 285407813.419846,
+   "liquidityUsd": 2331413.591231077,
+   "fdvUsd": 275886332.830616,
    "daily": [
     {
      "day": "2026-12-19",
@@ -595,8 +595,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.003719988658351436,
-     "volume": 391745.2479913407
+     "close": 0.0035955598602391246,
+     "volume": 591043.9065784483
     }
    ],
    "mentionCount": 58,
@@ -615,20 +615,20 @@
     "symbol": "Bonk",
     "label": "quiet",
     "chatter": {
-     "m24": 0,
-     "baseline": 3.57,
-     "ratio": 0.22,
+     "m24": 1,
+     "baseline": 3.14,
+     "ratio": 0.48,
      "rising": false
     },
     "market": {
-     "price": 0.0000019151829702688412,
-     "change24": 0.0106,
+     "price": 0.0000019085441501700345,
+     "change24": 0.0081,
      "volRatio": 0.07,
      "moving": false
     }
    },
-   "liquidityUsd": 1267446.4758364293,
-   "fdvUsd": 167694339.68379,
+   "liquidityUsd": 1266086.9297833513,
+   "fdvUsd": 166498853.447258,
    "daily": [
     {
      "day": "2026-12-19",
@@ -788,18 +788,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0000019151829702688412,
-     "volume": 4342.420352008274
+     "close": 0.0000018857176679142245,
+     "volume": 6341.8462011377205
     }
    ],
-   "mentionCount": 88,
+   "mentionCount": 89,
    "labelPrice": 0.0000019151829702688412
   },
   {
@@ -816,19 +816,19 @@
     "label": "price",
     "chatter": {
      "m24": 0,
-     "baseline": 2.14,
-     "ratio": 0.32,
+     "baseline": 2.57,
+     "ratio": 0.28,
      "rising": false
     },
     "market": {
-     "price": 0.000013407678338340833,
-     "change24": -0.8611,
-     "volRatio": 0.04,
+     "price": 0.00001081707622670969,
+     "change24": -0.6875,
+     "volRatio": 0.02,
      "moving": true
     }
    },
-   "liquidityUsd": 5190.956719909419,
-   "fdvUsd": 12609.4315330756,
+   "liquidityUsd": 4873.995516117338,
+   "fdvUsd": 10984.5428862656,
    "daily": [
     {
      "day": "2026-12-19",
@@ -976,9 +976,9 @@
     },
     {
      "day": "2026-12-31",
-     "mentions": 7,
+     "mentions": 10,
      "bySource": {
-      "x": 7,
+      "x": 10,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -995,11 +995,11 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00001325932198671533,
-     "volume": 29868.6607008518
+     "close": 0.000011550686533634175,
+     "volume": 34744.97738823293
     }
    ],
-   "mentionCount": 15,
+   "mentionCount": 18,
    "labelPrice": 0.000013407678338340833
   },
   {
@@ -1013,22 +1013,22 @@
    "signal": {
     "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
     "symbol": "2027",
-    "label": "confirmed",
+    "label": "price",
     "chatter": {
-     "m24": 20,
-     "baseline": 7.43,
-     "ratio": 2.49,
-     "rising": true
+     "m24": 16,
+     "baseline": 8.57,
+     "ratio": 1.78,
+     "rising": false
     },
     "market": {
-     "price": 0.0003292259216339404,
-     "change24": -0.6352,
-     "volRatio": 0.19,
+     "price": 0.0002025107592540013,
+     "change24": -0.6099,
+     "volRatio": 0.18,
      "moving": true
     }
    },
-   "liquidityUsd": 39526.60679644345,
-   "fdvUsd": 313170.958971792,
+   "liquidityUsd": 30899.201045510243,
+   "fdvUsd": 180618.076594535,
    "daily": [
     {
      "day": "2026-12-19",
@@ -1176,9 +1176,9 @@
     },
     {
      "day": "2026-12-31",
-     "mentions": 17,
+     "mentions": 19,
      "bySource": {
-      "x": 4,
+      "x": 6,
       "tiktok": 13,
       "youtube": 0,
       "reddit": 0
@@ -1188,18 +1188,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 9,
+     "mentions": 11,
      "bySource": {
-      "x": 2,
+      "x": 4,
       "tiktok": 7,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00032586665792865157,
-     "volume": 501007.3646581409
+     "close": 0.0001879402093968728,
+     "volume": 654059.4403054807
     }
    ],
-   "mentionCount": 72,
+   "mentionCount": 76,
    "labelPrice": 0.0003292259216339404
   },
   {
@@ -1215,20 +1215,20 @@
     "symbol": "faucet",
     "label": "price",
     "chatter": {
-     "m24": 1,
-     "baseline": 2.14,
-     "ratio": 0.64,
+     "m24": 2,
+     "baseline": 2.43,
+     "ratio": 0.88,
      "rising": false
     },
     "market": {
-     "price": 0.00022560881333992018,
-     "change24": 0.4079,
+     "price": 0.00011582090932093901,
+     "change24": -0.5855,
      "volRatio": null,
      "moving": true
     }
    },
-   "liquidityUsd": 32928.62752868255,
-   "fdvUsd": 206394.819752995,
+   "liquidityUsd": 23655.21641062875,
+   "fdvUsd": 96563.3138463805,
    "daily": [
     {
      "day": "2026-12-19",
@@ -1376,9 +1376,9 @@
     },
     {
      "day": "2026-12-31",
-     "mentions": 13,
+     "mentions": 15,
      "bySource": {
-      "x": 13,
+      "x": 15,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -1388,18 +1388,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 1,
+     "mentions": 2,
      "bySource": {
-      "x": 1,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0002129292753526642,
-     "volume": 513734.1886882654
+     "close": 0.00009994646340349659,
+     "volume": 654756.2025660431
     }
    ],
-   "mentionCount": 17,
+   "mentionCount": 20,
    "labelPrice": 0.00022560881333992018
   },
   {
@@ -1415,20 +1415,20 @@
     "symbol": "ZEC",
     "label": "quiet",
     "chatter": {
-     "m24": 5,
+     "m24": 6,
      "baseline": 11.86,
-     "ratio": 0.47,
+     "ratio": 0.54,
      "rising": false
     },
     "market": {
-     "price": 1020.8211258066833,
-     "change24": -0.0093,
-     "volRatio": 0.4,
+     "price": 1026.0749963864225,
+     "change24": -0.0001,
+     "volRatio": 0.41,
      "moving": false
     }
    },
-   "liquidityUsd": 5376683.908349072,
-   "fdvUsd": 99620044.3223443,
+   "liquidityUsd": 5410057.013524721,
+   "fdvUsd": 99350365.7298338,
    "daily": [
     {
      "day": "2026-12-19",
@@ -1588,18 +1588,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 2,
+     "mentions": 4,
      "bySource": {
-      "x": 1,
+      "x": 3,
       "tiktok": 1,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 1021.5016873044112,
-     "volume": 1434986.6307298038
+     "close": 1020.0827632898968,
+     "volume": 2380675.2942050807
     }
    ],
-   "mentionCount": 126,
+   "mentionCount": 128,
    "labelPrice": 1020.8211258066833
   },
   {
@@ -1615,20 +1615,20 @@
     "symbol": "AINN",
     "label": "price",
     "chatter": {
-     "m24": 0,
+     "m24": 1,
      "baseline": 3.71,
-     "ratio": 0.21,
+     "ratio": 0.42,
      "rising": false
     },
     "market": {
-     "price": 0.0007569090395897828,
-     "change24": -0.5359,
-     "volRatio": 0.26,
+     "price": 0.0006976046660254247,
+     "change24": -0.3593,
+     "volRatio": 0.22,
      "moving": true
     }
    },
-   "liquidityUsd": 61802.86560895147,
-   "fdvUsd": 721259.791901952,
+   "liquidityUsd": 57656.20764521696,
+   "fdvUsd": 729869.158112512,
    "daily": [
     {
      "day": "2026-12-19",
@@ -1788,18 +1788,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0007465502529486293,
-     "volume": 746471.174424729
+     "close": 0.0007545909734228972,
+     "volume": 968878.6322578158
     }
    ],
-   "mentionCount": 26,
+   "mentionCount": 27,
    "labelPrice": 0.0007569090395897828
   },
   {
@@ -1813,22 +1813,22 @@
    "signal": {
     "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
     "symbol": "SOLC",
-    "label": "price",
+    "label": "quiet",
     "chatter": {
-     "m24": 3,
-     "baseline": 5.29,
-     "ratio": 0.64,
+     "m24": 4,
+     "baseline": 5.71,
+     "ratio": 0.74,
      "rising": false
     },
     "market": {
-     "price": 0.0019171032256069976,
-     "change24": 0.1885,
-     "volRatio": 2.35,
-     "moving": true
+     "price": 0.0018828914154027055,
+     "change24": -0.1364,
+     "volRatio": 0.93,
+     "moving": false
     }
    },
-   "liquidityUsd": 163972.44596090316,
-   "fdvUsd": 1809119.13581555,
+   "liquidityUsd": 165062.79034680768,
+   "fdvUsd": 1631802.31855755,
    "daily": [
     {
      "day": "2026-12-19",
@@ -1964,9 +1964,9 @@
     },
     {
      "day": "2026-12-30",
-     "mentions": 6,
+     "mentions": 7,
      "bySource": {
-      "x": 6,
+      "x": 7,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -1988,18 +1988,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 1,
+     "mentions": 4,
      "bySource": {
-      "x": 1,
+      "x": 4,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.001867450801969294,
-     "volume": 268892.9990302434
+     "close": 0.0016862142241410565,
+     "volume": 442835.73749965965
     }
    ],
-   "mentionCount": 40,
+   "mentionCount": 44,
    "labelPrice": 0.0019171032256069976
   },
   {
@@ -2013,22 +2013,22 @@
    "signal": {
     "address": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
     "symbol": "SIR",
-    "label": "price",
+    "label": "confirmed",
     "chatter": {
-     "m24": 1,
-     "baseline": 1.14,
-     "ratio": 0.93,
-     "rising": false
+     "m24": 5,
+     "baseline": 1.71,
+     "ratio": 2.21,
+     "rising": true
     },
     "market": {
-     "price": 0.0014092985790669056,
-     "change24": 3.1882,
-     "volRatio": 2.1,
+     "price": 0.0023745314589280206,
+     "change24": 5.2267,
+     "volRatio": 1.88,
      "moving": true
     }
    },
-   "liquidityUsd": 53610.424650027824,
-   "fdvUsd": 1377363.16422185,
+   "liquidityUsd": 68337.40591505996,
+   "fdvUsd": 2146977.50964658,
    "daily": [
     {
      "day": "2026-12-19",
@@ -2176,9 +2176,9 @@
     },
     {
      "day": "2026-12-31",
-     "mentions": 8,
+     "mentions": 12,
      "bySource": {
-      "x": 8,
+      "x": 12,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -2188,18 +2188,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 1,
+     "mentions": 5,
      "bySource": {
-      "x": 0,
+      "x": 4,
       "tiktok": 1,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0014535779232001886,
-     "volume": 1584867.3157656093
+     "close": 0.0022456126307060288,
+     "volume": 2393290.7885652585
     }
    ],
-   "mentionCount": 9,
+   "mentionCount": 17,
    "labelPrice": 0.0014092985790669056
   },
   {
@@ -2215,20 +2215,20 @@
     "symbol": "PUMP",
     "label": "quiet",
     "chatter": {
-     "m24": 2,
-     "baseline": 7,
-     "ratio": 0.38,
+     "m24": 4,
+     "baseline": 7.14,
+     "ratio": 0.61,
      "rising": false
     },
     "market": {
-     "price": 0.0037608255126573946,
-     "change24": 0.0513,
-     "volRatio": 1.06,
+     "price": 0.003807262270292782,
+     "change24": 0.0455,
+     "volRatio": 1.13,
      "moving": false
     }
    },
-   "liquidityUsd": 17631211.13127071,
-   "fdvUsd": 3062483898.64624,
+   "liquidityUsd": 17687690.23790192,
+   "fdvUsd": 3047746176.62004,
    "daily": [
     {
      "day": "2026-12-19",
@@ -2388,18 +2388,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 1,
+     "mentions": 4,
      "bySource": {
-      "x": 1,
+      "x": 4,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0037608255126573946,
-     "volume": 2043997.1305363688
+     "close": 0.003742899462830962,
+     "volume": 3362842.5862979996
     }
    ],
-   "mentionCount": 67,
+   "mentionCount": 70,
    "labelPrice": 0.0037608255126573946
   },
   {
@@ -2416,19 +2416,19 @@
     "label": "price",
     "chatter": {
      "m24": 4,
-     "baseline": 1.86,
-     "ratio": 1.75,
+     "baseline": 2.14,
+     "ratio": 1.59,
      "rising": false
     },
     "market": {
-     "price": 0.03197216071231362,
-     "change24": 0.2747,
-     "volRatio": 2.17,
+     "price": 0.03111915825702445,
+     "change24": 0.1899,
+     "volRatio": 2.62,
      "moving": true
     }
    },
-   "liquidityUsd": 4246125.758176187,
-   "fdvUsd": 31131187.7135746,
+   "liquidityUsd": 4257107.846333219,
+   "fdvUsd": 30992760.5776168,
    "daily": [
     {
      "day": "2026-12-19",
@@ -2588,18 +2588,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 4,
      "bySource": {
-      "x": 0,
+      "x": 4,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.031768797548191376,
-     "volume": 1216658.9385778313
+     "close": 0.03161962034784677,
+     "volume": 1964186.1343753124
     }
    ],
-   "mentionCount": 40,
+   "mentionCount": 44,
    "labelPrice": 0.03197216071231362
   },
   {
@@ -2615,20 +2615,20 @@
     "symbol": "USELESS",
     "label": "quiet",
     "chatter": {
-     "m24": 2,
-     "baseline": 4.57,
-     "ratio": 0.54,
+     "m24": 3,
+     "baseline": 4.71,
+     "ratio": 0.7,
      "rising": false
     },
     "market": {
-     "price": 0.10464189534440593,
-     "change24": -0.0255,
-     "volRatio": 1.29,
+     "price": 0.10514024351221223,
+     "change24": 0.0586,
+     "volRatio": 1.2,
      "moving": false
     }
    },
-   "liquidityUsd": 2412008.3951400677,
-   "fdvUsd": 104902652.741157,
+   "liquidityUsd": 2410199.9243417927,
+   "fdvUsd": 103792523.015362,
    "daily": [
     {
      "day": "2026-12-19",
@@ -2788,18 +2788,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 2,
      "bySource": {
-      "x": 0,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.10495226885411793,
-     "volume": 424330.71085058094
+     "close": 0.10388845679105822,
+     "volume": 649991.7454806967
     }
    ],
-   "mentionCount": 88,
+   "mentionCount": 90,
    "labelPrice": 0.10464189534440593
   },
   {
@@ -2816,19 +2816,19 @@
     "label": "quiet",
     "chatter": {
      "m24": 2,
-     "baseline": 4.57,
-     "ratio": 0.54,
+     "baseline": 4.71,
+     "ratio": 0.53,
      "rising": false
     },
     "market": {
-     "price": 0.7433006800650925,
-     "change24": 0.0345,
-     "volRatio": 0.58,
+     "price": 0.7332549546923899,
+     "change24": 0.0065,
+     "volRatio": 0.51,
      "moving": false
     }
    },
-   "liquidityUsd": 3528373.3931597094,
-   "fdvUsd": 742394583.786758,
+   "liquidityUsd": 3504846.8148203464,
+   "fdvUsd": 729176861.266807,
    "daily": [
     {
      "day": "2026-12-19",
@@ -2988,18 +2988,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.7423955755270423,
-     "volume": 281895.40255827847
+     "close": 0.7291778353611033,
+     "volume": 333493.9191666787
     }
    ],
-   "mentionCount": 69,
+   "mentionCount": 70,
    "labelPrice": 0.7433006800650925
   },
   {
@@ -3015,20 +3015,20 @@
     "symbol": "three",
     "label": "price",
     "chatter": {
-     "m24": 0,
-     "baseline": 3.14,
-     "ratio": 0.24,
+     "m24": 1,
+     "baseline": 3,
+     "ratio": 0.5,
      "rising": false
     },
     "market": {
-     "price": 0.001018237720941459,
-     "change24": -0.2296,
-     "volRatio": 0.82,
+     "price": 0.0009258348153356529,
+     "change24": -0.2777,
+     "volRatio": 0.6,
      "moving": true
     }
    },
-   "liquidityUsd": 114702.83846419734,
-   "fdvUsd": 1013276.52728447,
+   "liquidityUsd": 111519.62741591352,
+   "fdvUsd": 943664.446408953,
    "daily": [
     {
      "day": "2026-12-19",
@@ -3188,18 +3188,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0010167325530065323,
-     "volume": 64449.7781558954
+     "close": 0.0009468830439390306,
+     "volume": 80114.28745775543
     }
    ],
-   "mentionCount": 29,
+   "mentionCount": 30,
    "labelPrice": 0.001018237720941459
   },
   {
@@ -3215,20 +3215,20 @@
     "symbol": "mihao",
     "label": "quiet",
     "chatter": {
-     "m24": 1,
-     "baseline": 6,
-     "ratio": 0.29,
+     "m24": 0,
+     "baseline": 6.14,
+     "ratio": 0.14,
      "rising": false
     },
     "market": {
-     "price": 0.002808552612465691,
-     "change24": -0.1166,
-     "volRatio": 1.09,
+     "price": 0.0029020030624985144,
+     "change24": 0.01,
+     "volRatio": 0.89,
      "moving": false
     }
    },
-   "liquidityUsd": 215631.6201752215,
-   "fdvUsd": 2672962.1453847,
+   "liquidityUsd": 215505.3976035804,
+   "fdvUsd": 2725052.09574133,
    "daily": [
     {
      "day": "2026-12-19",
@@ -3395,8 +3395,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0028412062951739267,
-     "volume": 98428.45100267955
+     "close": 0.0028965754407384507,
+     "volume": 121354.19308932178
     }
    ],
    "mentionCount": 90,
@@ -3421,14 +3421,14 @@
      "rising": false
     },
     "market": {
-     "price": 0.00042978474665304327,
-     "change24": -0.167,
-     "volRatio": 1.44,
+     "price": 0.00045845320789022874,
+     "change24": -0.3067,
+     "volRatio": 1.48,
      "moving": true
     }
    },
-   "liquidityUsd": 33814.16059661007,
-   "fdvUsd": 417319.441957122,
+   "liquidityUsd": 32996.912524799845,
+   "fdvUsd": 403971.847926104,
    "daily": [
     {
      "day": "2026-12-19",
@@ -3595,8 +3595,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00042658966763786736,
-     "volume": 208228.0273456107
+     "close": 0.0004129458585201098,
+     "volume": 279279.84517315484
     }
    ],
    "mentionCount": 9,
@@ -3615,20 +3615,20 @@
     "symbol": "AgenC",
     "label": "quiet",
     "chatter": {
-     "m24": 0,
+     "m24": 1,
      "baseline": 0.71,
-     "ratio": 0.58,
+     "ratio": 1.17,
      "rising": false
     },
     "market": {
-     "price": 0.0024239009921246993,
-     "change24": 0.0967,
-     "volRatio": 1.52,
+     "price": 0.002365477410945882,
+     "change24": 0.1088,
+     "volRatio": 1.69,
      "moving": false
     }
    },
-   "liquidityUsd": 205211.00288753302,
-   "fdvUsd": 2445520.53095266,
+   "liquidityUsd": 197461.17005022944,
+   "fdvUsd": 2290764.73395158,
    "daily": [
     {
      "day": "2026-12-19",
@@ -3788,18 +3788,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0024478144822393673,
-     "volume": 436188.47924224497
+     "close": 0.002292914728449336,
+     "volume": 510233.36948418204
     }
    ],
-   "mentionCount": 34,
+   "mentionCount": 35,
    "labelPrice": 0.0024239009921246993
   },
   {
@@ -3813,22 +3813,22 @@
    "signal": {
     "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
     "symbol": "TAPP",
-    "label": "quiet",
+    "label": "price",
     "chatter": {
      "m24": 0,
-     "baseline": 4.57,
+     "baseline": 4.71,
      "ratio": 0.18,
      "rising": false
     },
     "market": {
-     "price": 0.00008731650011913313,
-     "change24": 0.0819,
-     "volRatio": 0.02,
-     "moving": false
+     "price": 0.00013520162758129685,
+     "change24": 0.8117,
+     "volRatio": 0.06,
+     "moving": true
     }
    },
-   "liquidityUsd": 15589.71655794246,
-   "fdvUsd": 83187.9449838311,
+   "liquidityUsd": 19314.970109729882,
+   "fdvUsd": 126128.950636995,
    "daily": [
     {
      "day": "2026-12-19",
@@ -3976,9 +3976,9 @@
     },
     {
      "day": "2026-12-31",
-     "mentions": 1,
+     "mentions": 2,
      "bySource": {
-      "x": 1,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -3995,11 +3995,11 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00008787087494825706,
-     "volume": 16897.133669899315
+     "close": 0.00013326934385933813,
+     "volume": 70068.56610005195
     }
    ],
-   "mentionCount": 32,
+   "mentionCount": 33,
    "labelPrice": 0.00008731650011913313
   },
   {
@@ -4016,19 +4016,19 @@
     "label": "quiet",
     "chatter": {
      "m24": 3,
-     "baseline": 3,
-     "ratio": 1,
+     "baseline": 3.14,
+     "ratio": 0.97,
      "rising": false
     },
     "market": {
-     "price": 0.03122279688207821,
-     "change24": -0.0608,
-     "volRatio": 0.36,
+     "price": 0.03148655894637182,
+     "change24": 0.0029,
+     "volRatio": 0.27,
      "moving": false
     }
    },
-   "liquidityUsd": 1246384.308991592,
-   "fdvUsd": 31214825.9088274,
+   "liquidityUsd": 1242245.6668481457,
+   "fdvUsd": 30892719.9341158,
    "daily": [
     {
      "day": "2026-12-19",
@@ -4188,18 +4188,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 2,
+     "mentions": 3,
      "bySource": {
-      "x": 1,
+      "x": 2,
       "tiktok": 1,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.03122279688207821,
-     "volume": 39860.46320868134
+     "close": 0.03090060865902913,
+     "volume": 96579.38173151236
     }
    ],
-   "mentionCount": 26,
+   "mentionCount": 27,
    "labelPrice": 0.03122279688207821
   },
   {
@@ -4216,19 +4216,19 @@
     "label": "price",
     "chatter": {
      "m24": 2,
-     "baseline": 2.57,
-     "ratio": 0.84,
+     "baseline": 2.71,
+     "ratio": 0.81,
      "rising": false
     },
     "market": {
-     "price": 144.26349137723182,
-     "change24": 0.2001,
-     "volRatio": 0.06,
+     "price": 150.95428166199815,
+     "change24": 0.1664,
+     "volRatio": 0.03,
      "moving": true
     }
    },
-   "liquidityUsd": 666939.2017003432,
-   "fdvUsd": 6096849.70171447,
+   "liquidityUsd": 655723.7956304904,
+   "fdvUsd": 6218463.02805369,
    "daily": [
     {
      "day": "2026-12-19",
@@ -4388,18 +4388,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 1,
+     "mentions": 2,
      "bySource": {
-      "x": 1,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 147.42259086503196,
-     "volume": 7357.570110414387
+     "close": 150.3569136619592,
+     "volume": 14261.337956098492
     }
    ],
-   "mentionCount": 20,
+   "mentionCount": 21,
    "labelPrice": 144.26349137723182
   },
   {
@@ -4415,20 +4415,20 @@
     "symbol": "STONK",
     "label": "quiet",
     "chatter": {
-     "m24": 0,
-     "baseline": 3.86,
-     "ratio": 0.21,
+     "m24": 2,
+     "baseline": 4,
+     "ratio": 0.6,
      "rising": false
     },
     "market": {
-     "price": 0.0648238922172483,
-     "change24": 0.0001,
-     "volRatio": 0.83,
+     "price": 0.0648551450505912,
+     "change24": 0.0227,
+     "volRatio": 0.62,
      "moving": false
     }
    },
-   "liquidityUsd": 3155605.8198915394,
-   "fdvUsd": 48517292.2234183,
+   "liquidityUsd": 3162680.1085359775,
+   "fdvUsd": 48903476.9987525,
    "daily": [
     {
      "day": "2026-12-19",
@@ -4564,9 +4564,9 @@
     },
     {
      "day": "2026-12-30",
-     "mentions": 6,
+     "mentions": 7,
      "bySource": {
-      "x": 6,
+      "x": 7,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -4588,18 +4588,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 2,
      "bySource": {
-      "x": 0,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.06486484203623764,
-     "volume": 268744.84785055736
+     "close": 0.06551586357067642,
+     "volume": 317933.1823901171
     }
    ],
-   "mentionCount": 88,
+   "mentionCount": 91,
    "labelPrice": 0.0648238922172483
   },
   {
@@ -4615,20 +4615,20 @@
     "symbol": "CATE",
     "label": "quiet",
     "chatter": {
-     "m24": 1,
-     "baseline": 4.57,
-     "ratio": 0.36,
+     "m24": 4,
+     "baseline": 4.29,
+     "ratio": 0.95,
      "rising": false
     },
     "market": {
-     "price": 0.01628902193526711,
-     "change24": -0.0185,
-     "volRatio": 1.47,
+     "price": 0.01651303610063747,
+     "change24": 0.0041,
+     "volRatio": 1.45,
      "moving": false
     }
    },
-   "liquidityUsd": 782470.2084563373,
-   "fdvUsd": 15640340.9411194,
+   "liquidityUsd": 787368.9216146204,
+   "fdvUsd": 15901252.2958545,
    "daily": [
     {
      "day": "2026-12-19",
@@ -4788,18 +4788,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 1,
+     "mentions": 4,
      "bySource": {
-      "x": 1,
+      "x": 4,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.016222103424722953,
-     "volume": 229309.60393755315
+     "close": 0.016492719710974744,
+     "volume": 260127.29460698031
     }
    ],
-   "mentionCount": 104,
+   "mentionCount": 107,
    "labelPrice": 0.01628902193526711
   },
   {
@@ -4813,22 +4813,22 @@
    "signal": {
     "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
     "symbol": "Punch",
-    "label": "confirmed",
+    "label": "chatter",
     "chatter": {
-     "m24": 2,
+     "m24": 4,
      "baseline": 0.29,
-     "ratio": 2.33,
+     "ratio": 3.89,
      "rising": true
     },
     "market": {
-     "price": 0.0008933797285874167,
-     "change24": -0.266,
-     "volRatio": 0.73,
-     "moving": true
+     "price": 0.0009044020738755325,
+     "change24": -0.0985,
+     "volRatio": 0.67,
+     "moving": false
     }
    },
-   "liquidityUsd": 227263.2962351482,
-   "fdvUsd": 893069.058795622,
+   "liquidityUsd": 227671.84401555805,
+   "fdvUsd": 894547.698738499,
    "daily": [
     {
      "day": "2026-12-19",
@@ -4988,18 +4988,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 2,
+     "mentions": 4,
      "bySource": {
-      "x": 2,
+      "x": 4,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0008933797285874167,
-     "volume": 71981.13126470911
+     "close": 0.0008948588852609844,
+     "volume": 103681.90533510715
     }
    ],
-   "mentionCount": 49,
+   "mentionCount": 51,
    "labelPrice": 0.0008933797285874167
   },
   {
@@ -5013,22 +5013,22 @@
    "signal": {
     "address": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
     "symbol": "RUSHPAD",
-    "label": "price",
+    "label": "quiet",
     "chatter": {
-     "m24": 0,
+     "m24": 1,
      "baseline": 2.14,
-     "ratio": 0.32,
+     "ratio": 0.64,
      "rising": false
     },
     "market": {
-     "price": 0.0002446515318175965,
-     "change24": 0.5072,
-     "volRatio": 0.23,
-     "moving": true
+     "price": 0.00021281366764631688,
+     "change24": 0.0692,
+     "volRatio": 0.14,
+     "moving": false
     }
    },
-   "liquidityUsd": 29168.572347931957,
-   "fdvUsd": 242276.301971331,
+   "liquidityUsd": 26726.295081375367,
+   "fdvUsd": 183607.420229505,
    "daily": [
     {
      "day": "2026-12-19",
@@ -5188,18 +5188,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.00024455579158491966,
-     "volume": 58110.381246665915
+     "close": 0.000185334915671632,
+     "volume": 85373.80151426955
     }
    ],
-   "mentionCount": 15,
+   "mentionCount": 16,
    "labelPrice": 0.0002446515318175965
   },
   {
@@ -5216,19 +5216,19 @@
     "label": "quiet",
     "chatter": {
      "m24": 0,
-     "baseline": 2.29,
-     "ratio": 0.3,
+     "baseline": 2.14,
+     "ratio": 0.32,
      "rising": false
     },
     "market": {
-     "price": 0.005779361504920454,
-     "change24": -0.1048,
-     "volRatio": 0.9,
+     "price": 0.005780883717495234,
+     "change24": -0.0959,
+     "volRatio": 0.72,
      "moving": false
     }
    },
-   "liquidityUsd": 315959.2006761629,
-   "fdvUsd": 5445196.02634283,
+   "liquidityUsd": 314847.7413109099,
+   "fdvUsd": 5411582.42130826,
    "daily": [
     {
      "day": "2026-12-19",
@@ -5395,8 +5395,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.005760831887099793,
-     "volume": 211300.070541593
+     "close": 0.0057252698388372885,
+     "volume": 240114.29097744302
     }
    ],
    "mentionCount": 75,
@@ -5416,19 +5416,19 @@
     "label": "quiet",
     "chatter": {
      "m24": 0,
-     "baseline": 2.71,
-     "ratio": 0.27,
+     "baseline": 2.43,
+     "ratio": 0.29,
      "rising": false
     },
     "market": {
-     "price": 0.0035817228434305527,
-     "change24": -0.1,
-     "volRatio": 0.51,
+     "price": 0.00370492721683176,
+     "change24": -0.0569,
+     "volRatio": 0.5,
      "moving": false
     }
    },
-   "liquidityUsd": 128370.96495752544,
-   "fdvUsd": 3032314.57687568,
+   "liquidityUsd": 126295.79457102562,
+   "fdvUsd": 2962157.11026109,
    "daily": [
     {
      "day": "2026-12-19",
@@ -5595,8 +5595,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0035817228434305527,
-     "volume": 19969.981009188956
+     "close": 0.0035110428029265393,
+     "volume": 25426.809198248688
     }
    ],
    "mentionCount": 99,
@@ -5615,20 +5615,20 @@
     "symbol": "CLARUS",
     "label": "quiet",
     "chatter": {
-     "m24": 0,
+     "m24": 2,
      "baseline": 3.29,
-     "ratio": 0.23,
+     "ratio": 0.7,
      "rising": false
     },
     "market": {
-     "price": 0.0004321331945184831,
-     "change24": -0.0319,
-     "volRatio": 0.12,
+     "price": 0.00044043706317936355,
+     "change24": -0.1069,
+     "volRatio": 0.11,
      "moving": false
     }
    },
-   "liquidityUsd": 23496.998485166914,
-   "fdvUsd": 432085.687620739,
+   "liquidityUsd": 24521.14765719027,
+   "fdvUsd": 471428.506839063,
    "daily": [
     {
      "day": "2026-12-19",
@@ -5776,9 +5776,9 @@
     },
     {
      "day": "2026-12-31",
-     "mentions": 1,
+     "mentions": 2,
      "bySource": {
-      "x": 1,
+      "x": 2,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
@@ -5788,18 +5788,18 @@
     },
     {
      "day": "2027-01-01",
-     "mentions": 0,
+     "mentions": 1,
      "bySource": {
-      "x": 0,
+      "x": 1,
       "tiktok": 0,
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.0004321331945184831,
-     "volume": 3494.234527278632
+     "close": 0.0004714803393956827,
+     "volume": 8948.124132150668
     }
    ],
-   "mentionCount": 24,
+   "mentionCount": 26,
    "labelPrice": 0.0004321331945184831
   },
   {
@@ -5813,22 +5813,22 @@
    "signal": {
     "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
     "symbol": "TROLL",
-    "label": "chatter",
+    "label": "quiet",
     "chatter": {
-     "m24": 2,
-     "baseline": 0.43,
-     "ratio": 2.1,
-     "rising": true
+     "m24": 1,
+     "baseline": 0.57,
+     "ratio": 1.27,
+     "rising": false
     },
     "market": {
-     "price": 0.028203151159770103,
-     "change24": -0.0167,
-     "volRatio": 0.7,
+     "price": 0.029459704661451216,
+     "change24": 0.0942,
+     "volRatio": 0.92,
      "moving": false
     }
    },
-   "liquidityUsd": 1195494.6021182828,
-   "fdvUsd": 28167673.8485801,
+   "liquidityUsd": 1220694.0184335534,
+   "fdvUsd": 30526755.6163583,
    "daily": [
     {
      "day": "2026-12-19",
@@ -5995,8 +5995,8 @@
       "youtube": 0,
       "reddit": 0
      },
-     "close": 0.028203151159770103,
-     "volume": 231804.22345202236
+     "close": 0.03056520421550623,
+     "volume": 513009.03069024463
     }
    ],
    "mentionCount": 5,
